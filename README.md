@@ -14,9 +14,9 @@ Department of Computer Science and Engineering, University of Liberal Arts Bangl
 
 | Name | Contribution |
 |---|---|
-| Mohammad Asif Abrar Sayim | <!-- TODO: e.g. data collection, extraction notebooks --> |
-| Refa Rayhana | <!-- TODO --> |
-| Md Emon Hossain | <!-- TODO: e.g. website, backend, deployment --> |
+| Md.Emon Hossain | <!-- TODO: e.g. data collection, extraction notebooks --> |
+| Mohammad Asif Abrar Sayim| <!-- TODO --> |
+| Refa Rayhana | <!-- TODO: e.g. website, backend, deployment --> |
 | Md Mahmudul Hassan Mohot | <!-- TODO --> |
 
 **Advisor:** Dewan Ahmed Muhtasim
