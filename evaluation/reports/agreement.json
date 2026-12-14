@@ -1,0 +1,23 @@
+{
+  "ai_drafts": {
+    "mode": "none",
+    "used": false,
+    "why": "evaluation/labels/ai_drafts.csv is for scenario_version unknown (no column), not v3: ignored (no preview, no AI-vs-expert comparison)"
+  },
+  "created_at": "2026-12-09T11:53:17+00:00",
+  "experts": [
+    "E1"
+  ],
+  "files": {
+    "E1.xlsx": "24c857c0c9d46cb5beeb9afc87d60e87cb31fdda40f7529e4ab640c12982ea28"
+  },
+  "items_flagged_range_ge_2": 0,
+  "krippendorff_alpha_ordinal": NaN,
+  "krippendorff_package_check": null,
+  "min_experts": 1,
+  "n_items": 600,
+  "pairwise": {},
+  "retest": {
+    "found": false
+  }
+}

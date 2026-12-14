@@ -1,0 +1,12 @@
+{
+  "finished_at": "2026-11-30T08:23:44+00:00",
+  "ids": [
+    "FAR-02",
+    "FAR-06",
+    "MET-04",
+    "NLI-01",
+    "NLI-05"
+  ],
+  "variant_count": 6,
+  "worker": "B"
+}

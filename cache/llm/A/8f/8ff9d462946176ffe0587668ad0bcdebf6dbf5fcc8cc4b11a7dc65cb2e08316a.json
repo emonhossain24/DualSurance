@@ -1,0 +1,7 @@
+{
+  "created": "2026-12-03T10:17:21+00:00",
+  "kind": "json",
+  "model": "models/gemini-3.5-flash-lite",
+  "pdf_sha256": "f74e5460c85819c042677816761ab7c473b3066635a609f9cdc7b37d4677a44e",
+  "text": "{\n  \"unsupported\": [\n    {\n      \"heading\": \"1. Purpose and best suited for\",\n      \"sentence_no\": 2,\n      \"sentence\": \"It provides life cover combined with a savings component over a fixed term.\",\n      \"reason\": \"Not stated in the reviewed source.\"\n    }\n  ]\n}"
+}

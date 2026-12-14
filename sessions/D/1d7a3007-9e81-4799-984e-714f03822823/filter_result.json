@@ -1,0 +1,15 @@
+{
+  "best_variant": {},
+  "catalogue_version": "e541a7ab2c1fba69a1ec7d06deebf44c9ce459ba4274b7527ce41d926040682e",
+  "elapsed_ms": 1.273,
+  "eligible_ids": [],
+  "fit_scores": {},
+  "method": "Symmetric Need-Product Filtering (SNPF)",
+  "n_mandatory_pass": 0,
+  "premium_estimates": {},
+  "relaxed_rules": [],
+  "soft_flags": {},
+  "uncertainty": {},
+  "unverified_ids": [],
+  "variants": {}
+}

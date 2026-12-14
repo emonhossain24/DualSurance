@@ -1,0 +1,26 @@
+{
+  "created_at": "2026-12-03T10:22:15+00:00",
+  "facts_sha256": "da8c301f23d2e07020a42c3a96bb18288cab2f381ce905b9eae1d213a3c335dc",
+  "final_unsupported": [],
+  "first_unsupported": [
+    {
+      "heading": "1. Purpose and best suited for",
+      "reason": "The source document mentions bonuses rather than guaranteed savings.",
+      "sentence": "It offers a combination of life coverage and guaranteed savings over a chosen term.",
+      "sentence_no": 2
+    },
+    {
+      "heading": "11. Ideal customer profile",
+      "reason": "Suitability exclusions for short-term investment vehicles are not mentioned in the source.",
+      "sentence": "It is not suitable for individuals seeking short-term investment vehicles without a long-term commitment.",
+      "sentence_no": 17
+    }
+  ],
+  "model_grounding": "models/gemini-3.5-flash-lite",
+  "model_summary": "models/gemini-3.5-flash-lite",
+  "n_regens": 1,
+  "pdf": "nli_endowment_insurance.pdf",
+  "policy_id": "NLI-02",
+  "status": "pass_after_regen",
+  "summary_sha256": "bc0708675dcc034ee31657220fef76fd1a37d6bb22de8c122ba1a9120279d19b"
+}

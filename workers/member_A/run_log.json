@@ -1,0 +1,67 @@
+{
+  "failed": {},
+  "finished_at": "2026-11-30T08:18:39+00:00",
+  "ids": [
+    "FAR-03",
+    "MET-01",
+    "MET-05",
+    "NLI-02",
+    "NLI-06"
+  ],
+  "llm_modes": {
+    "FAR-03": "schema",
+    "MET-01": "schema",
+    "MET-05": "schema",
+    "NLI-02": "schema",
+    "NLI-06": "schema"
+  },
+  "llm_stats": {
+    "by_model": {
+      "models/gemini-3.6-flash": {
+        "calls": 5,
+        "tokens_in": 20076,
+        "tokens_out": 10195
+      }
+    },
+    "cache_misses": 5,
+    "call_cap": 150,
+    "calls": 5,
+    "tokens_in": 20076,
+    "tokens_out": 10195,
+    "uploads": 5
+  },
+  "profile": "final",
+  "scanned_ids": [
+    "MET-01"
+  ],
+  "timings_s": {
+    "per_id": {
+      "FAR-03": 32.0,
+      "MET-01": 33.9,
+      "MET-05": 50.9,
+      "NLI-02": 26.3,
+      "NLI-06": 23.3
+    },
+    "total": 167.7
+  },
+  "variants_per_id": {
+    "FAR-03": 1,
+    "MET-01": 1,
+    "MET-05": 1,
+    "NLI-02": 1,
+    "NLI-06": 1
+  },
+  "warnings": {
+    "MET-01-V1": [
+      "scanned PDF? 0 text chars/page via pypdf",
+      "evidence quote for key_exclusions has 26 words (> 25)"
+    ],
+    "NLI-02-V1": [
+      "evidence quote for profit_bonus has 31 words (> 25)"
+    ],
+    "NLI-06-V1": [
+      "evidence quote for death_benefit has 26 words (> 25)"
+    ]
+  },
+  "worker": "A"
+}

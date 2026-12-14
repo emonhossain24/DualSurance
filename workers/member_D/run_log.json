@@ -1,0 +1,75 @@
+{
+  "failed": {},
+  "finished_at": "2026-12-02T19:29:37+00:00",
+  "ids": [
+    "FAR-04",
+    "MET-02",
+    "MET-06",
+    "MET-08",
+    "NLI-03"
+  ],
+  "llm_modes": {},
+  "llm_stats": {
+    "by_model": {},
+    "call_cap": 150
+  },
+  "profile": "final",
+  "scanned_ids": [
+    "MET-02",
+    "MET-06",
+    "MET-08"
+  ],
+  "timings_s": {
+    "per_id": {},
+    "total": 0.0
+  },
+  "variants_per_id": {
+    "FAR-04": 1,
+    "MET-02": 1,
+    "MET-06": 4,
+    "MET-08": 3,
+    "NLI-03": 1
+  },
+  "warnings": {
+    "FAR-04-V1": [
+      "evidence quote for maturity_benefit has 30 words (> 25)"
+    ],
+    "MET-02-V1": [
+      "scanned PDF? 0 text chars/page via pypdf"
+    ],
+    "MET-06-V1": [
+      "scanned PDF? 0 text chars/page via pypdf"
+    ],
+    "MET-06-V2": [
+      "scanned PDF? 0 text chars/page via pypdf"
+    ],
+    "MET-06-V3": [
+      "scanned PDF? 0 text chars/page via pypdf"
+    ],
+    "MET-06-V4": [
+      "scanned PDF? 0 text chars/page via pypdf"
+    ],
+    "MET-08-V1": [
+      "scanned PDF? 0 text chars/page via pypdf",
+      "evidence quote for death_benefit has 27 words (> 25)",
+      "evidence quote for profit_bonus has 26 words (> 25)",
+      "evidence quote for covered_illnesses has 26 words (> 25)",
+      "evidence quote for key_exclusions has 31 words (> 25)"
+    ],
+    "MET-08-V2": [
+      "scanned PDF? 0 text chars/page via pypdf",
+      "evidence quote for death_benefit has 27 words (> 25)",
+      "evidence quote for profit_bonus has 26 words (> 25)",
+      "evidence quote for key_exclusions has 31 words (> 25)"
+    ],
+    "MET-08-V3": [
+      "scanned PDF? 0 text chars/page via pypdf",
+      "evidence quote for profit_bonus has 26 words (> 25)",
+      "evidence quote for key_exclusions has 31 words (> 25)"
+    ],
+    "NLI-03-V1": [
+      "evidence quote for death_benefit has 26 words (> 25)"
+    ]
+  },
+  "worker": "D"
+}

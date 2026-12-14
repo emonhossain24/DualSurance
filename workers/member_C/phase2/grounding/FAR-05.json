@@ -1,0 +1,33 @@
+{
+  "created_at": "2026-12-03T09:55:57+00:00",
+  "facts_sha256": "d27c051ed3dfbef37350ef58f67672a9abf08cd79e7075d3da77cca80d32907a",
+  "final_unsupported": [
+    {
+      "heading": "11. Ideal customer profile",
+      "reason": "This restriction or recommendation is not stated in the source PDF or verified facts block.",
+      "sentence": "Individuals outside the 18 to 50 age bracket should not buy it.",
+      "sentence_no": 14
+    }
+  ],
+  "first_unsupported": [
+    {
+      "heading": "1. Purpose and best suited for",
+      "reason": "The phrase providing a structured way to save money over a set timeframe is not stated in the source text.",
+      "sentence": "(## 1. Purpose and best suited for) This policy is much more adoptable for a little earning people, providing a structured way to save money over a set timeframe.",
+      "sentence_no": 1
+    },
+    {
+      "heading": "11. Ideal customer profile",
+      "reason": "Mentioning advanced riders, critical illness coverage, or flexible payment frequencies is not supported by the brochure or verified facts.",
+      "sentence": "(## 11. Ideal customer profile) Individuals outside the 18 to 50 age bracket or those seeking advanced riders, critical illness coverage, or flexible payment frequencies should not buy it.",
+      "sentence_no": 15
+    }
+  ],
+  "model_grounding": "models/gemini-3.5-flash-lite",
+  "model_summary": "models/gemini-3.5-flash-lite",
+  "n_regens": 1,
+  "pdf": "fareast_monthly_savings_plan.pdf",
+  "policy_id": "FAR-05",
+  "status": "residual_unsupported",
+  "summary_sha256": "79d953eabedb7b5851fe040aebfe48a74cd811077396e2d19cf7fba35fc087b6"
+}

@@ -1,0 +1,1 @@
+{"ts": "2026-12-04T18:59:03+00:00", "timing_ms": {"validate": 0.02, "filter": 3.24, "hyde": 0.31, "embed": 0.17, "lexical": 0.01, "score": 1.77, "build": 1.44, "save": 47.72, "total": 54.75}, "status": "ok", "hyde_path": "template", "speculative": "none", "device": "cuda"}

@@ -1,0 +1,84 @@
+{
+  "catalogue_version": "e541a7ab2c1fba69a1ec7d06deebf44c9ce459ba4274b7527ce41d926040682e",
+  "created_at": "2026-12-04T11:13:49+00:00",
+  "method": "Symmetric Need-Product Filtering (SNPF)",
+  "normalized": {
+    "age": 28,
+    "annual_budget_bdt": 12000.0,
+    "budget_ratio": 0.025,
+    "children_ages": [],
+    "consent": true,
+    "education_cost_bdt": null,
+    "existing_cover_bdt": 0.0,
+    "islamic_pref": "any",
+    "loans_bdt": 0.0,
+    "monthly_budget_bdt": 1000.0,
+    "monthly_family_cost_bdt": 35000.0,
+    "monthly_income_bdt": 40000.0,
+    "need_breakdown": {
+      "annual_support_bdt": 420000.0,
+      "debts": 0.0,
+      "education_fund": 0.0,
+      "emergency_fund": 210000.0,
+      "existing_cover_bdt": 0.0,
+      "gross_bdt": 13650000.0,
+      "income_multiple_check_bdt": 4800000.0,
+      "income_replacement": 13440000.0,
+      "need_bdt": 13650000,
+      "real_discount_rate": 0.0,
+      "support_years": 32
+    },
+    "num_dependents": 2,
+    "occupation_type": "self_employed",
+    "ongoing_condition": "no",
+    "payment_mode_pref": null,
+    "preferred_term_yrs": null,
+    "profile_flags": [
+      "tobacco use: real premiums are usually higher than these estimates"
+    ],
+    "protection_need_bdt": 13650000,
+    "purposes": [
+      "protection",
+      "health"
+    ],
+    "retirement_age": 60,
+    "suggested_term": 30,
+    "suggested_term_rule": "protection horizon (32 adjusted to 30: limits 5-30 years, maturity by 70)",
+    "term_candidates": {
+      "education": 20,
+      "health": 10,
+      "protection": 32,
+      "retirement": 32,
+      "savings": 10
+    },
+    "tobacco": true,
+    "wants_health": true,
+    "years_to_education": 20
+  },
+  "profile": {
+    "age": 28,
+    "children_ages": [],
+    "consent": true,
+    "education_cost_bdt": null,
+    "existing_cover_bdt": 0.0,
+    "islamic_pref": "any",
+    "loans_bdt": 0.0,
+    "monthly_budget_bdt": 1000.0,
+    "monthly_family_cost_bdt": 35000.0,
+    "monthly_income_bdt": 40000.0,
+    "num_dependents": 2,
+    "occupation_type": "self_employed",
+    "ongoing_condition": "no",
+    "payment_mode_pref": null,
+    "preferred_term_yrs": null,
+    "purposes": [
+      "protection",
+      "health"
+    ],
+    "tobacco": true,
+    "wants_health": true,
+    "years_to_education": 20
+  },
+  "session_id": "417e9091-1a3c-44e9-a7e3-e514e2a91c08",
+  "worker": "D"
+}

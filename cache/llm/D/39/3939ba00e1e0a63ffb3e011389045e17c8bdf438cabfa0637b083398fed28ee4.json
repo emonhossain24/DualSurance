@@ -1,0 +1,7 @@
+{
+  "created": "2026-12-09T11:50:57+00:00",
+  "kind": "json",
+  "model": "gemini-flash-lite-latest",
+  "pdf_sha256": "",
+  "text": "{\n  \"ranking\": [\n    \"MET-06-V2\",\n    \"MET-04-V2\",\n    \"NLI-02-V1\",\n    \"MET-07-V1\",\n    \"MET-02-V1\",\n    \"MET-01-V1\"\n  ]\n}"
+}

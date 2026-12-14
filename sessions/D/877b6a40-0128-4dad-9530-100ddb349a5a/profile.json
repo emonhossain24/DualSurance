@@ -1,0 +1,88 @@
+{
+  "catalogue_version": "e541a7ab2c1fba69a1ec7d06deebf44c9ce459ba4274b7527ce41d926040682e",
+  "created_at": "2026-12-04T11:07:31+00:00",
+  "method": "Symmetric Need-Product Filtering (SNPF)",
+  "normalized": {
+    "age": 36,
+    "annual_budget_bdt": 72000.0,
+    "budget_ratio": 0.075,
+    "children_ages": [
+      5,
+      9
+    ],
+    "consent": true,
+    "education_cost_bdt": 1500000.0,
+    "existing_cover_bdt": 500000.0,
+    "islamic_pref": "any",
+    "loans_bdt": 300000.0,
+    "monthly_budget_bdt": 6000.0,
+    "monthly_family_cost_bdt": 50000.0,
+    "monthly_income_bdt": 80000.0,
+    "need_breakdown": {
+      "annual_support_bdt": 600000.0,
+      "debts": 300000.0,
+      "education_fund": 1500000.0,
+      "emergency_fund": 300000.0,
+      "existing_cover_bdt": 500000.0,
+      "gross_bdt": 12900000.0,
+      "income_multiple_check_bdt": 9600000.0,
+      "income_replacement": 10800000.0,
+      "need_bdt": 12400000,
+      "real_discount_rate": 0.0,
+      "support_years": 18
+    },
+    "num_dependents": 3,
+    "occupation_type": null,
+    "ongoing_condition": null,
+    "payment_mode_pref": null,
+    "preferred_term_yrs": null,
+    "profile_flags": [],
+    "protection_need_bdt": 12400000,
+    "purposes": [
+      "education",
+      "protection"
+    ],
+    "retirement_age": 60,
+    "suggested_term": 13,
+    "suggested_term_rule": "education horizon",
+    "term_candidates": {
+      "education": 13,
+      "health": 10,
+      "protection": 18,
+      "retirement": 24,
+      "savings": 10
+    },
+    "tobacco": null,
+    "wants_health": false,
+    "years_to_education": 13
+  },
+  "profile": {
+    "age": 36,
+    "children_ages": [
+      5,
+      9
+    ],
+    "consent": true,
+    "education_cost_bdt": 1500000.0,
+    "existing_cover_bdt": 500000.0,
+    "islamic_pref": "any",
+    "loans_bdt": 300000.0,
+    "monthly_budget_bdt": 6000.0,
+    "monthly_family_cost_bdt": 50000.0,
+    "monthly_income_bdt": 80000.0,
+    "num_dependents": 3,
+    "occupation_type": null,
+    "ongoing_condition": null,
+    "payment_mode_pref": null,
+    "preferred_term_yrs": null,
+    "purposes": [
+      "education",
+      "protection"
+    ],
+    "tobacco": null,
+    "wants_health": false,
+    "years_to_education": 13
+  },
+  "session_id": "877b6a40-0128-4dad-9530-100ddb349a5a",
+  "worker": "D"
+}

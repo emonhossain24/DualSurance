@@ -1,0 +1,113 @@
+{
+  "best_variant": {
+    "FAR-01": "FAR-01-V1",
+    "FAR-03": "FAR-03-V1",
+    "MET-04": "MET-04-V1",
+    "NLI-02": "NLI-02-V1",
+    "NLI-03": "NLI-03-V1"
+  },
+  "catalogue_version": "e541a7ab2c1fba69a1ec7d06deebf44c9ce459ba4274b7527ce41d926040682e",
+  "elapsed_ms": 2.315,
+  "eligible_ids": [
+    "NLI-02",
+    "NLI-03"
+  ],
+  "fit_scores": {
+    "FAR-01": 0.7439,
+    "FAR-03": 0.7439,
+    "MET-04": 0.8354,
+    "NLI-02": 0.8354,
+    "NLI-03": 0.622
+  },
+  "method": "Symmetric Need-Product Filtering (SNPF)",
+  "n_mandatory_pass": 17,
+  "premium_estimates": {
+    "FAR-01": {
+      "annual_bdt": 1728.0,
+      "basis": "stated_minimum",
+      "detail": "stated minimum annual premium"
+    },
+    "FAR-03": {
+      "annual_bdt": 1026.0,
+      "basis": "stated_minimum",
+      "detail": "stated minimum annual premium"
+    },
+    "MET-04": {
+      "annual_bdt": null,
+      "basis": "unknown",
+      "detail": "no rate row or stated minimum (premium_source=none)"
+    },
+    "NLI-02": {
+      "annual_bdt": null,
+      "basis": "unknown",
+      "detail": "no rate row or stated minimum (premium_source=none)"
+    },
+    "NLI-03": {
+      "annual_bdt": null,
+      "basis": "unknown",
+      "detail": "no rate row or stated minimum (premium_source=none)"
+    }
+  },
+  "relaxed_rules": [],
+  "soft_flags": {
+    "FAR-01": [
+      "unverified:min_entry_age (age >= min_entry_age: not stated)",
+      "unknown:cover_capacity (maximum sum assured not stated)",
+      "unknown:health (health cover not stated)",
+      "info: premiums qualify for an income-tax rebate"
+    ],
+    "FAR-03": [
+      "unverified:min_entry_age (age >= min_entry_age: not stated)",
+      "unknown:cover_capacity (maximum sum assured not stated)",
+      "unknown:health (health cover not stated)",
+      "info: premiums qualify for an income-tax rebate"
+    ],
+    "MET-04": [
+      "unverified:maturity_at_min_term (age + min_term_yrs <= max_maturity_age: not stated)",
+      "unknown:cover_capacity (maximum sum assured not stated)",
+      "unknown:budget (no rate row or stated minimum (premium_source=none))",
+      "info: premiums qualify for an income-tax rebate"
+    ],
+    "NLI-02": [
+      "unknown:cover_capacity (maximum sum assured not stated)",
+      "unknown:budget (no rate row or stated minimum (premium_source=none))",
+      "info: premiums qualify for an income-tax rebate"
+    ],
+    "NLI-03": [
+      "unknown:cover_capacity (maximum sum assured not stated)",
+      "unknown:health (health cover not stated)",
+      "unknown:budget (no rate row or stated minimum (premium_source=none))",
+      "info: premiums qualify for an income-tax rebate"
+    ]
+  },
+  "uncertainty": {
+    "FAR-01": 0.2683,
+    "FAR-03": 0.2683,
+    "MET-04": 0.3293,
+    "NLI-02": 0.3293,
+    "NLI-03": 0.5122
+  },
+  "unverified_ids": [
+    "MET-04",
+    "FAR-01",
+    "FAR-03"
+  ],
+  "variants": {
+    "FAR-01": [
+      "FAR-01-V1"
+    ],
+    "FAR-03": [
+      "FAR-03-V1"
+    ],
+    "MET-04": [
+      "MET-04-V1",
+      "MET-04-V2"
+    ],
+    "NLI-02": [
+      "NLI-02-V1"
+    ],
+    "NLI-03": [
+      "NLI-03-V1"
+    ]
+  }
+}

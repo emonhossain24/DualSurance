@@ -1,0 +1,7 @@
+{
+  "created": "2026-12-03T09:55:48+00:00",
+  "kind": "json",
+  "model": "models/gemini-3.5-flash-lite",
+  "pdf_sha256": "4cbc46057b4891f6eb0a3f96ed6e486da4bfadefeabfbe5083b2892caa34de15",
+  "text": "{\n  \"unsupported\": [\n    {\n      \"heading\": \"1. Purpose and best suited for\",\n      \"sentence_no\": 1,\n      \"sentence\": \"(## 1. Purpose and best suited for) This policy is much more adoptable for a little earning people, providing a structured way to save money over a set timeframe.\",\n      \"reason\": \"The phrase providing a structured way to save money over a set timeframe is not stated in the source text.\"\n    },\n    {\n      \"heading\": \"11. Ideal customer profile\",\n      \"sentence_no\": 15,\n      \"sentence\": \"(## 11. Ideal customer profile) Individuals outside the 18 to 50 age bracket or those seeking advanced riders, critical illness coverage, or flexible payment frequencies should not buy it.\",\n      \"reason\": \"Mentioning advanced riders, critical illness coverage, or flexible payment frequencies is not supported by the brochure or verified facts.\"\n    }\n  ]\n}"
+}

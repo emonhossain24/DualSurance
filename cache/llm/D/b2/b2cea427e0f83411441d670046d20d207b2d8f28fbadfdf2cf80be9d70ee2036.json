@@ -1,0 +1,7 @@
+{
+  "created": "2026-12-03T10:25:48+00:00",
+  "kind": "json",
+  "model": "models/gemini-3.5-flash-lite",
+  "pdf_sha256": "b33af5f27a7991fab961a867e08bd47ca243152d69edbc889ad71a803827b60f",
+  "text": "{\n  \"unsupported\": [\n    {\n      \"heading\": \"11. Ideal customer profile\",\n      \"sentence_no\": 15,\n      \"sentence\": \"It is not suitable for individuals seeking long-term coverage beyond age 67, health or critical illness protection, or specialized child education and retirement benefits.\",\n      \"reason\": \"This sentence evaluates suitability for unstated features and exclusions not present in the source document.\"\n    }\n  ]\n}"
+}

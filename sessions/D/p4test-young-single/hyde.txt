@@ -1,0 +1,152 @@
+=== 2026-12-03T21:04:53+00:00 path=template sha256=cced54cac259eef5 embed=BAAI/bge-m3@5617a9f61b02
+Policy name: Ideal policy for visitor
+Company: Any
+Policy type: Endowment plan (protection with savings)
+
+## 1. Purpose and best suited for
+The visitor needs a endowment plan (protection with savings) that serves these goals: protection and savings.
+
+## 2. Eligibility
+The policy must accept a 24-year-old applicant. The visitor would be 34 years old at the end of the term. The visitor does not use tobacco.
+
+## 3. Premium and payment
+The visitor can pay about 2,500 BDT per month (30,000 BDT per year). The preferred payment mode is yearly.
+
+## 4. Coverage and death benefit
+The visitor wants basic life cover; no large income-replacement need was found.
+
+## 5. Savings, maturity and returns
+The visitor wants the policy to build savings and pay a maturity benefit after about 10 years.
+
+## 6. Health and critical illness coverage
+Not specified by the visitor.
+
+## 7. Child education and retirement features
+Not specified by the visitor.
+
+## 8. Riders and extra benefits
+Not specified by the visitor.
+
+## 9. Exclusions
+Not specified by the visitor.
+
+## 10. Conditions and limitations
+The visitor needs a policy term of about 10 years.
+
+## 11. Ideal customer profile
+The visitor is a 24-year-old private-sector salaried employee with no dependents. The visitor's goals are protection and savings on a budget of about 2,500 BDT per month.
+
+=== 2026-12-03T21:04:57+00:00 path=template sha256=cced54cac259eef5 embed=BAAI/bge-m3@5617a9f61b02
+Policy name: Ideal policy for visitor
+Company: Any
+Policy type: Endowment plan (protection with savings)
+
+## 1. Purpose and best suited for
+The visitor needs a endowment plan (protection with savings) that serves these goals: protection and savings.
+
+## 2. Eligibility
+The policy must accept a 24-year-old applicant. The visitor would be 34 years old at the end of the term. The visitor does not use tobacco.
+
+## 3. Premium and payment
+The visitor can pay about 2,500 BDT per month (30,000 BDT per year). The preferred payment mode is yearly.
+
+## 4. Coverage and death benefit
+The visitor wants basic life cover; no large income-replacement need was found.
+
+## 5. Savings, maturity and returns
+The visitor wants the policy to build savings and pay a maturity benefit after about 10 years.
+
+## 6. Health and critical illness coverage
+Not specified by the visitor.
+
+## 7. Child education and retirement features
+Not specified by the visitor.
+
+## 8. Riders and extra benefits
+Not specified by the visitor.
+
+## 9. Exclusions
+Not specified by the visitor.
+
+## 10. Conditions and limitations
+The visitor needs a policy term of about 10 years.
+
+## 11. Ideal customer profile
+The visitor is a 24-year-old private-sector salaried employee with no dependents. The visitor's goals are protection and savings on a budget of about 2,500 BDT per month.
+
+=== 2026-12-04T09:07:37+00:00 path=llm sha256=20b515a6b59e5f7c embed=BAAI/bge-m3@5617a9f61b02
+Policy name: Ideal policy for visitor
+Company: Any
+Policy type: Endowment plan (protection with savings)
+
+## 1. Purpose and best suited for
+The visitor needs an endowment plan combining protection and savings to build financial security over a 10 year term. The policy should match their goals of life protection alongside steady savings growth.
+
+## 2. Eligibility
+The visitor needs an eligibility structure suited for a 24 year old private salaried individual looking to finish their policy by age 34. The policy should accommodate their specific age profile without complications.
+
+## 3. Premium and payment
+The visitor needs a plan fitting an annual budget of 30000 BDT paid through a yearly payment mode. The policy should align cleanly with their monthly budget of 2500 BDT using yearly instalments.
+
+## 4. Coverage and death benefit
+The visitor needs life protection coverage incorporated into their endowment plan despite having zero protection need specified in numerical terms. The policy should provide a dependable death benefit to secure their financial standing.
+
+## 5. Savings, maturity and returns
+The visitor needs a disciplined savings mechanism that reaches maturity at the end of the 10 year term when they reach age 34. The policy should accumulate returns steadily alongside the core protection elements.
+
+## 6. Health and critical illness coverage
+Not specified by the visitor.
+
+## 7. Child education and retirement features
+Not specified by the visitor.
+
+## 8. Riders and extra benefits
+Not specified by the visitor.
+
+## 9. Exclusions
+The policy should clearly state standard exclusions applicable to private salaried individuals who do not use tobacco. The terms should transparently outline conditions under which claims might be limited.
+
+## 10. Conditions and limitations
+The policy should outline clear rules regarding the 10 year term and yearly payment schedules. The visitor needs transparency on grace periods and lapse conditions to maintain their savings plan.
+
+## 11. Ideal customer profile
+The visitor is a 24 year old private salaried individual with zero dependents and no tobacco habits who wants a 10 year endowment plan. They operate with an annual budget of 30000 BDT and a yearly payment preference to achieve protection and savings goals by age 34.
+
+=== 2026-12-04T09:07:43+00:00 path=template sha256=cced54cac259eef5 embed=BAAI/bge-m3@5617a9f61b02
+Policy name: Ideal policy for visitor
+Company: Any
+Policy type: Endowment plan (protection with savings)
+
+## 1. Purpose and best suited for
+The visitor needs a endowment plan (protection with savings) that serves these goals: protection and savings.
+
+## 2. Eligibility
+The policy must accept a 24-year-old applicant. The visitor would be 34 years old at the end of the term. The visitor does not use tobacco.
+
+## 3. Premium and payment
+The visitor can pay about 2,500 BDT per month (30,000 BDT per year). The preferred payment mode is yearly.
+
+## 4. Coverage and death benefit
+The visitor wants basic life cover; no large income-replacement need was found.
+
+## 5. Savings, maturity and returns
+The visitor wants the policy to build savings and pay a maturity benefit after about 10 years.
+
+## 6. Health and critical illness coverage
+Not specified by the visitor.
+
+## 7. Child education and retirement features
+Not specified by the visitor.
+
+## 8. Riders and extra benefits
+Not specified by the visitor.
+
+## 9. Exclusions
+Not specified by the visitor.
+
+## 10. Conditions and limitations
+The visitor needs a policy term of about 10 years.
+
+## 11. Ideal customer profile
+The visitor is a 24-year-old private-sector salaried employee with no dependents. The visitor's goals are protection and savings on a budget of about 2,500 BDT per month.
+

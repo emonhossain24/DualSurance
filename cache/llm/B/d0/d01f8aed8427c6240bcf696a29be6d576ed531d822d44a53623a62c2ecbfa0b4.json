@@ -1,0 +1,7 @@
+{
+  "created": "2026-12-03T08:07:12+00:00",
+  "kind": "json",
+  "model": "models/gemini-3.5-flash-lite",
+  "pdf_sha256": "3474e7372feaf2e6ba79db2d68a7b47b10313a6a667a6c374672b53624024801",
+  "text": "{\n  \"unsupported\": [\n    {\n      \"heading\": \"1. Purpose and best suited for\",\n      \"sentence_no\": 2,\n      \"sentence\": \"It is best suited for parents who wish to secure financial support for their child's future in the event of unforeseen circumstances.\",\n      \"reason\": \"This sentence is under the ideal customer / purpose heading and is a subjective interpretation/generalisation not explicitly written in the source text.\"\n    },\n    {\n      \"heading\": \"10. Conditions and limitations\",\n      \"sentence_no\": 14,\n      \"sentence\": \"If both insured and payor die, stipend payments are ceased immediately and the sum assured with accrued bonuses is deferred until the maturity date.\",\n      \"reason\": \"The source states the sum assured is paid 'after maturity date', but deferral/postponement phrasing is slightly altered interpretation not directly matching the source text.\"\n    },\n    {\n      \"heading\": \"11. Ideal customer profile\",\n      \"sentence_no\": 15,\n      \"sentence\": \"It is not suitable for individuals seeking frequent premium payment modes or health-specific riders.\",\n      \"reason\": \"The unsuitability for frequent premium modes or absence of health riders is an extraneous conclusion not stated in the source document.\"\n    }\n  ]\n}"
+}

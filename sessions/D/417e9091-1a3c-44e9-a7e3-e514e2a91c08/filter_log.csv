@@ -1,0 +1,364 @@
+policy_id,variant_id,rule,value,result,reason
+FAR-01,FAR-01-V1,verified,verification_status=verified,pass,meets verification_status = 'verified'
+FAR-01,FAR-01-V1,active,is_active=1,pass,meets is_active <> 0
+FAR-01,FAR-01-V1,min_entry_age,min_entry_age=NULL; age=28,unknown,"not stated (NULL), cannot check age >= min_entry_age"
+FAR-01,FAR-01-V1,max_entry_age,max_entry_age=55; age=28,pass,meets age <= max_entry_age
+FAR-01,FAR-01-V1,maturity_at_min_term,max_maturity_age=60; min_term_yrs=5; age=28,pass,meets age + min_term_yrs <= max_maturity_age
+FAR-01,FAR-01-V1,child_plan_needs_child,policy_type=pension; children=[],n/a,not applicable: child plan -> a child aged <= 17
+FAR-02,FAR-02-V1,verified,verification_status=verified,pass,meets verification_status = 'verified'
+FAR-02,FAR-02-V1,active,is_active=1,pass,meets is_active <> 0
+FAR-02,FAR-02-V1,min_entry_age,min_entry_age=20; age=28,pass,meets age >= min_entry_age
+FAR-02,FAR-02-V1,max_entry_age,max_entry_age=50; age=28,pass,meets age <= max_entry_age
+FAR-02,FAR-02-V1,maturity_at_min_term,max_maturity_age=65; min_term_yrs=10; age=28,pass,meets age + min_term_yrs <= max_maturity_age
+FAR-02,FAR-02-V1,child_plan_needs_child,policy_type=child_education; children=[],fail,fails child plan -> a child aged <= 17
+FAR-03,FAR-03-V1,verified,verification_status=verified,pass,meets verification_status = 'verified'
+FAR-03,FAR-03-V1,active,is_active=1,pass,meets is_active <> 0
+FAR-03,FAR-03-V1,min_entry_age,min_entry_age=NULL; age=28,unknown,"not stated (NULL), cannot check age >= min_entry_age"
+FAR-03,FAR-03-V1,max_entry_age,max_entry_age=55; age=28,pass,meets age <= max_entry_age
+FAR-03,FAR-03-V1,maturity_at_min_term,max_maturity_age=70; min_term_yrs=10; age=28,pass,meets age + min_term_yrs <= max_maturity_age
+FAR-03,FAR-03-V1,child_plan_needs_child,policy_type=endowment; children=[],n/a,not applicable: child plan -> a child aged <= 17
+FAR-04,FAR-04-V1,verified,verification_status=verified,pass,meets verification_status = 'verified'
+FAR-04,FAR-04-V1,active,is_active=1,pass,meets is_active <> 0
+FAR-04,FAR-04-V1,min_entry_age,min_entry_age=20; age=28,pass,meets age >= min_entry_age
+FAR-04,FAR-04-V1,max_entry_age,max_entry_age=60; age=28,pass,meets age <= max_entry_age
+FAR-04,FAR-04-V1,maturity_at_min_term,max_maturity_age=67; min_term_yrs=5; age=28,pass,meets age + min_term_yrs <= max_maturity_age
+FAR-04,FAR-04-V1,child_plan_needs_child,policy_type=endowment; children=[],n/a,not applicable: child plan -> a child aged <= 17
+FAR-05,FAR-05-V1,verified,verification_status=verified,pass,meets verification_status = 'verified'
+FAR-05,FAR-05-V1,active,is_active=1,pass,meets is_active <> 0
+FAR-05,FAR-05-V1,min_entry_age,min_entry_age=18; age=28,pass,meets age >= min_entry_age
+FAR-05,FAR-05-V1,max_entry_age,max_entry_age=50; age=28,pass,meets age <= max_entry_age
+FAR-05,FAR-05-V1,maturity_at_min_term,max_maturity_age=60; min_term_yrs=10; age=28,pass,meets age + min_term_yrs <= max_maturity_age
+FAR-05,FAR-05-V1,child_plan_needs_child,policy_type=endowment; children=[],n/a,not applicable: child plan -> a child aged <= 17
+FAR-06,FAR-06-V1,verified,verification_status=verified,pass,meets verification_status = 'verified'
+FAR-06,FAR-06-V1,active,is_active=1,pass,meets is_active <> 0
+FAR-06,FAR-06-V1,min_entry_age,min_entry_age=NULL; age=28,unknown,"not stated (NULL), cannot check age >= min_entry_age"
+FAR-06,FAR-06-V1,max_entry_age,max_entry_age=55; age=28,pass,meets age <= max_entry_age
+FAR-06,FAR-06-V1,maturity_at_min_term,max_maturity_age=70; min_term_yrs=12; age=28,pass,meets age + min_term_yrs <= max_maturity_age
+FAR-06,FAR-06-V1,child_plan_needs_child,policy_type=money_back; children=[],n/a,not applicable: child plan -> a child aged <= 17
+MET-01,MET-01-V1,verified,verification_status=verified,pass,meets verification_status = 'verified'
+MET-01,MET-01-V1,active,is_active=1,pass,meets is_active <> 0
+MET-01,MET-01-V1,min_entry_age,min_entry_age=18; age=28,pass,meets age >= min_entry_age
+MET-01,MET-01-V1,max_entry_age,max_entry_age=55; age=28,pass,meets age <= max_entry_age
+MET-01,MET-01-V1,maturity_at_min_term,max_maturity_age=100; min_term_yrs=10; age=28,pass,meets age + min_term_yrs <= max_maturity_age
+MET-01,MET-01-V1,child_plan_needs_child,policy_type=pension; children=[],n/a,not applicable: child plan -> a child aged <= 17
+MET-02,MET-02-V1,verified,verification_status=verified,pass,meets verification_status = 'verified'
+MET-02,MET-02-V1,active,is_active=1,pass,meets is_active <> 0
+MET-02,MET-02-V1,min_entry_age,min_entry_age=21; age=28,pass,meets age >= min_entry_age
+MET-02,MET-02-V1,max_entry_age,max_entry_age=55; age=28,pass,meets age <= max_entry_age
+MET-02,MET-02-V1,maturity_at_min_term,max_maturity_age=NULL; min_term_yrs=12; age=28,unknown,"not stated (NULL), cannot check age + min_term_yrs <= max_maturity_age"
+MET-02,MET-02-V1,child_plan_needs_child,policy_type=child_education; children=[],fail,fails child plan -> a child aged <= 17
+MET-03,MET-03-V1,verified,verification_status=verified,pass,meets verification_status = 'verified'
+MET-03,MET-03-V1,active,is_active=1,pass,meets is_active <> 0
+MET-03,MET-03-V1,min_entry_age,min_entry_age=18; age=28,pass,meets age >= min_entry_age
+MET-03,MET-03-V1,max_entry_age,max_entry_age=55; age=28,pass,meets age <= max_entry_age
+MET-03,MET-03-V1,maturity_at_min_term,max_maturity_age=NULL; min_term_yrs=10; age=28,unknown,"not stated (NULL), cannot check age + min_term_yrs <= max_maturity_age"
+MET-03,MET-03-V1,child_plan_needs_child,policy_type=term; children=[],n/a,not applicable: child plan -> a child aged <= 17
+MET-04,MET-04-V1,verified,verification_status=verified,pass,meets verification_status = 'verified'
+MET-04,MET-04-V1,active,is_active=1,pass,meets is_active <> 0
+MET-04,MET-04-V1,min_entry_age,min_entry_age=0; age=28,pass,meets age >= min_entry_age
+MET-04,MET-04-V1,max_entry_age,max_entry_age=55; age=28,pass,meets age <= max_entry_age
+MET-04,MET-04-V1,maturity_at_min_term,max_maturity_age=NULL; min_term_yrs=16; age=28,unknown,"not stated (NULL), cannot check age + min_term_yrs <= max_maturity_age"
+MET-04,MET-04-V1,child_plan_needs_child,policy_type=endowment; children=[],n/a,not applicable: child plan -> a child aged <= 17
+MET-04,MET-04-V2,verified,verification_status=verified,pass,meets verification_status = 'verified'
+MET-04,MET-04-V2,active,is_active=1,pass,meets is_active <> 0
+MET-04,MET-04-V2,min_entry_age,min_entry_age=0; age=28,pass,meets age >= min_entry_age
+MET-04,MET-04-V2,max_entry_age,max_entry_age=55; age=28,pass,meets age <= max_entry_age
+MET-04,MET-04-V2,maturity_at_min_term,max_maturity_age=NULL; min_term_yrs=10; age=28,unknown,"not stated (NULL), cannot check age + min_term_yrs <= max_maturity_age"
+MET-04,MET-04-V2,child_plan_needs_child,policy_type=endowment; children=[],n/a,not applicable: child plan -> a child aged <= 17
+MET-05,MET-05-V1,verified,verification_status=verified,pass,meets verification_status = 'verified'
+MET-05,MET-05-V1,active,is_active=1,pass,meets is_active <> 0
+MET-05,MET-05-V1,min_entry_age,min_entry_age=1; age=28,pass,meets age >= min_entry_age
+MET-05,MET-05-V1,max_entry_age,max_entry_age=59; age=28,pass,meets age <= max_entry_age
+MET-05,MET-05-V1,maturity_at_min_term,max_maturity_age=65; min_term_yrs=1; age=28,pass,meets age + min_term_yrs <= max_maturity_age
+MET-05,MET-05-V1,child_plan_needs_child,policy_type=health_rider; children=[],n/a,not applicable: child plan -> a child aged <= 17
+MET-06,MET-06-V1,verified,verification_status=verified,pass,meets verification_status = 'verified'
+MET-06,MET-06-V1,active,is_active=1,pass,meets is_active <> 0
+MET-06,MET-06-V1,min_entry_age,min_entry_age=18; age=28,pass,meets age >= min_entry_age
+MET-06,MET-06-V1,max_entry_age,max_entry_age=54; age=28,pass,meets age <= max_entry_age
+MET-06,MET-06-V1,maturity_at_min_term,max_maturity_age=74; min_term_yrs=7; age=28,pass,meets age + min_term_yrs <= max_maturity_age
+MET-06,MET-06-V1,child_plan_needs_child,policy_type=endowment; children=[],n/a,not applicable: child plan -> a child aged <= 17
+MET-06,MET-06-V2,verified,verification_status=verified,pass,meets verification_status = 'verified'
+MET-06,MET-06-V2,active,is_active=1,pass,meets is_active <> 0
+MET-06,MET-06-V2,min_entry_age,min_entry_age=18; age=28,pass,meets age >= min_entry_age
+MET-06,MET-06-V2,max_entry_age,max_entry_age=54; age=28,pass,meets age <= max_entry_age
+MET-06,MET-06-V2,maturity_at_min_term,max_maturity_age=74; min_term_yrs=7; age=28,pass,meets age + min_term_yrs <= max_maturity_age
+MET-06,MET-06-V2,child_plan_needs_child,policy_type=endowment; children=[],n/a,not applicable: child plan -> a child aged <= 17
+MET-06,MET-06-V3,verified,verification_status=verified,pass,meets verification_status = 'verified'
+MET-06,MET-06-V3,active,is_active=1,pass,meets is_active <> 0
+MET-06,MET-06-V3,min_entry_age,min_entry_age=18; age=28,pass,meets age >= min_entry_age
+MET-06,MET-06-V3,max_entry_age,max_entry_age=54; age=28,pass,meets age <= max_entry_age
+MET-06,MET-06-V3,maturity_at_min_term,max_maturity_age=74; min_term_yrs=7; age=28,pass,meets age + min_term_yrs <= max_maturity_age
+MET-06,MET-06-V3,child_plan_needs_child,policy_type=endowment; children=[],n/a,not applicable: child plan -> a child aged <= 17
+MET-06,MET-06-V4,verified,verification_status=verified,pass,meets verification_status = 'verified'
+MET-06,MET-06-V4,active,is_active=1,pass,meets is_active <> 0
+MET-06,MET-06-V4,min_entry_age,min_entry_age=18; age=28,pass,meets age >= min_entry_age
+MET-06,MET-06-V4,max_entry_age,max_entry_age=63; age=28,pass,meets age <= max_entry_age
+MET-06,MET-06-V4,maturity_at_min_term,max_maturity_age=83; min_term_yrs=7; age=28,pass,meets age + min_term_yrs <= max_maturity_age
+MET-06,MET-06-V4,child_plan_needs_child,policy_type=endowment; children=[],n/a,not applicable: child plan -> a child aged <= 17
+MET-07,MET-07-V1,verified,verification_status=verified,pass,meets verification_status = 'verified'
+MET-07,MET-07-V1,active,is_active=1,pass,meets is_active <> 0
+MET-07,MET-07-V1,min_entry_age,min_entry_age=18; age=28,pass,meets age >= min_entry_age
+MET-07,MET-07-V1,max_entry_age,max_entry_age=63; age=28,pass,meets age <= max_entry_age
+MET-07,MET-07-V1,maturity_at_min_term,max_maturity_age=NULL; min_term_yrs=7; age=28,unknown,"not stated (NULL), cannot check age + min_term_yrs <= max_maturity_age"
+MET-07,MET-07-V1,child_plan_needs_child,policy_type=endowment; children=[],n/a,not applicable: child plan -> a child aged <= 17
+MET-08,MET-08-V1,verified,verification_status=verified,pass,meets verification_status = 'verified'
+MET-08,MET-08-V1,active,is_active=1,pass,meets is_active <> 0
+MET-08,MET-08-V1,min_entry_age,min_entry_age=18; age=28,pass,meets age >= min_entry_age
+MET-08,MET-08-V1,max_entry_age,max_entry_age=54; age=28,pass,meets age <= max_entry_age
+MET-08,MET-08-V1,maturity_at_min_term,max_maturity_age=NULL; min_term_yrs=7; age=28,unknown,"not stated (NULL), cannot check age + min_term_yrs <= max_maturity_age"
+MET-08,MET-08-V1,child_plan_needs_child,policy_type=endowment; children=[],n/a,not applicable: child plan -> a child aged <= 17
+MET-08,MET-08-V2,verified,verification_status=verified,pass,meets verification_status = 'verified'
+MET-08,MET-08-V2,active,is_active=1,pass,meets is_active <> 0
+MET-08,MET-08-V2,min_entry_age,min_entry_age=18; age=28,pass,meets age >= min_entry_age
+MET-08,MET-08-V2,max_entry_age,max_entry_age=54; age=28,pass,meets age <= max_entry_age
+MET-08,MET-08-V2,maturity_at_min_term,max_maturity_age=NULL; min_term_yrs=7; age=28,unknown,"not stated (NULL), cannot check age + min_term_yrs <= max_maturity_age"
+MET-08,MET-08-V2,child_plan_needs_child,policy_type=endowment; children=[],n/a,not applicable: child plan -> a child aged <= 17
+MET-08,MET-08-V3,verified,verification_status=verified,pass,meets verification_status = 'verified'
+MET-08,MET-08-V3,active,is_active=1,pass,meets is_active <> 0
+MET-08,MET-08-V3,min_entry_age,min_entry_age=18; age=28,pass,meets age >= min_entry_age
+MET-08,MET-08-V3,max_entry_age,max_entry_age=54; age=28,pass,meets age <= max_entry_age
+MET-08,MET-08-V3,maturity_at_min_term,max_maturity_age=NULL; min_term_yrs=7; age=28,unknown,"not stated (NULL), cannot check age + min_term_yrs <= max_maturity_age"
+MET-08,MET-08-V3,child_plan_needs_child,policy_type=endowment; children=[],n/a,not applicable: child plan -> a child aged <= 17
+NLI-01,NLI-01-V1,verified,verification_status=verified,pass,meets verification_status = 'verified'
+NLI-01,NLI-01-V1,active,is_active=1,pass,meets is_active <> 0
+NLI-01,NLI-01-V1,min_entry_age,min_entry_age=21; age=28,pass,meets age >= min_entry_age
+NLI-01,NLI-01-V1,max_entry_age,max_entry_age=55; age=28,pass,meets age <= max_entry_age
+NLI-01,NLI-01-V1,maturity_at_min_term,max_maturity_age=NULL; min_term_yrs=10; age=28,unknown,"not stated (NULL), cannot check age + min_term_yrs <= max_maturity_age"
+NLI-01,NLI-01-V1,child_plan_needs_child,policy_type=child_education; children=[],fail,fails child plan -> a child aged <= 17
+NLI-02,NLI-02-V1,verified,verification_status=verified,pass,meets verification_status = 'verified'
+NLI-02,NLI-02-V1,active,is_active=1,pass,meets is_active <> 0
+NLI-02,NLI-02-V1,min_entry_age,min_entry_age=18; age=28,pass,meets age >= min_entry_age
+NLI-02,NLI-02-V1,max_entry_age,max_entry_age=60; age=28,pass,meets age <= max_entry_age
+NLI-02,NLI-02-V1,maturity_at_min_term,max_maturity_age=70; min_term_yrs=10; age=28,pass,meets age + min_term_yrs <= max_maturity_age
+NLI-02,NLI-02-V1,child_plan_needs_child,policy_type=endowment; children=[],n/a,not applicable: child plan -> a child aged <= 17
+NLI-03,NLI-03-V1,verified,verification_status=verified,pass,meets verification_status = 'verified'
+NLI-03,NLI-03-V1,active,is_active=1,pass,meets is_active <> 0
+NLI-03,NLI-03-V1,min_entry_age,min_entry_age=18; age=28,pass,meets age >= min_entry_age
+NLI-03,NLI-03-V1,max_entry_age,max_entry_age=55; age=28,pass,meets age <= max_entry_age
+NLI-03,NLI-03-V1,maturity_at_min_term,max_maturity_age=70; min_term_yrs=10; age=28,pass,meets age + min_term_yrs <= max_maturity_age
+NLI-03,NLI-03-V1,child_plan_needs_child,policy_type=money_back; children=[],n/a,not applicable: child plan -> a child aged <= 17
+NLI-04,NLI-04-V1,verified,verification_status=verified,pass,meets verification_status = 'verified'
+NLI-04,NLI-04-V1,active,is_active=1,pass,meets is_active <> 0
+NLI-04,NLI-04-V1,min_entry_age,min_entry_age=NULL; age=28,unknown,"not stated (NULL), cannot check age >= min_entry_age"
+NLI-04,NLI-04-V1,max_entry_age,max_entry_age=NULL; age=28,unknown,"not stated (NULL), cannot check age <= max_entry_age"
+NLI-04,NLI-04-V1,maturity_at_min_term,max_maturity_age=60; min_term_yrs=NULL; age=28,unknown,"not stated (NULL), cannot check age + min_term_yrs <= max_maturity_age"
+NLI-04,NLI-04-V1,child_plan_needs_child,policy_type=other; children=[],n/a,not applicable: child plan -> a child aged <= 17
+NLI-05,NLI-05-V1,verified,verification_status=verified,pass,meets verification_status = 'verified'
+NLI-05,NLI-05-V1,active,is_active=1,pass,meets is_active <> 0
+NLI-05,NLI-05-V1,min_entry_age,min_entry_age=18; age=28,pass,meets age >= min_entry_age
+NLI-05,NLI-05-V1,max_entry_age,max_entry_age=56; age=28,pass,meets age <= max_entry_age
+NLI-05,NLI-05-V1,maturity_at_min_term,max_maturity_age=62; min_term_yrs=6; age=28,pass,meets age + min_term_yrs <= max_maturity_age
+NLI-05,NLI-05-V1,child_plan_needs_child,policy_type=endowment; children=[],n/a,not applicable: child plan -> a child aged <= 17
+NLI-06,NLI-06-V1,verified,verification_status=verified,pass,meets verification_status = 'verified'
+NLI-06,NLI-06-V1,active,is_active=1,pass,meets is_active <> 0
+NLI-06,NLI-06-V1,min_entry_age,min_entry_age=18; age=28,pass,meets age >= min_entry_age
+NLI-06,NLI-06-V1,max_entry_age,max_entry_age=55; age=28,pass,meets age <= max_entry_age
+NLI-06,NLI-06-V1,maturity_at_min_term,max_maturity_age=70; min_term_yrs=12; age=28,pass,meets age + min_term_yrs <= max_maturity_age
+NLI-06,NLI-06-V1,child_plan_needs_child,policy_type=money_back; children=[],n/a,not applicable: child plan -> a child aged <= 17
+FAR-01,FAR-01-V1,payment_mode,,n/a,no payment mode preference
+FAR-01,FAR-01-V1,term,term=30; min=5 max=NULL allowed=NULL max_maturity=60,pass,term within the stated range
+FAR-01,FAR-01-V1,cover_capacity,"need=13,650,000; max_sum_assured=NULL",unknown,maximum sum assured not stated
+FAR-01,FAR-01-V1,health,has_health_cover=NULL; has_critical_illness=NULL; has_hospitalization=NULL,unknown,health cover not stated
+FAR-01,FAR-01-V1,budget,"est=1,728/yr (stated_minimum); budget=12,000/yr",pass,within budget: stated minimum annual premium
+FAR-01,FAR-01-V1,islamic,,n/a,islamic_pref=any
+FAR-01,FAR-01-V1,purpose,"policy_type=pension; protection:pass, health:fail",pass,serves ['protection']
+FAR-01,FAR-01-V1,decision,fit=0.7439,kept,passes mandatory rules and every active soft rule
+FAR-02,FAR-02-V1,decision,,excluded,fails ['child_plan_needs_child']
+FAR-03,FAR-03-V1,payment_mode,,n/a,no payment mode preference
+FAR-03,FAR-03-V1,term,"term=30; min=10 max=30 allowed=['10', '11', '12', '13', '14', '15', '20', '25', '30'] max_maturity=70",pass,term 30 is an allowed term
+FAR-03,FAR-03-V1,cover_capacity,"need=13,650,000; max_sum_assured=NULL",unknown,maximum sum assured not stated
+FAR-03,FAR-03-V1,health,has_health_cover=NULL; has_critical_illness=NULL; has_hospitalization=NULL,unknown,health cover not stated
+FAR-03,FAR-03-V1,budget,"est=1,026/yr (stated_minimum); budget=12,000/yr",pass,within budget: stated minimum annual premium
+FAR-03,FAR-03-V1,islamic,,n/a,islamic_pref=any
+FAR-03,FAR-03-V1,purpose,"policy_type=endowment; protection:pass, health:fail",pass,serves ['protection']
+FAR-03,FAR-03-V1,decision,fit=0.7439,kept,passes mandatory rules and every active soft rule
+FAR-04,FAR-04-V1,payment_mode,,n/a,no payment mode preference
+FAR-04,FAR-04-V1,term,"term=30; min=5 max=10 allowed=['5', '6', '7', '8', '9', '10'] max_maturity=67",fail,"term 30 not in allowed terms [5, 6, 7, 8, 9, 10]"
+FAR-04,FAR-04-V1,cover_capacity,"need=13,650,000; max_sum_assured=NULL",unknown,maximum sum assured not stated
+FAR-04,FAR-04-V1,health,has_health_cover=NULL; has_critical_illness=NULL; has_hospitalization=NULL,unknown,health cover not stated
+FAR-04,FAR-04-V1,budget,"est=unknown; budget=12,000/yr",unknown,no rate row or stated minimum (premium_source=none)
+FAR-04,FAR-04-V1,islamic,,n/a,islamic_pref=any
+FAR-04,FAR-04-V1,purpose,"policy_type=endowment; protection:pass, health:fail",pass,serves ['protection']
+FAR-04,FAR-04-V1,decision,,excluded,fails ['term']
+FAR-05,FAR-05-V1,payment_mode,,n/a,no payment mode preference
+FAR-05,FAR-05-V1,term,"term=30; min=10 max=15 allowed=['10', '15'] max_maturity=60",fail,"term 30 not in allowed terms [10, 15]"
+FAR-05,FAR-05-V1,cover_capacity,"need=13,650,000; max_sum_assured=200000",fail,"max cover 200,000 < need 13,650,000"
+FAR-05,FAR-05-V1,health,has_health_cover=NULL; has_critical_illness=NULL; has_hospitalization=NULL,unknown,health cover not stated
+FAR-05,FAR-05-V1,budget,"est=unknown; budget=12,000/yr",unknown,no rate row or stated minimum (premium_source=none)
+FAR-05,FAR-05-V1,islamic,,n/a,islamic_pref=any
+FAR-05,FAR-05-V1,purpose,"policy_type=endowment; protection:pass, health:fail",pass,serves ['protection']
+FAR-05,FAR-05-V1,decision,,excluded,"fails ['term', 'cover_capacity']"
+FAR-06,FAR-06-V1,payment_mode,,n/a,no payment mode preference
+FAR-06,FAR-06-V1,term,"term=30; min=12 max=28 allowed=['12', '16', '20', '24', '28'] max_maturity=70",fail,"term 30 not in allowed terms [12, 16, 20, 24, 28]"
+FAR-06,FAR-06-V1,cover_capacity,"need=13,650,000; max_sum_assured=NULL",unknown,maximum sum assured not stated
+FAR-06,FAR-06-V1,health,has_health_cover=NULL; has_critical_illness=NULL; has_hospitalization=NULL,unknown,health cover not stated
+FAR-06,FAR-06-V1,budget,"est=1,476/yr (stated_minimum); budget=12,000/yr",pass,within budget: stated minimum annual premium
+FAR-06,FAR-06-V1,islamic,,n/a,islamic_pref=any
+FAR-06,FAR-06-V1,purpose,"policy_type=money_back; protection:pass, health:fail",pass,serves ['protection']
+FAR-06,FAR-06-V1,decision,,excluded,fails ['term']
+MET-01,MET-01-V1,payment_mode,,n/a,no payment mode preference
+MET-01,MET-01-V1,term,term=30; min=10 max=20 allowed=NULL max_maturity=100,fail,term 30 > max term 20
+MET-01,MET-01-V1,cover_capacity,"need=13,650,000; max_sum_assured=NULL",unknown,maximum sum assured not stated
+MET-01,MET-01-V1,health,has_health_cover=1; has_critical_illness=1; has_hospitalization=1; health riders=['Personal Accident Coverage'],pass,health / critical illness / hospital cover in the plan or a rider
+MET-01,MET-01-V1,budget,"est=unknown; budget=12,000/yr",unknown,no rate row or stated minimum (premium_source=example_only)
+MET-01,MET-01-V1,islamic,,n/a,islamic_pref=any
+MET-01,MET-01-V1,purpose,"policy_type=pension; protection:pass, health:pass",pass,"serves ['protection', 'health']"
+MET-01,MET-01-V1,decision,,excluded,fails ['term']
+MET-02,MET-02-V1,decision,,excluded,fails ['child_plan_needs_child']
+MET-03,MET-03-V1,payment_mode,,n/a,no payment mode preference
+MET-03,MET-03-V1,term,term=30; min=10 max=10 allowed=['10'] max_maturity=NULL,fail,term 30 not in allowed terms [10]
+MET-03,MET-03-V1,cover_capacity,"need=13,650,000; max_sum_assured=2000000",fail,"max cover 2,000,000 < need 13,650,000"
+MET-03,MET-03-V1,health,has_health_cover=1; has_critical_illness=1; has_hospitalization=NULL,pass,health / critical illness / hospital cover in the plan or a rider
+MET-03,MET-03-V1,budget,"est=8,664/yr (rate_table); budget=12,000/yr",pass,"within budget: 28.88/1,000 SA x min SA 300,000 (age 28, term 10; gender not asked: lower of the yearly male/female rates)"
+MET-03,MET-03-V1,islamic,,n/a,islamic_pref=any
+MET-03,MET-03-V1,purpose,"policy_type=term; protection:pass, health:pass",pass,"serves ['protection', 'health']"
+MET-03,MET-03-V1,decision,,excluded,"fails ['term', 'cover_capacity']"
+MET-04,MET-04-V1,payment_mode,,n/a,no payment mode preference
+MET-04,MET-04-V1,term,"term=30; min=16 max=30 allowed=['16', '17', '18', '19', '20', '25', '30'] max_maturity=NULL",pass,term 30 is an allowed term
+MET-04,MET-04-V1,cover_capacity,"need=13,650,000; max_sum_assured=NULL",unknown,maximum sum assured not stated
+MET-04,MET-04-V1,health,"has_health_cover=1; has_critical_illness=1; has_hospitalization=1; health riders=['HC (Hospital Care)', 'Medicare', 'CC (Critical Illness)']",pass,health / critical illness / hospital cover in the plan or a rider
+MET-04,MET-04-V1,budget,"est=unknown; budget=12,000/yr",unknown,no rate row or stated minimum (premium_source=none)
+MET-04,MET-04-V1,islamic,,n/a,islamic_pref=any
+MET-04,MET-04-V1,purpose,"policy_type=endowment; protection:pass, health:pass",pass,"serves ['protection', 'health']"
+MET-04,MET-04-V1,decision,fit=0.8354,kept,passes mandatory rules and every active soft rule
+MET-04,MET-04-V2,payment_mode,,n/a,no payment mode preference
+MET-04,MET-04-V2,term,"term=30; min=10 max=30 allowed=['10', '11', '12', '13', '14', '15', '16', '17', '18', '19', '20', '25', '30'] max_maturity=NULL",pass,term 30 is an allowed term
+MET-04,MET-04-V2,cover_capacity,"need=13,650,000; max_sum_assured=NULL",unknown,maximum sum assured not stated
+MET-04,MET-04-V2,health,"has_health_cover=1; has_critical_illness=1; has_hospitalization=1; health riders=['HC (Hospital Care)', 'Medicare', 'CC (Critical Illness)']",pass,health / critical illness / hospital cover in the plan or a rider
+MET-04,MET-04-V2,budget,"est=unknown; budget=12,000/yr",unknown,no rate row or stated minimum (premium_source=none)
+MET-04,MET-04-V2,islamic,,n/a,islamic_pref=any
+MET-04,MET-04-V2,purpose,"policy_type=endowment; protection:pass, health:pass",pass,"serves ['protection', 'health']"
+MET-04,MET-04-V2,decision,fit=0.8354,kept,passes mandatory rules and every active soft rule
+MET-05,MET-05-V1,payment_mode,,n/a,no payment mode preference
+MET-05,MET-05-V1,term,term=30; min=1 max=1 allowed=['1'] max_maturity=65,fail,term 30 not in allowed terms [1]
+MET-05,MET-05-V1,cover_capacity,"need=13,650,000; max_sum_assured=NULL",unknown,maximum sum assured not stated
+MET-05,MET-05-V1,health,has_health_cover=1; has_critical_illness=1; has_hospitalization=1; health riders=['Hospital Care'],pass,health / critical illness / hospital cover in the plan or a rider
+MET-05,MET-05-V1,budget,"est=unknown; budget=12,000/yr",unknown,no rate row or stated minimum (premium_source=rate_table)
+MET-05,MET-05-V1,islamic,,n/a,islamic_pref=any
+MET-05,MET-05-V1,purpose,"policy_type=health_rider; protection:fail, health:pass",pass,serves ['health']
+MET-05,MET-05-V1,decision,,excluded,fails ['term']
+MET-06,MET-06-V1,payment_mode,,n/a,no payment mode preference
+MET-06,MET-06-V1,term,term=30; min=7 max=20 allowed=NULL max_maturity=74,fail,term 30 > max term 20
+MET-06,MET-06-V1,cover_capacity,"need=13,650,000; max_sum_assured=NULL",unknown,maximum sum assured not stated
+MET-06,MET-06-V1,health,"has_health_cover=1; has_critical_illness=1; has_hospitalization=1; health riders=['Hospitalization Daily Benefit', 'Critical Illness Benefit', 'Waiver of Premium Benefit']",pass,health / critical illness / hospital cover in the plan or a rider
+MET-06,MET-06-V1,budget,"est=60,000/yr (stated_minimum); budget=12,000/yr",fail,over budget: stated minimum annual premium
+MET-06,MET-06-V1,islamic,,n/a,islamic_pref=any
+MET-06,MET-06-V1,purpose,"policy_type=endowment; protection:pass, health:pass",pass,"serves ['protection', 'health']"
+MET-06,MET-06-V1,decision,,excluded,"fails ['term', 'budget']"
+MET-06,MET-06-V2,payment_mode,,n/a,no payment mode preference
+MET-06,MET-06-V2,term,term=30; min=7 max=20 allowed=NULL max_maturity=74,fail,term 30 > max term 20
+MET-06,MET-06-V2,cover_capacity,"need=13,650,000; max_sum_assured=NULL",unknown,maximum sum assured not stated
+MET-06,MET-06-V2,health,"has_health_cover=1; has_critical_illness=1; has_hospitalization=0; health riders=['Critical Illness Benefit', 'Waiver of Premium Benefit']",pass,health / critical illness / hospital cover in the plan or a rider
+MET-06,MET-06-V2,budget,"est=24,000/yr (stated_minimum); budget=12,000/yr",fail,over budget: stated minimum annual premium
+MET-06,MET-06-V2,islamic,,n/a,islamic_pref=any
+MET-06,MET-06-V2,purpose,"policy_type=endowment; protection:pass, health:pass",pass,"serves ['protection', 'health']"
+MET-06,MET-06-V2,decision,,excluded,"fails ['term', 'budget']"
+MET-06,MET-06-V3,payment_mode,,n/a,no payment mode preference
+MET-06,MET-06-V3,term,term=30; min=7 max=20 allowed=NULL max_maturity=74,fail,term 30 > max term 20
+MET-06,MET-06-V3,cover_capacity,"need=13,650,000; max_sum_assured=NULL",unknown,maximum sum assured not stated
+MET-06,MET-06-V3,health,"has_health_cover=0; has_critical_illness=0; has_hospitalization=0; health riders=['Critical Illness Benefit', 'Waiver of Premium Benefit']",pass,health / critical illness / hospital cover in the plan or a rider
+MET-06,MET-06-V3,budget,"est=24,000/yr (stated_minimum); budget=12,000/yr",fail,over budget: stated minimum annual premium
+MET-06,MET-06-V3,islamic,,n/a,islamic_pref=any
+MET-06,MET-06-V3,purpose,"policy_type=endowment; protection:pass, health:fail",pass,serves ['protection']
+MET-06,MET-06-V3,decision,,excluded,"fails ['term', 'budget']"
+MET-06,MET-06-V4,payment_mode,,n/a,no payment mode preference
+MET-06,MET-06-V4,term,term=30; min=7 max=20 allowed=NULL max_maturity=83,fail,term 30 > max term 20
+MET-06,MET-06-V4,cover_capacity,"need=13,650,000; max_sum_assured=NULL",unknown,maximum sum assured not stated
+MET-06,MET-06-V4,health,"has_health_cover=0; has_critical_illness=0; has_hospitalization=0; health riders=['Critical Illness Benefit', 'Waiver of Premium Benefit']",pass,health / critical illness / hospital cover in the plan or a rider
+MET-06,MET-06-V4,budget,"est=24,000/yr (stated_minimum); budget=12,000/yr",fail,over budget: stated minimum annual premium
+MET-06,MET-06-V4,islamic,,n/a,islamic_pref=any
+MET-06,MET-06-V4,purpose,"policy_type=endowment; protection:pass, health:fail",pass,serves ['protection']
+MET-06,MET-06-V4,decision,,excluded,"fails ['term', 'budget']"
+MET-07,MET-07-V1,payment_mode,,n/a,no payment mode preference
+MET-07,MET-07-V1,term,term=30; min=7 max=25 allowed=NULL max_maturity=NULL,fail,term 30 > max term 25
+MET-07,MET-07-V1,cover_capacity,"need=13,650,000; max_sum_assured=NULL",unknown,maximum sum assured not stated
+MET-07,MET-07-V1,health,"has_health_cover=1; has_critical_illness=1; has_hospitalization=1; health riders=['Accidental Medical Reimbursement', 'In-Hospital Daily Income', 'Critical Illness (Health Essential)', 'Critical Care (Health Extensive)']",pass,health / critical illness / hospital cover in the plan or a rider
+MET-07,MET-07-V1,budget,"est=48,000/yr (stated_minimum); budget=12,000/yr",fail,over budget: stated minimum annual premium
+MET-07,MET-07-V1,islamic,,n/a,islamic_pref=any
+MET-07,MET-07-V1,purpose,"policy_type=endowment; protection:pass, health:pass",pass,"serves ['protection', 'health']"
+MET-07,MET-07-V1,decision,,excluded,"fails ['term', 'budget']"
+MET-08,MET-08-V1,payment_mode,,n/a,no payment mode preference
+MET-08,MET-08-V1,term,"term=30; min=7 max=12 allowed=['7', '8', '9', '10', '11', '12'] max_maturity=NULL",fail,"term 30 not in allowed terms [7, 8, 9, 10, 11, 12]"
+MET-08,MET-08-V1,cover_capacity,"need=13,650,000; max_sum_assured=NULL",unknown,maximum sum assured not stated
+MET-08,MET-08-V1,health,has_health_cover=1; has_critical_illness=1; has_hospitalization=NULL; health riders=['Critical Guard'],pass,health / critical illness / hospital cover in the plan or a rider
+MET-08,MET-08-V1,budget,"est=24,000/yr (stated_minimum); budget=12,000/yr",fail,over budget: stated minimum annual premium
+MET-08,MET-08-V1,islamic,,n/a,islamic_pref=any
+MET-08,MET-08-V1,purpose,"policy_type=endowment; protection:pass, health:pass",pass,"serves ['protection', 'health']"
+MET-08,MET-08-V1,decision,,excluded,"fails ['term', 'budget']"
+MET-08,MET-08-V2,payment_mode,,n/a,no payment mode preference
+MET-08,MET-08-V2,term,"term=30; min=7 max=12 allowed=['7', '8', '9', '10', '11', '12'] max_maturity=NULL",fail,"term 30 not in allowed terms [7, 8, 9, 10, 11, 12]"
+MET-08,MET-08-V2,cover_capacity,"need=13,650,000; max_sum_assured=NULL",unknown,maximum sum assured not stated
+MET-08,MET-08-V2,health,has_health_cover=0; has_critical_illness=0; has_hospitalization=NULL,unknown,health cover not stated
+MET-08,MET-08-V2,budget,"est=24,000/yr (stated_minimum); budget=12,000/yr",fail,over budget: stated minimum annual premium
+MET-08,MET-08-V2,islamic,,n/a,islamic_pref=any
+MET-08,MET-08-V2,purpose,"policy_type=endowment; protection:pass, health:fail",pass,serves ['protection']
+MET-08,MET-08-V2,decision,,excluded,"fails ['term', 'budget']"
+MET-08,MET-08-V3,payment_mode,,n/a,no payment mode preference
+MET-08,MET-08-V3,term,"term=30; min=7 max=12 allowed=['7', '8', '9', '10', '11', '12'] max_maturity=NULL",fail,"term 30 not in allowed terms [7, 8, 9, 10, 11, 12]"
+MET-08,MET-08-V3,cover_capacity,"need=13,650,000; max_sum_assured=NULL",unknown,maximum sum assured not stated
+MET-08,MET-08-V3,health,has_health_cover=0; has_critical_illness=0; has_hospitalization=NULL,unknown,health cover not stated
+MET-08,MET-08-V3,budget,"est=24,000/yr (stated_minimum); budget=12,000/yr",fail,over budget: stated minimum annual premium
+MET-08,MET-08-V3,islamic,,n/a,islamic_pref=any
+MET-08,MET-08-V3,purpose,"policy_type=endowment; protection:pass, health:fail",pass,serves ['protection']
+MET-08,MET-08-V3,decision,,excluded,"fails ['term', 'budget']"
+NLI-01,NLI-01-V1,decision,,excluded,fails ['child_plan_needs_child']
+NLI-02,NLI-02-V1,payment_mode,,n/a,no payment mode preference
+NLI-02,NLI-02-V1,term,"term=30; min=10 max=35 allowed=['10', '15', '20', '25', '30', '35'] max_maturity=70",pass,term 30 is an allowed term
+NLI-02,NLI-02-V1,cover_capacity,"need=13,650,000; max_sum_assured=NULL",unknown,maximum sum assured not stated
+NLI-02,NLI-02-V1,health,has_health_cover=1; has_critical_illness=NULL; has_hospitalization=1; health riders=['HI'],pass,health / critical illness / hospital cover in the plan or a rider
+NLI-02,NLI-02-V1,budget,"est=unknown; budget=12,000/yr",unknown,no rate row or stated minimum (premium_source=none)
+NLI-02,NLI-02-V1,islamic,,n/a,islamic_pref=any
+NLI-02,NLI-02-V1,purpose,"policy_type=endowment; protection:pass, health:pass",pass,"serves ['protection', 'health']"
+NLI-02,NLI-02-V1,decision,fit=0.8354,kept,passes mandatory rules and every active soft rule
+NLI-03,NLI-03-V1,payment_mode,,n/a,no payment mode preference
+NLI-03,NLI-03-V1,term,"term=30; min=10 max=30 allowed=['10', '15', '20', '25', '30'] max_maturity=70",pass,term 30 is an allowed term
+NLI-03,NLI-03-V1,cover_capacity,"need=13,650,000; max_sum_assured=NULL",unknown,maximum sum assured not stated
+NLI-03,NLI-03-V1,health,has_health_cover=NULL; has_critical_illness=NULL; has_hospitalization=NULL,unknown,health cover not stated
+NLI-03,NLI-03-V1,budget,"est=unknown; budget=12,000/yr",unknown,no rate row or stated minimum (premium_source=none)
+NLI-03,NLI-03-V1,islamic,,n/a,islamic_pref=any
+NLI-03,NLI-03-V1,purpose,"policy_type=money_back; protection:pass, health:fail",pass,serves ['protection']
+NLI-03,NLI-03-V1,decision,fit=0.622,kept,passes mandatory rules and every active soft rule
+NLI-04,NLI-04-V1,payment_mode,,n/a,no payment mode preference
+NLI-04,NLI-04-V1,term,term=30; min=NULL max=NULL allowed=NULL max_maturity=60,unknown,term range not fully stated
+NLI-04,NLI-04-V1,cover_capacity,"need=13,650,000; max_sum_assured=100000",fail,"max cover 100,000 < need 13,650,000"
+NLI-04,NLI-04-V1,health,has_health_cover=1; has_critical_illness=NULL; has_hospitalization=1,pass,health / critical illness / hospital cover in the plan or a rider
+NLI-04,NLI-04-V1,budget,"est=unknown; budget=12,000/yr",unknown,no rate row or stated minimum (premium_source=none)
+NLI-04,NLI-04-V1,islamic,,n/a,islamic_pref=any
+NLI-04,NLI-04-V1,purpose,"policy_type=other; protection:fail, health:pass",pass,serves ['health']
+NLI-04,NLI-04-V1,decision,,excluded,fails ['cover_capacity']
+NLI-05,NLI-05-V1,payment_mode,,n/a,no payment mode preference
+NLI-05,NLI-05-V1,term,"term=30; min=6 max=15 allowed=['6', '8', '10', '12', '15'] max_maturity=62",fail,"term 30 not in allowed terms [6, 8, 10, 12, 15]"
+NLI-05,NLI-05-V1,cover_capacity,"need=13,650,000; max_sum_assured=NULL",unknown,maximum sum assured not stated
+NLI-05,NLI-05-V1,health,has_health_cover=NULL; has_critical_illness=NULL; has_hospitalization=NULL,unknown,health cover not stated
+NLI-05,NLI-05-V1,budget,"est=unknown; budget=12,000/yr",unknown,no rate row or stated minimum (premium_source=none)
+NLI-05,NLI-05-V1,islamic,,n/a,islamic_pref=any
+NLI-05,NLI-05-V1,purpose,"policy_type=endowment; protection:pass, health:fail",pass,serves ['protection']
+NLI-05,NLI-05-V1,decision,,excluded,fails ['term']
+NLI-06,NLI-06-V1,payment_mode,,n/a,no payment mode preference
+NLI-06,NLI-06-V1,term,"term=30; min=12 max=24 allowed=['12', '15', '18', '21', '24'] max_maturity=70",fail,"term 30 not in allowed terms [12, 15, 18, 21, 24]"
+NLI-06,NLI-06-V1,cover_capacity,"need=13,650,000; max_sum_assured=NULL",unknown,maximum sum assured not stated
+NLI-06,NLI-06-V1,health,has_health_cover=NULL; has_critical_illness=NULL; has_hospitalization=NULL,unknown,health cover not stated
+NLI-06,NLI-06-V1,budget,"est=unknown; budget=12,000/yr",unknown,no rate row or stated minimum (premium_source=none)
+NLI-06,NLI-06-V1,islamic,,n/a,islamic_pref=any
+NLI-06,NLI-06-V1,purpose,"policy_type=money_back; protection:pass, health:fail",pass,serves ['protection']
+NLI-06,NLI-06-V1,decision,,excluded,fails ['term']
+FAR-01,FAR-01-V1,policy_decision,kept variants=['FAR-01-V1']; fit=0.7439,unverified,a mandatory field is not stated: confirm with insurer
+FAR-02,,policy_decision,,excluded,no variant kept
+FAR-03,FAR-03-V1,policy_decision,kept variants=['FAR-03-V1']; fit=0.7439,unverified,a mandatory field is not stated: confirm with insurer
+FAR-04,,policy_decision,,excluded,no variant kept
+FAR-05,,policy_decision,,excluded,no variant kept
+FAR-06,,policy_decision,,excluded,no variant kept
+MET-01,,policy_decision,,excluded,no variant kept
+MET-02,,policy_decision,,excluded,no variant kept
+MET-03,,policy_decision,,excluded,no variant kept
+MET-04,MET-04-V1,policy_decision,"kept variants=['MET-04-V1', 'MET-04-V2']; fit=0.8354",unverified,a mandatory field is not stated: confirm with insurer
+MET-05,,policy_decision,,excluded,no variant kept
+MET-06,,policy_decision,,excluded,no variant kept
+MET-07,,policy_decision,,excluded,no variant kept
+MET-08,,policy_decision,,excluded,no variant kept
+NLI-01,,policy_decision,,excluded,no variant kept
+NLI-02,NLI-02-V1,policy_decision,kept variants=['NLI-02-V1']; fit=0.8354,eligible,all mandatory fields stated
+NLI-03,NLI-03-V1,policy_decision,kept variants=['NLI-03-V1']; fit=0.622,eligible,all mandatory fields stated
+NLI-04,,policy_decision,,excluded,no variant kept
+NLI-05,,policy_decision,,excluded,no variant kept
+NLI-06,,policy_decision,,excluded,no variant kept

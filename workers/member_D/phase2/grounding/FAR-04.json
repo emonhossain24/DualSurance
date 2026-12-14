@@ -1,0 +1,20 @@
+{
+  "created_at": "2026-12-03T10:25:53+00:00",
+  "facts_sha256": "ba891b2becc6eee8f328215ef6eea078d55858a82faf91c977fdf86d52ae154b",
+  "final_unsupported": [],
+  "first_unsupported": [
+    {
+      "heading": "11. Ideal customer profile",
+      "reason": "This sentence evaluates suitability for unstated features and exclusions not present in the source document.",
+      "sentence": "It is not suitable for individuals seeking long-term coverage beyond age 67, health or critical illness protection, or specialized child education and retirement benefits.",
+      "sentence_no": 15
+    }
+  ],
+  "model_grounding": "models/gemini-3.5-flash-lite",
+  "model_summary": "models/gemini-3.5-flash-lite",
+  "n_regens": 1,
+  "pdf": "fareast_endowment_assurance_short.pdf",
+  "policy_id": "FAR-04",
+  "status": "pass_after_regen",
+  "summary_sha256": "fb43d0a68e23dcbea3fb1d46bb75bcd34848d621459483b4f028ec5bc4971f72"
+}

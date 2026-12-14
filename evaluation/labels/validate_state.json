@@ -1,0 +1,11 @@
+{
+  "created_at": "2026-12-09T11:53:17+00:00",
+  "errors": [],
+  "files": {
+    "E1.xlsx": "24c857c0c9d46cb5beeb9afc87d60e87cb31fdda40f7529e4ab640c12982ea28"
+  },
+  "min_experts": 1,
+  "passed": true,
+  "scenarios_sha256": "6d7bc78f873747d4c2f3be8c8d951129e6ea956bdf2d10fb1041f6bd4b1e64bd",
+  "warnings": []
+}

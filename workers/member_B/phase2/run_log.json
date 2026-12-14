@@ -1,0 +1,105 @@
+{
+  "created_at": "2026-12-03T09:48:56+00:00",
+  "embedded": {
+    "n": 5,
+    "reused": false,
+    "revision": "5617a9f61b028005a4858fdac845db406aefb181"
+  },
+  "fallbacks": [
+    "CUDA not available: embedding on CPU (slower, same vectors up to float error)"
+  ],
+  "grounding_status_counts": {
+    "pass": 4,
+    "pass_after_regen": 1
+  },
+  "ids": [
+    "FAR-02",
+    "FAR-06",
+    "MET-04",
+    "NLI-01",
+    "NLI-05"
+  ],
+  "ids_this_run": [
+    "FAR-02",
+    "FAR-06",
+    "MET-04",
+    "NLI-01",
+    "NLI-05"
+  ],
+  "llm_stats_delta": {
+    "cache_misses": 6,
+    "calls": 7,
+    "retries": 1,
+    "tokens_in": 28009,
+    "tokens_out": 1808,
+    "upload_reuse": 3,
+    "uploads": 3
+  },
+  "models_used": [
+    "models/gemini-3.5-flash-lite",
+    "models/gemini-3.6-flash"
+  ],
+  "profile": "final",
+  "records": [
+    {
+      "models": [
+        "models/gemini-3.6-flash",
+        "models/gemini-3.6-flash"
+      ],
+      "policy_id": "FAR-02",
+      "regens": 0,
+      "skipped": true,
+      "status": "pass_after_regen"
+    },
+    {
+      "models": [
+        "models/gemini-3.5-flash-lite",
+        "models/gemini-3.5-flash-lite"
+      ],
+      "policy_id": "FAR-06",
+      "regens": 0,
+      "skipped": true,
+      "status": "pass"
+    },
+    {
+      "models": [
+        "models/gemini-3.5-flash-lite",
+        "models/gemini-3.5-flash-lite"
+      ],
+      "policy_id": "MET-04",
+      "regens": 0,
+      "residual": 0,
+      "status": "pass"
+    },
+    {
+      "models": [
+        "models/gemini-3.5-flash-lite",
+        "models/gemini-3.5-flash-lite"
+      ],
+      "policy_id": "NLI-01",
+      "regens": 0,
+      "residual": 0,
+      "status": "pass"
+    },
+    {
+      "models": [
+        "models/gemini-3.5-flash-lite",
+        "models/gemini-3.5-flash-lite"
+      ],
+      "policy_id": "NLI-05",
+      "regens": 0,
+      "residual": 0,
+      "status": "pass"
+    }
+  ],
+  "status": "DONE",
+  "stopped": null,
+  "valid_ids": [
+    "FAR-02",
+    "FAR-06",
+    "MET-04",
+    "NLI-01",
+    "NLI-05"
+  ],
+  "worker": "B"
+}

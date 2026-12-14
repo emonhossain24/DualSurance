@@ -1,0 +1,601 @@
+scenario_id,policy_id,draft_rel,draft_reason
+001,FAR-01,0,"pension plan; this person wants loan/family cover, not retirement"
+001,FAR-02,0,cannot join: child plan needs a child aged 17 or under
+001,FAR-03,1,"savings with death cover, but no monthly payment and the budget buys only a small cover"
+001,FAR-04,1,"short savings plan; death benefit only twice the premiums paid, weak protection"
+001,FAR-05,2,monthly payment fits the 800/month budget; cover up to 2 lakh pays part of the loan
+001,FAR-06,1,"money-back savings plan; costly way to buy cover, no monthly payment"
+001,MET-01,0,pension plan; not this person's goal
+001,MET-02,0,cannot join: child plan needs a child aged 17 or under
+001,MET-03,1,"critical illness cover; a normal death only returns the premiums, so the loan is not covered"
+001,MET-04,1,"good endowment, but the minimum cover (2-3 lakh) likely costs more than 800/month"
+001,MET-05,0,hospital add-on only; needs a base policy and is not protection
+001,MET-06,0,"minimum premium 24,000/year is far above the 9,600/year budget"
+001,MET-07,0,"minimum premium 48,000/year is far above the budget"
+001,MET-08,0,"minimum contribution 24,000/year is far above the budget"
+001,NLI-01,0,cannot join: child plan needs a child aged 17 or under
+001,NLI-02,2,"endowment with death cover, monthly payment possible, small minimum cover fits the budget"
+001,NLI-03,1,"money-back savings plan; less cover per taka, no monthly payment"
+001,NLI-04,0,group hospital plan (through an employer); not protection
+001,NLI-05,0,single lump-sum premium; not possible on 800/month
+001,NLI-06,1,"Islamic money-back plan; savings focus, no monthly payment"
+002,FAR-01,1,pension plan; can build long-term savings but protection for parents is the main need
+002,FAR-02,0,cannot join: child plan needs a child aged 17 or under
+002,FAR-03,3,endowment up to 30 years: death cover for the parents plus savings; low minimum premium
+002,FAR-04,1,only 5-10 years and a weak death benefit
+002,FAR-05,1,"savings plan but cover capped at 2 lakh, far below the family's need"
+002,FAR-06,2,money-back savings with full death cover; terms up to 28 years
+002,MET-01,1,"pension plan; savings yes, protection of dependants is weak"
+002,MET-02,0,cannot join: child plan needs a child aged 17 or under
+002,MET-03,1,critical illness only; natural death just returns premiums
+002,MET-04,3,"endowment up to 30 years with face amount plus bonus on death; fits the 3,000/month budget"
+002,MET-05,0,hospital add-on only
+002,MET-06,2,"savings scheme that fits the budget, but the death benefit is only premiums x term"
+002,MET-07,0,"minimum premium 48,000/year is above the 36,000/year budget"
+002,MET-08,1,Islamic DPS up to 12 years only; short for a long protection need
+002,NLI-01,0,cannot join: child plan needs a child aged 17 or under
+002,NLI-02,3,endowment with flexible terms and payment modes; death cover with bonus
+002,NLI-03,2,money-back endowment; savings plus death cover up to 30 years
+002,NLI-04,0,group hospital plan; not protection or savings
+002,NLI-05,1,single lump-sum premium; possible only if the person has savings to put in at once
+002,NLI-06,2,Islamic money-back plan with death cover; no preference stated either way
+003,FAR-01,1,pension; long-term saving but this is a 10-year savings goal
+003,FAR-02,0,cannot join: child plan needs a child aged 17 or under
+003,FAR-03,3,"endowment, 10-year term and yearly payment both fit; low minimum premium"
+003,FAR-04,2,short savings plan (5-10 years) with yearly payment; premium not stated
+003,FAR-05,1,"monthly payment only, but the person wants to pay yearly"
+003,FAR-06,2,"money-back savings; terms start at 12 years, close to the 10 wanted"
+003,MET-01,1,pension plan; not the goal
+003,MET-02,0,cannot join: child plan needs a child aged 17 or under
+003,MET-03,1,critical illness cover with premium refund; no growth on savings
+003,MET-04,2,endowment with 10-year term and yearly payment; larger minimum cover
+003,MET-05,0,hospital add-on only
+003,MET-06,3,"deposit-style savings scheme, 10-year term, yearly payment, fits 48,000/year"
+003,MET-07,1,health savings plan; health was not asked for and it uses the whole budget
+003,MET-08,2,"Islamic DPS, 10-year term fits; no Islamic preference stated"
+003,NLI-01,0,cannot join: child plan needs a child aged 17 or under
+003,NLI-02,3,"endowment, 10-year term, yearly payment; savings with bonus"
+003,NLI-03,2,"money-back endowment, 10-year term; savings paid in parts"
+003,NLI-04,0,group hospital plan
+003,NLI-05,1,single lump-sum premium; the person wants to pay yearly
+003,NLI-06,2,"Islamic money-back plan; 12-year minimum term, close to 10"
+004,FAR-01,0,pension plan; not suitable for a student saving 500/month
+004,FAR-02,0,cannot join: child plan needs a child aged 17 or under; below the minimum entry age
+004,FAR-03,2,"low-premium endowment with half-yearly payment; minimum entry age not stated, check"
+004,FAR-04,0,cannot join: below the minimum entry age
+004,FAR-05,1,"affordable small savings plan, but monthly payment only (wants half-yearly)"
+004,FAR-06,1,"money-back plan; 12-year minimum term, longer than wanted"
+004,MET-01,0,minimum cover of 1.5 lakh is far beyond a 500/month budget
+004,MET-02,0,cannot join: child plan needs a child aged 17 or under; below the minimum entry age
+004,MET-03,0,critical illness cover; not a savings goal
+004,MET-04,0,minimum cover of 2-3 lakh is beyond this budget
+004,MET-05,0,hospital add-on only
+004,MET-06,0,"minimum premium 24,000/year is far above 6,000/year"
+004,MET-07,0,"minimum premium 48,000/year is far above the budget"
+004,MET-08,0,"minimum contribution 24,000/year is far above the budget"
+004,NLI-01,0,cannot join: child plan needs a child aged 17 or under; below the minimum entry age
+004,NLI-02,2,"endowment with small minimum cover, half-yearly payment, 10-year term fits"
+004,NLI-03,2,"money-back endowment, half-yearly payment, 10-year term fits"
+004,NLI-04,0,group hospital plan
+004,NLI-05,0,single lump-sum premium; a student without income cannot pay it
+004,NLI-06,1,Islamic money-back plan; 12-year minimum term
+005,FAR-01,0,pension plan; not the goal
+005,FAR-02,0,cannot join: child plan needs a child aged 17 or under
+005,FAR-03,1,endowment with death cover; Fareast is an Islamic insurer and this person does not want one
+005,FAR-04,0,short plan with a weak death benefit; poor for protection
+005,FAR-05,1,"cover up to 2 lakh pays the loan, but Fareast is an Islamic insurer (not wanted)"
+005,FAR-06,1,"money-back plan from an Islamic insurer; not wanted, costly cover"
+005,MET-01,0,pension plan; not the goal
+005,MET-02,0,cannot join: child plan needs a child aged 17 or under
+005,MET-03,1,critical illness only; a natural death returns only the premiums
+005,MET-04,2,"long endowment with face amount plus bonus on death; may fit 1,500/month at the minimum cover"
+005,MET-05,0,hospital add-on only
+005,MET-06,0,"minimum premium 24,000/year is above the 18,000/year budget"
+005,MET-07,0,"minimum premium 48,000/year is far above the budget"
+005,MET-08,0,Islamic plan (not wanted) and above budget
+005,NLI-01,0,cannot join: child plan needs a child aged 17 or under
+005,NLI-02,2,endowment up to 35 years with death cover and monthly payment; cover limited by the small budget
+005,NLI-03,1,money-back plan; less cover per taka
+005,NLI-04,0,group hospital plan
+005,NLI-05,0,single lump-sum premium; not possible on this budget
+005,NLI-06,0,Islamic plan; this person does not want one
+006,FAR-01,1,pension plan; not the main goal
+006,FAR-02,0,cannot join: child plan needs a child aged 17 or under
+006,FAR-03,2,"endowment, 20-year term allowed; protection and savings, but no hospital cover"
+006,FAR-04,1,maximum term 10 years; the person wants 20
+006,FAR-05,1,terms only 10 or 15 years and cover capped at 2 lakh
+006,FAR-06,2,money-back plan with a 20-year term; protection plus savings
+006,MET-01,1,pension plan with health cover; retirement is not the goal
+006,MET-02,0,cannot join: child plan needs a child aged 17 or under
+006,MET-03,1,"10-year critical illness cover; not hospital cover, short term"
+006,MET-04,3,"endowment, 20-year term, health/critical illness/hospital cover available; fits 6,000/month"
+006,MET-05,1,hospital add-on; useful only on top of a base policy
+006,MET-06,2,"savings scheme, 20 years, Platinum/Gold include health; death benefit modest"
+006,MET-07,2,health and savings plan in budget; protection part is moderate
+006,MET-08,1,maximum term 12 years; the person wants 20
+006,NLI-01,0,cannot join: child plan needs a child aged 17 or under
+006,NLI-02,3,"endowment, 20-year term, all payment modes, health and hospital cover listed"
+006,NLI-03,2,"money-back endowment, 20-year term"
+006,NLI-04,0,group hospital plan; only through an employer
+006,NLI-05,1,single lump-sum premium; term at most 15 years
+006,NLI-06,1,"Islamic money-back plan; 18 or 21 years, not exactly 20"
+007,FAR-01,1,pension plan; no quarterly payment
+007,FAR-02,0,cannot join: child plan needs a child aged 17 or under
+007,FAR-03,2,long endowment (25 or 30 years) fits; no quarterly payment
+007,FAR-04,1,maximum term 10 years; far shorter than needed
+007,FAR-05,1,monthly only and at most 15 years
+007,FAR-06,2,money-back up to 28 years with death cover; no quarterly payment
+007,MET-01,1,pension plan; protection is the main need
+007,MET-02,0,cannot join: child plan needs a child aged 17 or under
+007,MET-03,1,critical illness only; not life protection
+007,MET-04,3,"endowment up to 30 years, quarterly payment, death cover plus bonus"
+007,MET-05,0,hospital add-on only
+007,MET-06,2,"savings scheme with quarterly payment, fits budget; maximum 20 years, modest death benefit"
+007,MET-07,0,"minimum premium 48,000/year is above the 36,000/year budget"
+007,MET-08,1,maximum term 12 years; too short
+007,NLI-01,0,cannot join: child plan needs a child aged 17 or under
+007,NLI-02,3,"endowment, 25 or 30 years, quarterly payment, death cover with bonus"
+007,NLI-03,2,money-back endowment up to 30 years; no quarterly payment
+007,NLI-04,0,group hospital plan
+007,NLI-05,0,single premium and at most 15 years; does not fit a long protection need
+007,NLI-06,1,"Islamic money-back plan; at most 24 years, no quarterly payment"
+008,FAR-01,0,pension plan; protection is the goal
+008,FAR-02,2,child plan pays the child a stipend if the parent dies; protects the child
+008,FAR-03,2,endowment with death cover (20 or 25 years)
+008,FAR-04,1,short plan with a weak death benefit
+008,FAR-05,0,cover capped at 2 lakh against a need of about 2 crore
+008,FAR-06,1,money-back plan; costly way to buy protection
+008,MET-01,0,pension plan; not protection
+008,MET-02,2,if the parent dies the child gets 2% of the face amount monthly plus premiums waived
+008,MET-03,1,critical illness only; a natural death returns the premiums
+008,MET-04,3,"endowment with high cover possible on 12,000/month; death face amount plus bonus"
+008,MET-05,0,hospital add-on only
+008,MET-06,1,savings scheme; death benefit only premiums x term
+008,MET-07,1,health and savings plan; protection part is modest
+008,MET-08,1,maximum term 12 years; savings scheme with modest death benefit
+008,NLI-01,2,child plan: premiums waived and income for the child if the parent dies
+008,NLI-02,3,"endowment (20 or 25 years), all payment modes, death cover plus bonus"
+008,NLI-03,1,money-back plan; less cover per taka
+008,NLI-04,0,group hospital plan
+008,NLI-05,1,single premium; death pays twice the cover but needs a lump sum
+008,NLI-06,1,Islamic money-back plan; less cover per taka
+009,FAR-01,0,pension plan; not the goal
+009,FAR-02,3,"child education plan, 16-year term fits, stipend to the child if the parent dies"
+009,FAR-03,2,"endowment (15 or 20 years) can fund education, with death cover"
+009,FAR-04,1,maximum term 10 years; education money is needed in 16
+009,FAR-05,1,terms 10 or 15 years and small cover
+009,FAR-06,2,money-back plan with a 16-year term; payouts can help with school costs
+009,MET-01,0,pension plan; not the goal
+009,MET-02,3,"child education plan, 12-20 year terms, premiums waived and monthly education money if the parent dies"
+009,MET-03,0,critical illness cover; not related to the goals
+009,MET-04,2,endowment with a 16-year term; savings for education plus death cover
+009,MET-05,0,hospital add-on only
+009,MET-06,1,savings scheme; little protection and not built for education
+009,MET-07,1,health and savings plan; health not asked for
+009,MET-08,1,maximum term 12 years; education money needed in 16
+009,NLI-01,3,"child protection plan, 10-29 year terms, premiums waived and income for the child if the parent dies"
+009,NLI-02,2,endowment (15 or 20 years) with death cover; general savings
+009,NLI-03,2,money-back endowment; payouts during the term
+009,NLI-04,0,group hospital plan
+009,NLI-05,0,single premium and at most 15 years; the person pays monthly
+009,NLI-06,1,Islamic money-back plan; 15 or 18 years
+010,FAR-01,0,pension plan; not the goal
+010,FAR-02,2,child plan (minimum 10 years) suits the younger child; yearly payment only
+010,FAR-03,1,endowment of 10+ years; the elder child needs money in 7
+010,FAR-04,2,"short endowment, 7-year term allowed; lump sum in time for the elder child; weak death cover"
+010,FAR-05,1,terms 10 or 15 years and small cover
+010,FAR-06,1,money-back plan; 12-year minimum term
+010,MET-01,0,pension plan; not the goal
+010,MET-02,3,"child education plan: 12-year term fits the 6-year-old, education income and premium waiver if the parent dies"
+010,MET-03,0,critical illness cover; not related to the goals
+010,MET-04,1,endowment of 10+ years; longer than the 7-year need
+010,MET-05,0,hospital add-on only
+010,MET-06,2,"savings scheme, 7-year term possible; lump sum in time; modest death cover"
+010,MET-07,1,health and savings plan; health not asked for
+010,MET-08,2,"Islamic DPS, 7-year term; savings in time for the elder child"
+010,NLI-01,2,child protection plan (10+ years) for the younger child; premium waiver on parent's death
+010,NLI-02,1,endowment of 10+ years; longer than needed
+010,NLI-03,1,money-back endowment of 10+ years
+010,NLI-04,0,group hospital plan
+010,NLI-05,1,single premium; 6 or 8 years only and needs a lump sum
+010,NLI-06,1,Islamic money-back plan; 12-year minimum term
+011,FAR-01,0,pension plan; not the goal
+011,FAR-02,2,"child education plan for a 9-year-old (10-year term), low premium; yearly payment only"
+011,FAR-03,1,endowment with 10+ year term; no monthly payment
+011,FAR-04,2,9-year savings with monthly payment; lump sum when the child needs it; weak death cover
+011,FAR-05,2,"monthly savings, 10-year term, small cover fits the 1,500/month budget"
+011,FAR-06,1,"money-back plan; 12-year minimum, no monthly payment"
+011,MET-01,0,pension plan; not the goal
+011,MET-02,2,"child education plan with monthly payment; minimum cover may stretch a 1,500/month budget"
+011,MET-03,0,critical illness cover; not related to the goal
+011,MET-04,1,minimum cover of 2-3 lakh is hard on this budget
+011,MET-05,0,hospital add-on only
+011,MET-06,0,"minimum premium 24,000/year is above the 18,000/year budget"
+011,MET-07,0,"minimum premium 48,000/year is far above the budget"
+011,MET-08,0,"minimum contribution 24,000/year is above the budget"
+011,NLI-01,2,child protection plan; premium waiver if the parent dies; no monthly payment
+011,NLI-02,2,endowment with monthly payment and 10-year term; general savings
+011,NLI-03,1,money-back plan; no monthly payment
+011,NLI-04,0,group hospital plan
+011,NLI-05,0,single lump-sum premium; not possible for a daily wage earner
+011,NLI-06,1,"Islamic money-back plan; 12-year minimum, no monthly payment"
+012,FAR-01,1,"pension plan; savings for later, but the education money is needed in 1 year"
+012,FAR-02,1,child plan needs 10+ years; the 17-year-old needs money next year
+012,FAR-03,1,endowment of 10+ years; too long
+012,FAR-04,2,5-year savings plan with all payment modes; best fit for the savings goal
+012,FAR-05,1,"10 or 15 years only, small cover"
+012,FAR-06,1,money-back plan of 12+ years
+012,MET-01,1,pension plan; savings for retirement only
+012,MET-02,1,child plan of 12+ years; no use for a 17-year-old's education next year
+012,MET-03,0,critical illness cover; not related to the goals
+012,MET-04,1,endowment of 10+ years
+012,MET-05,0,hospital add-on only
+012,MET-06,2,7-year savings scheme; fits the budget
+012,MET-07,1,health and savings plan; health not asked for
+012,MET-08,2,7-year Islamic DPS; savings plan in budget
+012,NLI-01,1,child plan of 10+ years; too late for this child
+012,NLI-02,1,endowment of 10+ years
+012,NLI-03,1,money-back endowment of 10+ years
+012,NLI-04,0,group hospital plan
+012,NLI-05,1,"single premium for 6+ years; possible, but no lump-sum preference given"
+012,NLI-06,1,Islamic money-back plan of 12+ years
+013,FAR-01,1,pension plan; not the goal
+013,FAR-02,2,"child plan, 15-year term, yearly payment; savings for the child with protection"
+013,FAR-03,3,"endowment, 15-year term and yearly payment fit; savings plus death cover"
+013,FAR-04,1,maximum term 10 years; the person wants 15
+013,FAR-05,1,monthly payment only; the person wants yearly
+013,FAR-06,2,"money-back plan; 12 or 16 years, yearly payment"
+013,MET-01,1,pension plan; not the goal
+013,MET-02,2,"child plan, 15-year term; savings for the child with protection"
+013,MET-03,1,critical illness cover; not the goal
+013,MET-04,3,"endowment, 15-year term, yearly payment, death cover plus bonus"
+013,MET-05,0,hospital add-on only
+013,MET-06,2,"savings scheme, 15 years, fits budget; modest death cover"
+013,MET-07,1,health and savings plan; health not asked for
+013,MET-08,1,maximum term 12 years; the person wants 15
+013,NLI-01,2,"child protection plan, 15-year term"
+013,NLI-02,3,"endowment, 15-year term, yearly payment, death cover with bonus"
+013,NLI-03,2,"money-back endowment, 15-year term"
+013,NLI-04,0,group hospital plan
+013,NLI-05,1,single premium; the person wants to pay yearly
+013,NLI-06,2,"Islamic money-back plan, 15-year term"
+014,FAR-01,1,"Islamic insurer's pension plan; savings is the goal, not retirement"
+014,FAR-02,2,"Islamic insurer's child plan, 12-year term; savings for the child"
+014,FAR-03,2,"Islamic insurer's endowment, 12-year term; savings with bonus"
+014,FAR-04,1,Islamic insurer; maximum term 10 years
+014,FAR-05,1,"Islamic insurer's monthly savings; terms 10 or 15 only, small cover"
+014,FAR-06,2,"Islamic insurer's money-back plan, 12-year term"
+014,MET-01,0,conventional plan; the person wants Islamic only
+014,MET-02,0,conventional plan; the person wants Islamic only
+014,MET-03,0,conventional plan; the person wants Islamic only
+014,MET-04,0,conventional plan; the person wants Islamic only
+014,MET-05,0,conventional add-on; the person wants Islamic only
+014,MET-06,0,conventional plan; the person wants Islamic only
+014,MET-07,0,conventional plan; the person wants Islamic only
+014,MET-08,3,"takaful (Islamic) DPS, 12-year term, fits 6,000/month; exactly what was asked"
+014,NLI-01,0,conventional plan; the person wants Islamic only
+014,NLI-02,0,conventional plan; the person wants Islamic only
+014,NLI-03,0,conventional plan; the person wants Islamic only
+014,NLI-04,0,conventional group hospital plan
+014,NLI-05,0,conventional plan; the person wants Islamic only
+014,NLI-06,3,"Islamic (takaful) money-back plan, 12-year term; savings with profit"
+015,FAR-01,1,"pension plan; maturity by 60, no single premium"
+015,FAR-02,0,cannot join: child plan needs a child aged 17 or under
+015,FAR-03,1,endowment; no single-premium option
+015,FAR-04,1,10-year savings; no single-premium option
+015,FAR-05,1,monthly payment only; small cover for a large investor
+015,FAR-06,1,money-back plan; no single premium
+015,MET-01,1,pension plan; no single premium
+015,MET-02,0,cannot join: child plan needs a child aged 17 or under
+015,MET-03,1,"critical illness cover with single premium and refund, but no growth on savings"
+015,MET-04,1,endowment; no single premium
+015,MET-05,0,hospital add-on only
+015,MET-06,1,savings scheme; no single premium
+015,MET-07,1,"health and savings plan; no single premium, health not asked"
+015,MET-08,1,Islamic DPS; no single premium
+015,NLI-01,0,cannot join: child plan needs a child aged 17 or under
+015,NLI-02,1,endowment; no single premium
+015,NLI-03,1,money-back plan; no single premium
+015,NLI-04,0,group hospital plan
+015,NLI-05,3,"single premium, 10-year term, maturity pays double the cover; matches the lump-sum wish"
+015,NLI-06,1,Islamic money-back plan; no single premium
+016,FAR-01,1,pension plan; this is a 10-year savings goal
+016,FAR-02,2,"child plan, 10-year term; savings for the 13-year-old"
+016,FAR-03,3,"endowment, 10-year term, low minimum premium; savings with bonus"
+016,FAR-04,2,"10-year savings plan, all payment modes; premium not stated"
+016,FAR-05,2,"monthly savings, 10-year term; small cover"
+016,FAR-06,1,money-back plan of 12+ years
+016,MET-01,1,pension plan; not the goal
+016,MET-02,1,child plan of 12+ years; child would be 25+ at maturity
+016,MET-03,1,critical illness cover with premium refund; little growth
+016,MET-04,2,"endowment, 10-year term; larger minimum cover"
+016,MET-05,0,hospital add-on only
+016,MET-06,3,"deposit savings scheme, 10-year term, fits 4,000/month"
+016,MET-07,1,"health and savings plan; health not asked, uses the whole budget"
+016,MET-08,2,"Islamic DPS, 10-year term; fits budget"
+016,NLI-01,2,"child protection plan, 10-year term"
+016,NLI-02,3,"endowment, 10-year term, all payment modes, savings with bonus"
+016,NLI-03,2,"money-back endowment, 10-year term"
+016,NLI-04,0,group hospital plan
+016,NLI-05,1,single premium; no lump-sum preference given
+016,NLI-06,1,Islamic money-back plan; 12-year minimum
+017,FAR-01,3,"pension plan; entry at 55 allowed, 5-year term, pension from 60; fits the retirement goal"
+017,FAR-02,0,cannot join: child plan needs a child aged 17 or under; above the maximum entry age
+017,FAR-03,1,endowment of 10+ years; matures at 65
+017,FAR-04,2,"5-year savings plan; matures at 60, near retirement"
+017,FAR-05,0,cannot join: would pass the maximum maturity age; above the maximum entry age
+017,FAR-06,1,money-back plan of 12+ years; long for this age
+017,MET-01,2,"pension plan; entry up to 55 but 10+ year term, pension from 65"
+017,MET-02,0,cannot join: child plan needs a child aged 17 or under
+017,MET-03,0,critical illness cover; not related to the goals
+017,MET-04,1,endowment of 10+ years; matures at 65
+017,MET-05,0,hospital add-on only
+017,MET-06,2,"savings scheme (Bronze accepts up to 63); 7+ year term, fits budget"
+017,MET-07,1,health and savings plan; health not asked for
+017,MET-08,0,cannot join: above the maximum entry age
+017,NLI-01,0,cannot join: child plan needs a child aged 17 or under
+017,NLI-02,1,endowment of 10+ years
+017,NLI-03,1,money-back plan of 10+ years
+017,NLI-04,0,group hospital plan
+017,NLI-05,1,"single premium, 6 years; no lump-sum preference given"
+017,NLI-06,1,Islamic money-back plan of 12+ years
+018,FAR-01,0,cannot join: would pass the maximum maturity age; above the maximum entry age
+018,FAR-02,0,cannot join: child plan needs a child aged 17 or under; would pass the maximum maturity age; above the maximum entry age
+018,FAR-03,0,cannot join: above the maximum entry age
+018,FAR-04,1,"accepts age 60, but the death benefit is only twice the premiums paid"
+018,FAR-05,0,cannot join: would pass the maximum maturity age; above the maximum entry age
+018,FAR-06,0,cannot join: would pass the maximum maturity age; above the maximum entry age
+018,MET-01,0,cannot join: above the maximum entry age
+018,MET-02,0,cannot join: child plan needs a child aged 17 or under; above the maximum entry age
+018,MET-03,0,cannot join: above the maximum entry age
+018,MET-04,0,cannot join: above the maximum entry age
+018,MET-05,0,cannot join: above the maximum entry age
+018,MET-06,1,Bronze accepts age 60; death benefit is only the account value or premiums paid
+018,MET-07,2,"accepts up to 63; death benefit plus accident cover; fits 5,000/month"
+018,MET-08,0,cannot join: above the maximum entry age
+018,NLI-01,0,cannot join: child plan needs a child aged 17 or under; above the maximum entry age
+018,NLI-02,3,"accepts age 60, 10-year term (matures at 70); death cover with bonus covers the 1.8 lakh need"
+018,NLI-03,0,cannot join: above the maximum entry age
+018,NLI-04,0,cannot join: would pass the maximum maturity age
+018,NLI-05,0,cannot join: would pass the maximum maturity age; above the maximum entry age
+018,NLI-06,0,cannot join: would pass the maximum maturity age; above the maximum entry age
+019,FAR-01,0,cannot join: would pass the maximum maturity age; above the maximum entry age
+019,FAR-02,0,cannot join: child plan needs a child aged 17 or under; would pass the maximum maturity age; above the maximum entry age
+019,FAR-03,0,cannot join: would pass the maximum maturity age; above the maximum entry age
+019,FAR-04,0,cannot join: would pass the maximum maturity age; above the maximum entry age
+019,FAR-05,0,cannot join: would pass the maximum maturity age; above the maximum entry age
+019,FAR-06,0,cannot join: would pass the maximum maturity age; above the maximum entry age
+019,MET-01,0,cannot join: above the maximum entry age
+019,MET-02,0,cannot join: child plan needs a child aged 17 or under; above the maximum entry age
+019,MET-03,0,cannot join: above the maximum entry age
+019,MET-04,0,cannot join: above the maximum entry age
+019,MET-05,0,cannot join: above the maximum entry age
+019,MET-06,2,Bronze accepts age 63; 7-year savings in budget
+019,MET-07,2,"accepts up to 63; savings with health wallet, uses the whole 4,000/month"
+019,MET-08,0,cannot join: above the maximum entry age
+019,NLI-01,0,cannot join: child plan needs a child aged 17 or under; above the maximum entry age
+019,NLI-02,0,cannot join: would pass the maximum maturity age; above the maximum entry age
+019,NLI-03,0,cannot join: would pass the maximum maturity age; above the maximum entry age
+019,NLI-04,0,cannot join: would pass the maximum maturity age
+019,NLI-05,0,cannot join: would pass the maximum maturity age; above the maximum entry age
+019,NLI-06,0,cannot join: would pass the maximum maturity age; above the maximum entry age
+020,FAR-01,0,cannot join: would pass the maximum maturity age; above the maximum entry age
+020,FAR-02,0,cannot join: child plan needs a child aged 17 or under; would pass the maximum maturity age; above the maximum entry age
+020,FAR-03,0,cannot join: would pass the maximum maturity age; above the maximum entry age
+020,FAR-04,0,cannot join: would pass the maximum maturity age; above the maximum entry age
+020,FAR-05,0,cannot join: would pass the maximum maturity age; above the maximum entry age
+020,FAR-06,0,cannot join: would pass the maximum maturity age; above the maximum entry age
+020,MET-01,0,cannot join: above the maximum entry age
+020,MET-02,0,cannot join: child plan needs a child aged 17 or under; above the maximum entry age
+020,MET-03,0,cannot join: above the maximum entry age
+020,MET-04,0,cannot join: above the maximum entry age
+020,MET-05,0,cannot join: would pass the maximum maturity age; above the maximum entry age
+020,MET-06,0,cannot join: would pass the maximum maturity age; above the maximum entry age
+020,MET-07,0,cannot join: above the maximum entry age
+020,MET-08,0,cannot join: above the maximum entry age
+020,NLI-01,0,cannot join: child plan needs a child aged 17 or under; above the maximum entry age
+020,NLI-02,0,cannot join: would pass the maximum maturity age; above the maximum entry age
+020,NLI-03,0,cannot join: would pass the maximum maturity age; above the maximum entry age
+020,NLI-04,0,cannot join: would pass the maximum maturity age
+020,NLI-05,0,cannot join: would pass the maximum maturity age; above the maximum entry age
+020,NLI-06,0,cannot join: would pass the maximum maturity age; above the maximum entry age
+021,FAR-01,0,pension plan; not the goal
+021,FAR-02,1,child plan; protects the child but has no health cover
+021,FAR-03,1,endowment with death cover; no health cover
+021,FAR-04,1,"short plan, weak death benefit, no health cover"
+021,FAR-05,1,small savings plan; no health cover
+021,FAR-06,1,money-back plan; no health cover
+021,MET-01,1,pension plan with health cover; retirement is not the goal
+021,MET-02,1,child plan with health benefits; education is not the goal
+021,MET-03,2,critical illness cover for 10 years with premium refund; covers the health goal partly
+021,MET-04,2,"endowment with health, critical illness and hospital cover plus death cover"
+021,MET-05,2,hospital cover; add it to a base policy for both goals
+021,MET-06,1,"savings scheme; Platinum/Gold have health, but protection is weak"
+021,MET-07,3,"health and savings plan with health wallet, hospital and critical illness cover; fits 4,000/month"
+021,MET-08,1,"Islamic DPS; health only in Gold, weak protection"
+021,NLI-01,1,child plan; no health cover
+021,NLI-02,2,"endowment with health and hospital cover listed, plus death cover"
+021,NLI-03,1,money-back plan; no health cover
+021,NLI-04,1,group hospital plan; only available through an employer
+021,NLI-05,0,single premium; no health cover
+021,NLI-06,1,Islamic money-back plan; no health cover
+022,FAR-01,0,pension plan; no health cover
+022,FAR-02,0,child plan for a 16-year-old; no health cover
+022,FAR-03,0,endowment; no health cover
+022,FAR-04,0,short savings plan; no health cover
+022,FAR-05,0,savings plan; no health cover
+022,FAR-06,0,money-back plan; no health cover
+022,MET-01,1,pension plan that includes health cover; retirement not wanted
+022,MET-02,0,child plan; not suitable for a 16-year-old or the health goal
+022,MET-03,2,critical illness cover for 10 years; check exclusions for the existing condition
+022,MET-04,1,endowment with health riders; health is secondary in this product
+022,MET-05,1,hospital income add-on; pre-existing conditions are excluded
+022,MET-06,1,"Platinum has health and hospital cover, but it is mainly a savings scheme"
+022,MET-07,3,"health and savings plan with health wallet, hospital and critical illness cover; fits budget; check waiting period"
+022,MET-08,1,Islamic DPS Gold has health cover; mainly savings
+022,NLI-01,0,child plan; no health cover
+022,NLI-02,1,endowment with health and hospital cover listed; mainly savings
+022,NLI-03,0,money-back plan; no health cover
+022,NLI-04,1,group hospital plan; only through an employer
+022,NLI-05,0,single premium; no health cover
+022,NLI-06,0,Islamic money-back plan; no health cover
+023,FAR-01,0,pension plan; not the goal
+023,FAR-02,0,cannot join: child plan needs a child aged 17 or under
+023,FAR-03,1,endowment for savings; no health cover
+023,FAR-04,1,short savings plan; no health cover
+023,FAR-05,1,monthly savings; no health cover
+023,FAR-06,1,money-back savings; no health cover
+023,MET-01,1,pension plan with health cover; retirement not the goal
+023,MET-02,0,cannot join: child plan needs a child aged 17 or under
+023,MET-03,2,critical illness cover with premium refund; health plus some saving
+023,MET-04,2,"endowment with health, critical illness and hospital cover; check premium for minimum cover"
+023,MET-05,1,hospital add-on; needs a base policy
+023,MET-06,2,"Gold/Platinum savings scheme with health cover; fits 3,000/month"
+023,MET-07,1,"health and savings plan is the right type, but 48,000/year is above the 36,000/year budget"
+023,MET-08,2,"Islamic DPS Gold with health cover, 10-year term, fits budget"
+023,NLI-01,0,cannot join: child plan needs a child aged 17 or under
+023,NLI-02,3,"endowment with health and hospital cover listed, 10-year term, low minimum cover"
+023,NLI-03,1,money-back savings; no health cover
+023,NLI-04,1,group hospital plan; only through an employer
+023,NLI-05,0,single premium; no health cover
+023,NLI-06,1,Islamic money-back plan; no health cover
+024,FAR-01,0,cannot join: would pass the maximum maturity age; above the maximum entry age
+024,FAR-02,0,cannot join: child plan needs a child aged 17 or under; would pass the maximum maturity age; above the maximum entry age
+024,FAR-03,0,cannot join: above the maximum entry age
+024,FAR-04,1,"accepts age 57, but no health cover and weak death benefit"
+024,FAR-05,0,cannot join: would pass the maximum maturity age; above the maximum entry age
+024,FAR-06,0,cannot join: above the maximum entry age
+024,MET-01,0,cannot join: above the maximum entry age
+024,MET-02,0,cannot join: child plan needs a child aged 17 or under; above the maximum entry age
+024,MET-03,0,cannot join: above the maximum entry age
+024,MET-04,0,cannot join: above the maximum entry age
+024,MET-05,1,hospital add-on; pre-existing conditions are excluded and it needs a base policy
+024,MET-06,1,"Bronze accepts 57, but it has no health cover and little protection"
+024,MET-07,1,"right type (health and savings), but 48,000/year is double the budget"
+024,MET-08,0,cannot join: above the maximum entry age
+024,NLI-01,0,cannot join: child plan needs a child aged 17 or under; above the maximum entry age
+024,NLI-02,2,"accepts 57, 10-year term; health/hospital cover listed plus death cover; low minimum"
+024,NLI-03,0,cannot join: above the maximum entry age
+024,NLI-04,1,"group hospital plan; only through an employer, maturity by 60"
+024,NLI-05,0,cannot join: would pass the maximum maturity age; above the maximum entry age
+024,NLI-06,0,cannot join: above the maximum entry age
+025,FAR-01,3,"pension plan, 20-year term ends at 60; exactly the retirement goal"
+025,FAR-02,0,child plan; retirement is the goal
+025,FAR-03,2,"endowment, 20-year term; lump sum at retirement"
+025,FAR-04,1,maximum term 10 years
+025,FAR-05,1,"terms 10 or 15 years, small cover"
+025,FAR-06,1,money-back plan; payouts before retirement
+025,MET-01,3,"pension plan, 20-year term, monthly income later, health cover included"
+025,MET-02,0,child plan; not the goal
+025,MET-03,0,critical illness cover; not the goal
+025,MET-04,2,"endowment, 20-year term; lump sum at 60"
+025,MET-05,0,hospital add-on only
+025,MET-06,2,"savings scheme, 20 years, fits budget; lump sum at 60"
+025,MET-07,1,health and savings plan; health not asked for
+025,MET-08,1,maximum term 12 years
+025,NLI-01,0,child plan; not the goal
+025,NLI-02,2,"endowment, 20-year term; lump sum at 60"
+025,NLI-03,1,money-back plan; payouts before retirement
+025,NLI-04,0,group hospital plan
+025,NLI-05,1,"single premium, at most 15 years"
+025,NLI-06,1,Islamic money-back plan; payouts before retirement
+026,FAR-01,3,pension plan maturing by 60; 11-12 year term fits a government employee retiring at 59
+026,FAR-02,0,cannot join: child plan needs a child aged 17 or under
+026,FAR-03,2,endowment with an 11-year term; lump sum near retirement
+026,FAR-04,2,10-year savings plan; matures at 58
+026,FAR-05,1,"small monthly savings, maturity by 60"
+026,FAR-06,1,"money-back plan, 12-year term"
+026,MET-01,3,"pension plan, 10-20 year terms, entry up to 55; pension income after retirement"
+026,MET-02,0,cannot join: child plan needs a child aged 17 or under
+026,MET-03,0,critical illness cover; not the goals
+026,MET-04,2,endowment with an 11-year term
+026,MET-05,0,hospital add-on only
+026,MET-06,2,savings scheme in budget; lump sum near retirement
+026,MET-07,1,health and savings plan; health not asked for
+026,MET-08,2,"Islamic DPS, 11-year term, fits budget"
+026,NLI-01,0,cannot join: child plan needs a child aged 17 or under
+026,NLI-02,2,"endowment, 10 or 15 years"
+026,NLI-03,1,money-back plan
+026,NLI-04,0,group hospital plan
+026,NLI-05,1,single premium; no lump-sum preference given
+026,NLI-06,1,"Islamic money-back plan, 12-year minimum"
+027,FAR-01,2,"pension plan, 25-year term ends at 60; no monthly payment"
+027,FAR-02,0,cannot join: child plan needs a child aged 17 or under
+027,FAR-03,2,"endowment, 25-year term with death cover; no monthly payment"
+027,FAR-04,1,maximum term 10 years
+027,FAR-05,1,"monthly payment, but at most 15 years"
+027,FAR-06,1,money-back plan; no monthly payment
+027,MET-01,3,pension plan with monthly payment; death cover during the payment years; up to 20-year term
+027,MET-02,0,cannot join: child plan needs a child aged 17 or under
+027,MET-03,1,critical illness only; not the goals
+027,MET-04,2,"endowment, 25-year term, monthly payment, death cover; lump sum at 60"
+027,MET-05,0,hospital add-on only
+027,MET-06,1,"savings scheme; at most 20 years, modest death cover"
+027,MET-07,1,health and savings plan; health not asked for
+027,MET-08,1,maximum term 12 years
+027,NLI-01,0,cannot join: child plan needs a child aged 17 or under
+027,NLI-02,2,"endowment, 25-year term, monthly payment, death cover with bonus"
+027,NLI-03,1,money-back plan; no monthly payment
+027,NLI-04,0,group hospital plan
+027,NLI-05,0,"single premium, at most 15 years"
+027,NLI-06,1,Islamic money-back plan; no monthly payment
+028,FAR-01,0,pension plan; education and protection are the goals
+028,FAR-02,0,cannot join: child plan needs a child aged 17 or under
+028,FAR-03,2,Islamic insurer's endowment; 10-year term matures at 60; protection; cannot fund education now
+028,FAR-04,1,Islamic insurer's short plan; weak death benefit
+028,FAR-05,1,"Islamic insurer's monthly savings; entry up to 50, small cover"
+028,FAR-06,1,Islamic insurer's money-back plan of 12+ years
+028,MET-01,0,conventional plan; the person wants Islamic only
+028,MET-02,0,cannot join: child plan needs a child aged 17 or under
+028,MET-03,0,conventional plan; the person wants Islamic only
+028,MET-04,0,conventional plan; the person wants Islamic only
+028,MET-05,0,conventional add-on; the person wants Islamic only
+028,MET-06,0,conventional plan; the person wants Islamic only
+028,MET-07,0,conventional plan; the person wants Islamic only
+028,MET-08,2,"takaful (Islamic) DPS, accepts age 50, 7-12 years; some protection; cannot fund education due now"
+028,NLI-01,0,cannot join: child plan needs a child aged 17 or under
+028,NLI-02,0,conventional plan; the person wants Islamic only
+028,NLI-03,0,conventional plan; the person wants Islamic only
+028,NLI-04,0,conventional group hospital plan
+028,NLI-05,0,conventional plan; the person wants Islamic only
+028,NLI-06,2,"Islamic money-back plan, 12-year term (matures at 62); protection plus savings"
+029,FAR-01,0,pension plan; not the goal
+029,FAR-02,0,cannot join: child plan needs a child aged 17 or under
+029,FAR-03,2,"endowment, 15-year term; long-term savings for a future child's education"
+029,FAR-04,1,maximum term 10 years
+029,FAR-05,2,"monthly savings, 15-year term, fits 2,000/month"
+029,FAR-06,1,money-back plan; payouts before the money is needed
+029,MET-01,0,pension plan; not the goal
+029,MET-02,0,cannot join: child plan needs a child aged 17 or under
+029,MET-03,0,critical illness cover; not the goal
+029,MET-04,2,"endowment, 15-year term; check the premium for the minimum cover"
+029,MET-05,0,hospital add-on only
+029,MET-06,2,"savings scheme, 15 years, minimum 24,000/year matches the budget"
+029,MET-07,0,"minimum premium 48,000/year is double the budget"
+029,MET-08,1,maximum term 12 years
+029,NLI-01,0,cannot join: child plan needs a child aged 17 or under
+029,NLI-02,2,"endowment, 15-year term, all payment modes"
+029,NLI-03,1,money-back plan; payouts before the money is needed
+029,NLI-04,0,group hospital plan
+029,NLI-05,0,single lump-sum premium; not possible on this budget
+029,NLI-06,1,Islamic money-back plan; payouts before the money is needed
+030,FAR-01,0,pension plan; not the goals
+030,FAR-02,2,"child plan, 16-year term for the 7-year-old; stipend if the parent dies; fits 2,000/month"
+030,FAR-03,2,endowment (15 or 20 years) with death cover
+030,FAR-04,1,short plan; weak death benefit
+030,FAR-05,0,cover capped at 2 lakh against a need of over 2.5 crore
+030,FAR-06,1,money-back plan; costly way to buy cover
+030,MET-01,0,pension plan; not the goals
+030,MET-02,2,child education plan; education income and premium waiver if the parent dies; no single premium
+030,MET-03,1,critical illness cover with single premium option; not life protection
+030,MET-04,2,endowment with death cover; check premium for the minimum cover
+030,MET-05,0,hospital add-on only
+030,MET-06,1,savings scheme; death benefit only premiums x term
+030,MET-07,0,"minimum premium 48,000/year is double the budget"
+030,MET-08,1,Islamic DPS of at most 12 years
+030,NLI-01,2,child protection plan; premium waiver and income for the child if the parent dies
+030,NLI-02,2,"endowment with death cover, 15 or 20 years"
+030,NLI-03,1,money-back plan
+030,NLI-04,0,group hospital plan
+030,NLI-05,2,single premium as wished; death pays twice the cover; term at most 15 years
+030,NLI-06,1,Islamic money-back plan

@@ -1,0 +1,152 @@
+=== 2026-12-03T21:04:22+00:00 path=template sha256=ea033bd7b7edf882 embed=BAAI/bge-m3@5617a9f61b02
+Policy name: Ideal policy for visitor
+Company: Any
+Policy type: Endowment plan (protection with savings)
+
+## 1. Purpose and best suited for
+The visitor needs a endowment plan (protection with savings) that serves these goals: protection and savings.
+
+## 2. Eligibility
+The policy must accept a 30-year-old applicant. The visitor would be 40 years old at the end of the term.
+
+## 3. Premium and payment
+The visitor can pay about 85 BDT per month (1,020 BDT per year).
+
+## 4. Coverage and death benefit
+The visitor wants basic life cover; no large income-replacement need was found.
+
+## 5. Savings, maturity and returns
+The visitor wants the policy to build savings and pay a maturity benefit after about 10 years.
+
+## 6. Health and critical illness coverage
+Not specified by the visitor.
+
+## 7. Child education and retirement features
+Not specified by the visitor.
+
+## 8. Riders and extra benefits
+Not specified by the visitor.
+
+## 9. Exclusions
+Not specified by the visitor.
+
+## 10. Conditions and limitations
+The visitor needs a policy term of about 10 years.
+
+## 11. Ideal customer profile
+The visitor is a 30-year-old person with no dependents. The visitor's goals are protection and savings on a budget of about 85 BDT per month.
+
+=== 2026-12-03T21:04:26+00:00 path=template sha256=ea033bd7b7edf882 embed=BAAI/bge-m3@5617a9f61b02
+Policy name: Ideal policy for visitor
+Company: Any
+Policy type: Endowment plan (protection with savings)
+
+## 1. Purpose and best suited for
+The visitor needs a endowment plan (protection with savings) that serves these goals: protection and savings.
+
+## 2. Eligibility
+The policy must accept a 30-year-old applicant. The visitor would be 40 years old at the end of the term.
+
+## 3. Premium and payment
+The visitor can pay about 85 BDT per month (1,020 BDT per year).
+
+## 4. Coverage and death benefit
+The visitor wants basic life cover; no large income-replacement need was found.
+
+## 5. Savings, maturity and returns
+The visitor wants the policy to build savings and pay a maturity benefit after about 10 years.
+
+## 6. Health and critical illness coverage
+Not specified by the visitor.
+
+## 7. Child education and retirement features
+Not specified by the visitor.
+
+## 8. Riders and extra benefits
+Not specified by the visitor.
+
+## 9. Exclusions
+Not specified by the visitor.
+
+## 10. Conditions and limitations
+The visitor needs a policy term of about 10 years.
+
+## 11. Ideal customer profile
+The visitor is a 30-year-old person with no dependents. The visitor's goals are protection and savings on a budget of about 85 BDT per month.
+
+=== 2026-12-04T09:06:53+00:00 path=llm sha256=79e735ac71566e23 embed=BAAI/bge-m3@5617a9f61b02
+Policy name: Ideal policy for visitor
+Company: Any
+Policy type: Endowment plan (protection with savings)
+
+## 1. Purpose and best suited for
+The visitor needs an endowment plan that combines financial protection with savings over a 10 year term. The policy should serve a visitor who wants both security and monetary growth by the time the policy ends at age 40.
+
+## 2. Eligibility
+The policy should accept a visitor who is 30 years old. The eligibility terms should match a suggested term of 10 years ending when the visitor reaches age of 40.
+
+## 3. Premium and payment
+The policy should fit an annual budget of 1020 BDT or a monthly budget of 85 BDT. The payment structure should accommodate these exact amounts without exceeding the stated limits.
+
+## 4. Coverage and death benefit
+The policy should provide financial protection as requested by the visitor for the purposes of protection and savings. The protection level should align with the visitor budget of 85 BDT monthly or 1020 BDT annually.
+
+## 5. Savings, maturity and returns
+The policy should fulfill the visitor savings goal by maturing at age 40 after a 10 year term. The savings component should build value alongside the protection features within the specified budget.
+
+## 6. Health and critical illness coverage
+Not specified by the visitor.
+
+## 7. Child education and retirement features
+Not specified by the visitor.
+
+## 8. Riders and extra benefits
+Not specified by the visitor.
+
+## 9. Exclusions
+Not specified by the visitor.
+
+## 10. Conditions and limitations
+Not specified by the visitor.
+
+## 11. Ideal customer profile
+The visitor is a 30 year old individual with 0 dependents who wants a policy type of endowment plan combining protection with savings. The visitor plans for a 10 year term concluding at age 40 while budgeting 85 BDT monthly or 1020 BDT annually.
+
+=== 2026-12-04T09:06:58+00:00 path=template sha256=ea033bd7b7edf882 embed=BAAI/bge-m3@5617a9f61b02
+Policy name: Ideal policy for visitor
+Company: Any
+Policy type: Endowment plan (protection with savings)
+
+## 1. Purpose and best suited for
+The visitor needs a endowment plan (protection with savings) that serves these goals: protection and savings.
+
+## 2. Eligibility
+The policy must accept a 30-year-old applicant. The visitor would be 40 years old at the end of the term.
+
+## 3. Premium and payment
+The visitor can pay about 85 BDT per month (1,020 BDT per year).
+
+## 4. Coverage and death benefit
+The visitor wants basic life cover; no large income-replacement need was found.
+
+## 5. Savings, maturity and returns
+The visitor wants the policy to build savings and pay a maturity benefit after about 10 years.
+
+## 6. Health and critical illness coverage
+Not specified by the visitor.
+
+## 7. Child education and retirement features
+Not specified by the visitor.
+
+## 8. Riders and extra benefits
+Not specified by the visitor.
+
+## 9. Exclusions
+Not specified by the visitor.
+
+## 10. Conditions and limitations
+The visitor needs a policy term of about 10 years.
+
+## 11. Ideal customer profile
+The visitor is a 30-year-old person with no dependents. The visitor's goals are protection and savings on a budget of about 85 BDT per month.
+

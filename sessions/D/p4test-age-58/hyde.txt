@@ -1,0 +1,152 @@
+=== 2026-12-03T21:04:04+00:00 path=template sha256=7513484aa1dfcd16 embed=BAAI/bge-m3@5617a9f61b02
+Policy name: Ideal policy for visitor
+Company: Any
+Policy type: Pension and retirement plan
+
+## 1. Purpose and best suited for
+The visitor needs a pension and retirement plan that serves these goals: retirement and savings. The main need is financial protection of about 540,000 BDT for the family.
+
+## 2. Eligibility
+The policy must accept a 58-year-old applicant. The visitor would be 63 years old at the end of the term.
+
+## 3. Premium and payment
+The visitor can pay about 5,000 BDT per month (60,000 BDT per year).
+
+## 4. Coverage and death benefit
+The visitor needs a death benefit of about 540,000 BDT to support 1 dependents.
+
+## 5. Savings, maturity and returns
+The visitor wants the policy to build savings and pay a maturity benefit after about 5 years.
+
+## 6. Health and critical illness coverage
+Not specified by the visitor.
+
+## 7. Child education and retirement features
+The visitor wants retirement income from about age 59.
+
+## 8. Riders and extra benefits
+Not specified by the visitor.
+
+## 9. Exclusions
+Not specified by the visitor.
+
+## 10. Conditions and limitations
+The visitor needs a policy term of about 5 years.
+
+## 11. Ideal customer profile
+The visitor is a 58-year-old government employee with 1 dependents. The visitor's goals are retirement and savings on a budget of about 5,000 BDT per month.
+
+=== 2026-12-03T21:04:08+00:00 path=template sha256=7513484aa1dfcd16 embed=BAAI/bge-m3@5617a9f61b02
+Policy name: Ideal policy for visitor
+Company: Any
+Policy type: Pension and retirement plan
+
+## 1. Purpose and best suited for
+The visitor needs a pension and retirement plan that serves these goals: retirement and savings. The main need is financial protection of about 540,000 BDT for the family.
+
+## 2. Eligibility
+The policy must accept a 58-year-old applicant. The visitor would be 63 years old at the end of the term.
+
+## 3. Premium and payment
+The visitor can pay about 5,000 BDT per month (60,000 BDT per year).
+
+## 4. Coverage and death benefit
+The visitor needs a death benefit of about 540,000 BDT to support 1 dependents.
+
+## 5. Savings, maturity and returns
+The visitor wants the policy to build savings and pay a maturity benefit after about 5 years.
+
+## 6. Health and critical illness coverage
+Not specified by the visitor.
+
+## 7. Child education and retirement features
+The visitor wants retirement income from about age 59.
+
+## 8. Riders and extra benefits
+Not specified by the visitor.
+
+## 9. Exclusions
+Not specified by the visitor.
+
+## 10. Conditions and limitations
+The visitor needs a policy term of about 5 years.
+
+## 11. Ideal customer profile
+The visitor is a 58-year-old government employee with 1 dependents. The visitor's goals are retirement and savings on a budget of about 5,000 BDT per month.
+
+=== 2026-12-04T09:06:30+00:00 path=template sha256=7513484aa1dfcd16 embed=BAAI/bge-m3@5617a9f61b02
+Policy name: Ideal policy for visitor
+Company: Any
+Policy type: Pension and retirement plan
+
+## 1. Purpose and best suited for
+The visitor needs a pension and retirement plan that serves these goals: retirement and savings. The main need is financial protection of about 540,000 BDT for the family.
+
+## 2. Eligibility
+The policy must accept a 58-year-old applicant. The visitor would be 63 years old at the end of the term.
+
+## 3. Premium and payment
+The visitor can pay about 5,000 BDT per month (60,000 BDT per year).
+
+## 4. Coverage and death benefit
+The visitor needs a death benefit of about 540,000 BDT to support 1 dependents.
+
+## 5. Savings, maturity and returns
+The visitor wants the policy to build savings and pay a maturity benefit after about 5 years.
+
+## 6. Health and critical illness coverage
+Not specified by the visitor.
+
+## 7. Child education and retirement features
+The visitor wants retirement income from about age 59.
+
+## 8. Riders and extra benefits
+Not specified by the visitor.
+
+## 9. Exclusions
+Not specified by the visitor.
+
+## 10. Conditions and limitations
+The visitor needs a policy term of about 5 years.
+
+## 11. Ideal customer profile
+The visitor is a 58-year-old government employee with 1 dependents. The visitor's goals are retirement and savings on a budget of about 5,000 BDT per month.
+
+=== 2026-12-04T09:06:30+00:00 path=template sha256=7513484aa1dfcd16 embed=BAAI/bge-m3@5617a9f61b02
+Policy name: Ideal policy for visitor
+Company: Any
+Policy type: Pension and retirement plan
+
+## 1. Purpose and best suited for
+The visitor needs a pension and retirement plan that serves these goals: retirement and savings. The main need is financial protection of about 540,000 BDT for the family.
+
+## 2. Eligibility
+The policy must accept a 58-year-old applicant. The visitor would be 63 years old at the end of the term.
+
+## 3. Premium and payment
+The visitor can pay about 5,000 BDT per month (60,000 BDT per year).
+
+## 4. Coverage and death benefit
+The visitor needs a death benefit of about 540,000 BDT to support 1 dependents.
+
+## 5. Savings, maturity and returns
+The visitor wants the policy to build savings and pay a maturity benefit after about 5 years.
+
+## 6. Health and critical illness coverage
+Not specified by the visitor.
+
+## 7. Child education and retirement features
+The visitor wants retirement income from about age 59.
+
+## 8. Riders and extra benefits
+Not specified by the visitor.
+
+## 9. Exclusions
+Not specified by the visitor.
+
+## 10. Conditions and limitations
+The visitor needs a policy term of about 5 years.
+
+## 11. Ideal customer profile
+The visitor is a 58-year-old government employee with 1 dependents. The visitor's goals are retirement and savings on a budget of about 5,000 BDT per month.
+

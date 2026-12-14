@@ -1,0 +1,32 @@
+{
+  "created_at": "2026-12-03T08:09:22+00:00",
+  "facts_sha256": "3d14df8693e6f6644fb91786c3c6a80d799b1ec459d8c84a09ebe8e5f14838e0",
+  "final_unsupported": [],
+  "first_unsupported": [
+    {
+      "heading": "1. Purpose and best suited for",
+      "reason": "This sentence is under the ideal customer / purpose heading and is a subjective interpretation/generalisation not explicitly written in the source text.",
+      "sentence": "It is best suited for parents who wish to secure financial support for their child's future in the event of unforeseen circumstances.",
+      "sentence_no": 2
+    },
+    {
+      "heading": "10. Conditions and limitations",
+      "reason": "The source states the sum assured is paid 'after maturity date', but deferral/postponement phrasing is slightly altered interpretation not directly matching the source text.",
+      "sentence": "If both insured and payor die, stipend payments are ceased immediately and the sum assured with accrued bonuses is deferred until the maturity date.",
+      "sentence_no": 14
+    },
+    {
+      "heading": "11. Ideal customer profile",
+      "reason": "The unsuitability for frequent premium modes or absence of health riders is an extraneous conclusion not stated in the source document.",
+      "sentence": "It is not suitable for individuals seeking frequent premium payment modes or health-specific riders.",
+      "sentence_no": 15
+    }
+  ],
+  "model_grounding": "models/gemini-3.6-flash",
+  "model_summary": "models/gemini-3.6-flash",
+  "n_regens": 1,
+  "pdf": "fareast_child_protection_plan.pdf",
+  "policy_id": "FAR-02",
+  "status": "pass_after_regen",
+  "summary_sha256": "ea7e7cf55f3e85e41bee451d930d9eac3a54cf02e3e8c07db68084e7b220e380"
+}

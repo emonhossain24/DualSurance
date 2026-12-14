@@ -1,0 +1,584 @@
+{
+  "audit_after": {
+    "ok": true,
+    "policy_collection": "policy_summaries",
+    "policy_count": 20,
+    "policy_dir": "/content/dualsurance_local/chroma_policy_p4audit",
+    "policy_doc_has_header_lines": false,
+    "policy_ids_json": 20,
+    "policy_store_collections": [
+      "policy_summaries"
+    ],
+    "policy_zip_matches_manifest": true,
+    "policy_zip_sha256": "7d8499545ea704fb544e484a435cef9d6f504616695d4d56df5fadc3c799bc8b",
+    "problems": [],
+    "user_collection": "user_hyde_queries",
+    "user_count": 11,
+    "user_dir": "/content/chroma_users",
+    "user_store_collections": [
+      "user_hyde_queries"
+    ]
+  },
+  "audit_before": {
+    "ok": true,
+    "policy_collection": "policy_summaries",
+    "policy_count": 20,
+    "policy_dir": "/content/dualsurance_local/chroma_policy_p4audit",
+    "policy_doc_has_header_lines": false,
+    "policy_ids_json": 20,
+    "policy_store_collections": [
+      "policy_summaries"
+    ],
+    "policy_zip_matches_manifest": true,
+    "policy_zip_sha256": "7d8499545ea704fb544e484a435cef9d6f504616695d4d56df5fadc3c799bc8b",
+    "problems": [],
+    "user_collection": "user_hyde_queries",
+    "user_count": 0,
+    "user_dir": "/content/chroma_users",
+    "user_store_collections": [
+      "user_hyde_queries"
+    ]
+  },
+  "banned": {
+    "n_insurer_terms": 51,
+    "n_product_names": 17,
+    "product_source": "bundle/policies_master.csv columns ['policy_name']"
+  },
+  "created_at": "2026-12-04T09:07:44+00:00",
+  "embedder": {
+    "dim": 1024,
+    "model": "BAAI/bge-m3",
+    "package_mismatches": [],
+    "revision": "5617a9f61b028005a4858fdac845db406aefb181"
+  },
+  "examples": "workers/member_D/phase4/normalize_examples.json",
+  "expected_embed": {
+    "dim": 1024,
+    "model": "BAAI/bge-m3",
+    "packages": {
+      "chromadb": "1.5.9",
+      "google-genai": "2.12.1",
+      "numpy": "2.4.6",
+      "sentence-transformers": "6.3.0",
+      "torch": "2.14.1+cpu"
+    },
+    "revision": "5617a9f61b028005a4858fdac845db406aefb181"
+  },
+  "fallbacks": [
+    "config.EMBED_REVISION is None: pinned to the bundle revision 5617a9f61b028005a4858fdac845db406aefb181 for this process (set it in config.py to make this permanent)",
+    "Gemini needs a request deadline >= 10s: requests use 10s, the visitor waits at most HYDE_TIMEOUT_S=6s; a slower answer finishes in the background and is cached for the next identical profile",
+    "llm.gemini_text has no max_output_tokens parameter: output length is bounded by the prompt and the 1-4 sentence validation only"
+  ],
+  "llm_path_counts": {
+    "cache": 0,
+    "llm": 5,
+    "template": 1
+  },
+  "llm_stats": {
+    "by_model": {
+      "gemini-flash-lite-latest": {
+        "calls": 6,
+        "tokens_in": 4268,
+        "tokens_out": 2586
+      }
+    },
+    "cache_misses": 6,
+    "call_cap": 150,
+    "calls": 6,
+    "tokens_in": 4268,
+    "tokens_out": 2586
+  },
+  "problems": [],
+  "profile": "final",
+  "prompt_version": "hyde-v1",
+  "sessions": [
+    {
+      "cos_llm_vs_template": 1.0,
+      "llm": {
+        "embed_cached": false,
+        "embed_ms": 4538.7,
+        "llm_problems": [],
+        "path": "template",
+        "policy_type": "Pension and retirement plan",
+        "reason": "no Gemini answer within 6s (the call finishes in the background and is cached for the next identical profile)",
+        "store_enqueue_ms": 70.51,
+        "text_ms": 6000.9,
+        "text_sha256": "7513484aa1dfcd1668e405c23efb04783650324fa03f497ae9fb9b56751fcf5c",
+        "top3": [
+          [
+            "FAR-04",
+            0.796
+          ],
+          [
+            "NLI-02",
+            0.773
+          ],
+          [
+            "MET-06",
+            0.701
+          ]
+        ],
+        "total_ms": 10610.1,
+        "valid": true
+      },
+      "session": "age 58",
+      "session_id": "p4test-age-58",
+      "template": {
+        "embed_cached": true,
+        "embed_ms": 0.1,
+        "llm_problems": [],
+        "path": "template",
+        "policy_type": "Pension and retirement plan",
+        "reason": "forced template",
+        "store_enqueue_ms": 0.13,
+        "text_ms": 0.4,
+        "text_sha256": "7513484aa1dfcd1668e405c23efb04783650324fa03f497ae9fb9b56751fcf5c",
+        "top3": [
+          [
+            "FAR-04",
+            0.796
+          ],
+          [
+            "NLI-02",
+            0.773
+          ],
+          [
+            "MET-06",
+            0.701
+          ]
+        ],
+        "total_ms": 0.6,
+        "valid": true
+      }
+    },
+    {
+      "cos_llm_vs_template": 0.964,
+      "llm": {
+        "embed_cached": false,
+        "embed_ms": 8046.8,
+        "llm_problems": [],
+        "path": "llm",
+        "policy_type": "Savings plan with life cover",
+        "reason": "",
+        "store_enqueue_ms": 0.11,
+        "text_ms": 2014.1,
+        "text_sha256": "c003f82e48340bb23ce49db8cfadb1c4113b37d4ed651180610c18a8d5735e3f",
+        "top3": [
+          [
+            "FAR-04",
+            0.842
+          ],
+          [
+            "FAR-01",
+            0.839
+          ],
+          [
+            "FAR-03",
+            0.839
+          ]
+        ],
+        "total_ms": 10061.0,
+        "valid": true
+      },
+      "session": "age 66 (expect 0)",
+      "session_id": "p4test-age-66-expect-0",
+      "template": {
+        "embed_cached": false,
+        "embed_ms": 4259.6,
+        "llm_problems": [],
+        "path": "template",
+        "policy_type": "Savings plan with life cover",
+        "reason": "forced template",
+        "store_enqueue_ms": 0.1,
+        "text_ms": 1.0,
+        "text_sha256": "5c1b2ed0fe54f90a6e798a805fbf661caabf48edfa512a61639af96c091ccfd4",
+        "top3": [
+          [
+            "FAR-05",
+            0.81
+          ],
+          [
+            "FAR-01",
+            0.81
+          ],
+          [
+            "FAR-04",
+            0.808
+          ]
+        ],
+        "total_ms": 4260.7,
+        "valid": true
+      }
+    },
+    {
+      "cos_llm_vs_template": 0.97,
+      "llm": {
+        "embed_cached": false,
+        "embed_ms": 6371.7,
+        "llm_problems": [],
+        "path": "llm",
+        "policy_type": "Endowment plan (protection with savings)",
+        "reason": "",
+        "store_enqueue_ms": 0.11,
+        "text_ms": 1867.6,
+        "text_sha256": "79e735ac71566e23b67ed84e9bbd6da0fb425a4744b32f8e3f49425273dc83d8",
+        "top3": [
+          [
+            "FAR-04",
+            0.848
+          ],
+          [
+            "NLI-02",
+            0.834
+          ],
+          [
+            "NLI-03",
+            0.824
+          ]
+        ],
+        "total_ms": 8239.4,
+        "valid": true
+      },
+      "session": "budget below all premiums",
+      "session_id": "p4test-budget-below-all-premiums",
+      "template": {
+        "embed_cached": false,
+        "embed_ms": 5156.8,
+        "llm_problems": [],
+        "path": "template",
+        "policy_type": "Endowment plan (protection with savings)",
+        "reason": "forced template",
+        "store_enqueue_ms": 0.11,
+        "text_ms": 0.4,
+        "text_sha256": "ea033bd7b7edf8821f28cc6961cd41d41db57d62dc507103447bc63b8a29fe10",
+        "top3": [
+          [
+            "FAR-04",
+            0.839
+          ],
+          [
+            "NLI-02",
+            0.826
+          ],
+          [
+            "NLI-03",
+            0.821
+          ]
+        ],
+        "total_ms": 5157.3,
+        "valid": true
+      }
+    },
+    {
+      "cos_llm_vs_template": 0.962,
+      "llm": {
+        "embed_cached": false,
+        "embed_ms": 4499.3,
+        "llm_problems": [],
+        "path": "llm",
+        "policy_type": "Health and critical illness plan",
+        "reason": "",
+        "store_enqueue_ms": 0.11,
+        "text_ms": 1585.9,
+        "text_sha256": "8fe7c3928a91fb51f4262b6068f910399e47bf208430de4cf3634c573380451f",
+        "top3": [
+          [
+            "NLI-05",
+            0.784
+          ],
+          [
+            "FAR-04",
+            0.781
+          ],
+          [
+            "NLI-02",
+            0.774
+          ]
+        ],
+        "total_ms": 6085.3,
+        "valid": true
+      },
+      "session": "health-interested",
+      "session_id": "p4test-health-interested",
+      "template": {
+        "embed_cached": false,
+        "embed_ms": 5846.8,
+        "llm_problems": [],
+        "path": "template",
+        "policy_type": "Health and critical illness plan",
+        "reason": "forced template",
+        "store_enqueue_ms": 0.1,
+        "text_ms": 0.5,
+        "text_sha256": "c608c74ef2cbf38e387949742e7de0c6029a854d09d871960b49de82db53943b",
+        "top3": [
+          [
+            "NLI-05",
+            0.756
+          ],
+          [
+            "FAR-04",
+            0.742
+          ],
+          [
+            "NLI-02",
+            0.735
+          ]
+        ],
+        "total_ms": 5847.4,
+        "valid": true
+      }
+    },
+    {
+      "cos_llm_vs_template": 0.969,
+      "llm": {
+        "embed_cached": false,
+        "embed_ms": 5645.8,
+        "llm_problems": [],
+        "path": "llm",
+        "policy_type": "Child education plan",
+        "reason": "",
+        "store_enqueue_ms": 0.11,
+        "text_ms": 2691.9,
+        "text_sha256": "fbfb49f50dc20ceb5e37cc979ac4bec18c61426e2c2f6e40244feb9f9c6e4ef2",
+        "top3": [
+          [
+            "FAR-02",
+            0.803
+          ],
+          [
+            "MET-01",
+            0.7
+          ],
+          [
+            "MET-06",
+            0.677
+          ]
+        ],
+        "total_ms": 8337.8,
+        "valid": true
+      },
+      "session": "parent of 2",
+      "session_id": "p4test-parent-of-2",
+      "template": {
+        "embed_cached": false,
+        "embed_ms": 6049.7,
+        "llm_problems": [],
+        "path": "template",
+        "policy_type": "Child education plan",
+        "reason": "forced template",
+        "store_enqueue_ms": 0.11,
+        "text_ms": 0.6,
+        "text_sha256": "5e428d0088855bfb552aa4327a65af390aa0fd9c7e672dabd807ce2a03e5c3c6",
+        "top3": [
+          [
+            "FAR-02",
+            0.803
+          ],
+          [
+            "MET-01",
+            0.694
+          ],
+          [
+            "MET-06",
+            0.681
+          ]
+        ],
+        "total_ms": 6050.4,
+        "valid": true
+      }
+    },
+    {
+      "cos_llm_vs_template": 0.955,
+      "llm": {
+        "embed_cached": false,
+        "embed_ms": 6387.2,
+        "llm_problems": [],
+        "path": "llm",
+        "policy_type": "Endowment plan (protection with savings)",
+        "reason": "",
+        "store_enqueue_ms": 0.11,
+        "text_ms": 4133.7,
+        "text_sha256": "20b515a6b59e5f7c2698c717cedf96c3aaacb0ec098922a0eb8bd763dc3c416a",
+        "top3": [
+          [
+            "FAR-04",
+            0.841
+          ],
+          [
+            "NLI-02",
+            0.837
+          ],
+          [
+            "NLI-03",
+            0.832
+          ]
+        ],
+        "total_ms": 10521.0,
+        "valid": true
+      },
+      "session": "young single",
+      "session_id": "p4test-young-single",
+      "template": {
+        "embed_cached": false,
+        "embed_ms": 6443.6,
+        "llm_problems": [],
+        "path": "template",
+        "policy_type": "Endowment plan (protection with savings)",
+        "reason": "forced template",
+        "store_enqueue_ms": 0.1,
+        "text_ms": 0.4,
+        "text_sha256": "cced54cac259eef510bdb61ba619ba2ada8f5392c8e7cdb9fc495674d3ccfcc3",
+        "top3": [
+          [
+            "FAR-04",
+            0.838
+          ],
+          [
+            "NLI-02",
+            0.821
+          ],
+          [
+            "NLI-03",
+            0.819
+          ]
+        ],
+        "total_ms": 6444.1,
+        "valid": true
+      }
+    }
+  ],
+  "smoke_check": {
+    "problems": [],
+    "ran": true,
+    "rows": [
+      {
+        "bundle": [
+          [
+            "MET-02",
+            0.6139
+          ],
+          [
+            "FAR-02",
+            0.5441
+          ],
+          [
+            "NLI-01",
+            0.5383
+          ]
+        ],
+        "got": [
+          [
+            "MET-02",
+            0.6139
+          ],
+          [
+            "FAR-02",
+            0.5441
+          ],
+          [
+            "NLI-01",
+            0.5383
+          ]
+        ],
+        "max_abs_diff": 0.0,
+        "query": "child education savings plan"
+      },
+      {
+        "bundle": [
+          [
+            "FAR-02",
+            0.5921
+          ],
+          [
+            "NLI-01",
+            0.5789
+          ],
+          [
+            "NLI-05",
+            0.5637
+          ]
+        ],
+        "got": [
+          [
+            "FAR-02",
+            0.5921
+          ],
+          [
+            "NLI-01",
+            0.5789
+          ],
+          [
+            "NLI-05",
+            0.5637
+          ]
+        ],
+        "max_abs_diff": 0.0,
+        "query": "pure term protection for young earner"
+      },
+      {
+        "bundle": [
+          [
+            "FAR-01",
+            0.5651
+          ],
+          [
+            "MET-01",
+            0.5114
+          ],
+          [
+            "FAR-04",
+            0.509
+          ]
+        ],
+        "got": [
+          [
+            "FAR-01",
+            0.5651
+          ],
+          [
+            "MET-01",
+            0.5114
+          ],
+          [
+            "FAR-04",
+            0.509
+          ]
+        ],
+        "max_abs_diff": 0.0,
+        "query": "pension after 60"
+      }
+    ],
+    "warnings": []
+  },
+  "status": "PASS (3 warnings)",
+  "timing": {
+    "device": "cpu",
+    "embed_ms (uncached)": {
+      "max": 8046.8,
+      "n": 11,
+      "p50": 5846.8
+    },
+    "embedder_load_ms": 82099,
+    "gemini_deadline_s": 10,
+    "hyde_timeout_s": 6,
+    "llm_text_ms": {
+      "max": 4133.7,
+      "n": 5,
+      "p50": 2014.1
+    },
+    "online_text_plus_embed_ms": {
+      "max": 10539.6,
+      "p50": 9199.3
+    },
+    "template_text_ms": {
+      "max": 1.0,
+      "p50": 0.5
+    }
+  },
+  "warnings": [
+    "embedding takes ~5.8s per text on CPU: use a GPU runtime for the live app (same vectors), or accept the delay",
+    "LLM path fell back to the template for 1/6 sessions",
+    "policy documents in Chroma have no 'Policy name/Company/Policy type' lines but HyDE text does: ablate with/without header lines in Phase 6"
+  ],
+  "worker": "D"
+}

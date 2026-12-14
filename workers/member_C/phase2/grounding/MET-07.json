@@ -1,0 +1,13 @@
+{
+  "created_at": "2026-12-03T09:59:53+00:00",
+  "facts_sha256": "c7d8e0801e82eab221865f3dd6da2576c0ce7c247dd157b7a65d18207a0a0ef0",
+  "final_unsupported": [],
+  "first_unsupported": [],
+  "model_grounding": "models/gemini-3.5-flash-lite",
+  "model_summary": "models/gemini-3.5-flash-lite",
+  "n_regens": 0,
+  "pdf": "metlife_mhsp_women.pdf",
+  "policy_id": "MET-07",
+  "status": "pass",
+  "summary_sha256": "eca6d81b97d35974fe06e59984111e4ea958331bc14178f259ea761716f36c1e"
+}

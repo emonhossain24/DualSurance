@@ -1,0 +1,106 @@
+{
+  "created_at": "2026-12-03T10:01:25+00:00",
+  "embedded": {
+    "n": 5,
+    "reused": false,
+    "revision": "5617a9f61b028005a4858fdac845db406aefb181"
+  },
+  "fallbacks": [
+    "CUDA not available: embedding on CPU (slower, same vectors up to float error)"
+  ],
+  "grounding_status_counts": {
+    "pass": 3,
+    "pass_after_regen": 1,
+    "residual_unsupported": 1
+  },
+  "ids": [
+    "FAR-01",
+    "FAR-05",
+    "MET-03",
+    "MET-07",
+    "NLI-04"
+  ],
+  "ids_this_run": [
+    "FAR-01",
+    "FAR-05",
+    "MET-03",
+    "MET-07",
+    "NLI-04"
+  ],
+  "llm_stats_delta": {
+    "cache_hits": 4,
+    "cache_misses": 6,
+    "calls": 9,
+    "retries": 3,
+    "tokens_in": 34935,
+    "tokens_out": 1808,
+    "upload_reuse": 3,
+    "uploads": 3
+  },
+  "models_used": [
+    "models/gemini-3.5-flash-lite"
+  ],
+  "profile": "final",
+  "records": [
+    {
+      "models": [
+        "models/gemini-3.5-flash-lite",
+        "models/gemini-3.5-flash-lite"
+      ],
+      "policy_id": "FAR-01",
+      "regens": 0,
+      "skipped": true,
+      "status": "pass_after_regen"
+    },
+    {
+      "models": [
+        "models/gemini-3.5-flash-lite",
+        "models/gemini-3.5-flash-lite"
+      ],
+      "policy_id": "FAR-05",
+      "regens": 1,
+      "residual": 1,
+      "status": "residual_unsupported"
+    },
+    {
+      "models": [
+        "models/gemini-3.5-flash-lite",
+        "models/gemini-3.5-flash-lite"
+      ],
+      "policy_id": "MET-03",
+      "regens": 0,
+      "residual": 0,
+      "status": "pass"
+    },
+    {
+      "models": [
+        "models/gemini-3.5-flash-lite",
+        "models/gemini-3.5-flash-lite"
+      ],
+      "policy_id": "MET-07",
+      "regens": 0,
+      "residual": 0,
+      "status": "pass"
+    },
+    {
+      "models": [
+        "models/gemini-3.5-flash-lite",
+        "models/gemini-3.5-flash-lite"
+      ],
+      "policy_id": "NLI-04",
+      "regens": 0,
+      "residual": 0,
+      "status": "pass"
+    }
+  ],
+  "status": "DONE",
+  "stopped": null,
+  "valid_ids": [
+    "FAR-01",
+    "FAR-05",
+    "MET-03",
+    "MET-07",
+    "NLI-04"
+  ],
+  "worker": "C"
+}

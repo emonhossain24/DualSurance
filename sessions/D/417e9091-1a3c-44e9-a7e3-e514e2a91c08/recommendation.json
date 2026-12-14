@@ -1,0 +1,681 @@
+{
+  "candidates": [
+    {
+      "S_lex": null,
+      "S_sem": 0.561973,
+      "S_struct": 1.0,
+      "company": "NLI",
+      "cosine": 0.782333,
+      "final": 0.756652,
+      "fit_score": 0.8354,
+      "flags": [
+        "lexical=unavailable"
+      ],
+      "lex_raw": null,
+      "policy_id": "NLI-02",
+      "relative_strength": 0.6811,
+      "sem_sections": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        8,
+        10,
+        11
+      ],
+      "soft_passed": 3,
+      "status": "eligible",
+      "struct_components": {
+        "affordability": {
+          "result": "unknown",
+          "rule": "budget",
+          "score": null
+        },
+        "payment_mode": {
+          "result": "n/a",
+          "rule": "payment_mode",
+          "score": null
+        },
+        "purpose": {
+          "result": "pass",
+          "rule": "purpose",
+          "score": 1.0
+        },
+        "sum_assured": {
+          "result": "unknown",
+          "rule": "cover_capacity",
+          "score": null
+        },
+        "term": {
+          "result": "pass",
+          "rule": "term",
+          "score": 1.0
+        }
+      },
+      "v1": 0.842333,
+      "variant_id": "NLI-02-V1"
+    },
+    {
+      "S_lex": null,
+      "S_sem": 0.586981,
+      "S_struct": 1.0,
+      "company": "NLI",
+      "cosine": 0.76917,
+      "final": 0.770545,
+      "fit_score": 0.622,
+      "flags": [
+        "lexical=unavailable"
+      ],
+      "lex_raw": null,
+      "policy_id": "NLI-03",
+      "relative_strength": 1.0,
+      "sem_sections": [
+        1,
+        2,
+        3,
+        4,
+        8,
+        11
+      ],
+      "soft_passed": 2,
+      "status": "eligible",
+      "struct_components": {
+        "affordability": {
+          "result": "unknown",
+          "rule": "budget",
+          "score": null
+        },
+        "payment_mode": {
+          "result": "n/a",
+          "rule": "payment_mode",
+          "score": null
+        },
+        "purpose": {
+          "result": "pass",
+          "rule": "purpose",
+          "score": 1.0
+        },
+        "sum_assured": {
+          "result": "unknown",
+          "rule": "cover_capacity",
+          "score": null
+        },
+        "term": {
+          "result": "pass",
+          "rule": "term",
+          "score": 1.0
+        }
+      },
+      "v1": 0.80917,
+      "variant_id": "NLI-03-V1"
+    },
+    {
+      "S_lex": null,
+      "S_sem": 0.598557,
+      "S_struct": 1.0,
+      "company": "MET",
+      "cosine": 0.748809,
+      "final": 0.726976,
+      "fit_score": 0.8354,
+      "flags": [
+        "lexical=unavailable"
+      ],
+      "lex_raw": null,
+      "policy_id": "MET-04",
+      "relative_strength": 0.0,
+      "sem_sections": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        8,
+        10,
+        11
+      ],
+      "soft_passed": 3,
+      "status": "unverified",
+      "struct_components": {
+        "affordability": {
+          "result": "unknown",
+          "rule": "budget",
+          "score": null
+        },
+        "payment_mode": {
+          "result": "n/a",
+          "rule": "payment_mode",
+          "score": null
+        },
+        "purpose": {
+          "result": "pass",
+          "rule": "purpose",
+          "score": 1.0
+        },
+        "sum_assured": {
+          "result": "unknown",
+          "rule": "cover_capacity",
+          "score": null
+        },
+        "term": {
+          "result": "pass",
+          "rule": "term",
+          "score": 1.0
+        }
+      },
+      "v1": 0.758809,
+      "variant_id": "MET-04-V1"
+    },
+    {
+      "S_lex": null,
+      "S_sem": 0.62244,
+      "S_struct": 1.0,
+      "company": "FAR",
+      "cosine": 0.819638,
+      "final": 0.740244,
+      "fit_score": 0.7439,
+      "flags": [
+        "lexical=unavailable"
+      ],
+      "lex_raw": null,
+      "policy_id": "FAR-01",
+      "relative_strength": 0.3045,
+      "sem_sections": [
+        1,
+        2,
+        3,
+        4,
+        11
+      ],
+      "soft_passed": 3,
+      "status": "unverified",
+      "struct_components": {
+        "affordability": {
+          "result": "pass",
+          "rule": "budget",
+          "score": 1.0
+        },
+        "payment_mode": {
+          "result": "n/a",
+          "rule": "payment_mode",
+          "score": null
+        },
+        "purpose": {
+          "result": "pass",
+          "rule": "purpose",
+          "score": 1.0
+        },
+        "sum_assured": {
+          "result": "unknown",
+          "rule": "cover_capacity",
+          "score": null
+        },
+        "term": {
+          "result": "pass",
+          "rule": "term",
+          "score": 1.0
+        }
+      },
+      "v1": 0.829638,
+      "variant_id": "FAR-01-V1"
+    },
+    {
+      "S_lex": null,
+      "S_sem": 0.60389,
+      "S_struct": 1.0,
+      "company": "FAR",
+      "cosine": 0.800133,
+      "final": 0.729939,
+      "fit_score": 0.7439,
+      "flags": [
+        "lexical=unavailable"
+      ],
+      "lex_raw": null,
+      "policy_id": "FAR-03",
+      "relative_strength": 0.068,
+      "sem_sections": [
+        1,
+        2,
+        3,
+        4,
+        8,
+        10,
+        11
+      ],
+      "soft_passed": 3,
+      "status": "unverified",
+      "struct_components": {
+        "affordability": {
+          "result": "pass",
+          "rule": "budget",
+          "score": 1.0
+        },
+        "payment_mode": {
+          "result": "n/a",
+          "rule": "payment_mode",
+          "score": null
+        },
+        "purpose": {
+          "result": "pass",
+          "rule": "purpose",
+          "score": 1.0
+        },
+        "sum_assured": {
+          "result": "unknown",
+          "rule": "cover_capacity",
+          "score": null
+        },
+        "term": {
+          "result": "pass",
+          "rule": "term",
+          "score": 1.0
+        }
+      },
+      "v1": 0.810133,
+      "variant_id": "FAR-03-V1"
+    }
+  ],
+  "catalogue_version": "e541a7ab2c1fba69a1ec7d06deebf44c9ce459ba4274b7527ce41d926040682e",
+  "created_at": "2026-12-04T11:13:49+00:00",
+  "data_as_of": "2026-12-02",
+  "device": "cuda",
+  "diversity_check": [],
+  "eligible_count": 2,
+  "embed_model": "BAAI/bge-m3",
+  "embed_revision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "fallbacks": [
+    "no insurer product-page URL for ['MET-02', 'MET-03', 'MET-04', 'MET-05', 'MET-06', 'MET-07', 'NLI-01', 'NLI-02', 'NLI-03', 'NLI-04', 'NLI-06']: 'Official page' shows 'not available'",
+    "bundle/weights.json not found: weights alpha=0.5, beta=0.1 (defaults)",
+    "doc 7.5 section-weights table missing: S_sem uses equal weights over the known sections",
+    "S_struct table missing from the doc: pass=1, relaxed fail=0, unknown and n/a left out",
+    "F1 decision pending: HYDE_MODE='llm' is the default, not a documented decision",
+    "no PHASE5_P95_TARGET_MS: latency is reported only (no PASS/FAIL gate)",
+    "lexical signal unavailable (ModuleNotFoundError: No module named 'transformers.modeling_attn_mask_utils'): beta=0, alpha rescaled to alpha/(1-beta)"
+  ],
+  "hyde_body_sha256": "fb9dc1eed61f51411865e9fb5220e94ed97e90df5a81370ecf5bc4c6c58c8f95",
+  "hyde_key": "3c64953a83431737db1a4ddda7a8f27af0c731c600ff34ccbadd2f288bc9123d",
+  "hyde_mode": "llm",
+  "hyde_path": "template",
+  "hyde_problems": [],
+  "hyde_reason": "LLMTimeout: generate[gemini-flash-lite-latest]: deadline reached (last error code=504)",
+  "hyde_text": "Policy name: Ideal policy for visitor\nCompany: Any\nPolicy type: Term life protection plan\n\n## 1. Purpose and best suited for\nThe visitor needs a term life protection plan that serves these goals: protection and health. The main need is financial protection of about 13,650,000 BDT for the family.\n\n## 2. Eligibility\nThe policy must accept a 28-year-old applicant. The visitor would be 58 years old at the end of the term. The visitor uses tobacco.\n\n## 3. Premium and payment\nThe visitor can pay about 1,000 BDT per month (12,000 BDT per year).\n\n## 4. Coverage and death benefit\nThe visitor needs a death benefit of about 13,650,000 BDT to support 2 dependents.\n\n## 5. Savings, maturity and returns\nNot specified by the visitor.\n\n## 6. Health and critical illness coverage\nThe visitor wants health or critical illness cover with the policy.\n\n## 7. Child education and retirement features\nNot specified by the visitor.\n\n## 8. Riders and extra benefits\nA health or critical illness rider would suit the visitor.\n\n## 9. Exclusions\nThe visitor needs a policy that accepts tobacco users.\n\n## 10. Conditions and limitations\nThe visitor needs a policy term of about 30 years.\n\n## 11. Ideal customer profile\nThe visitor is a 28-year-old self-employed person with 2 dependents. The visitor's goals are protection and health on a budget of about 1,000 BDT per month.\n",
+  "lexical": {
+    "available": false,
+    "reason": "ModuleNotFoundError: No module named 'transformers.modeling_attn_mask_utils'"
+  },
+  "picks": [
+    {
+      "S_lex": null,
+      "S_sem": 0.586981,
+      "S_struct": 1.0,
+      "badges": [],
+      "brochure_url": "/gradio_api/file=/content/drive/MyDrive/DualSurance/policies/nli/nli_five_payment_anticipated_endowment.pdf",
+      "claim_badge": {
+        "available": false,
+        "text": "Claim ratio: not available"
+      },
+      "company": "National Life Insurance PLC",
+      "company_code": "NLI",
+      "compare": {
+        "death_benefit": {
+          "text": "On death of the policy holder before the term of maturity the sum assured with accrued bonus is payable even if he had received term installments according to the policy.",
+          "website": false
+        },
+        "education_benefit": {
+          "text": null,
+          "website": false
+        },
+        "entry_age": {
+          "text": "18–55",
+          "website": false
+        },
+        "health_cover": {
+          "text": null,
+          "website": false
+        },
+        "key_exclusion": {
+          "text": null,
+          "website": false
+        },
+        "maturity_benefit": {
+          "text": "30% of the sum assured is payable after expiry of selected term with accrued bonuses.",
+          "website": false
+        },
+        "payment_modes": {
+          "text": "yearly, half-yearly",
+          "website": false
+        },
+        "term": {
+          "text": "10–30 years (allowed: 10, 15, 20, 25, 30)",
+          "website": false
+        }
+      },
+      "cosine": 0.76917,
+      "exclusions": {
+        "items": [],
+        "text": "Exclusions not stated in the brochure: ask the insurer."
+      },
+      "final": 0.770545,
+      "fit_score": 0.622,
+      "flags": [
+        "lexical=unavailable"
+      ],
+      "match_reasons": [
+        {
+          "field": [
+            "min_entry_age",
+            "max_entry_age"
+          ],
+          "pages": [
+            1
+          ],
+          "text": "Accepts applicants aged 18–55, so age 28 qualifies (brochure p. 1)",
+          "value": [
+            18,
+            55
+          ]
+        },
+        {
+          "field": "death_benefit",
+          "pages": [
+            2
+          ],
+          "text": "Pays a death benefit to your nominee (brochure p. 2)",
+          "value": true
+        },
+        {
+          "field": "allowed_terms",
+          "pages": [
+            1
+          ],
+          "text": "Offers a 30-year term, the length we suggest for you (brochure p. 1)",
+          "value": 30
+        }
+      ],
+      "name": "Five Payments Endowment Insurance (With Profits)",
+      "notes": [],
+      "policy_id": "NLI-03",
+      "premium_basis": {
+        "annual_bdt": null,
+        "basis": "unknown",
+        "detail": "no rate row or stated minimum (premium_source=none)",
+        "text": "Premium on request"
+      },
+      "product_page_url": null,
+      "rank": 1,
+      "relative_strength": 1.0,
+      "status": "eligible",
+      "type": "money back",
+      "unknowns": [
+        "The maximum sum assured is not stated: verify with insurer",
+        "Health cover is not stated: verify with insurer",
+        "The premium for your age is not stated: verify with insurer"
+      ],
+      "v1": 0.80917,
+      "variant_id": "NLI-03-V1",
+      "variants_kept": [
+        "NLI-03-V1"
+      ]
+    },
+    {
+      "S_lex": null,
+      "S_sem": 0.561973,
+      "S_struct": 1.0,
+      "badges": [],
+      "brochure_url": "/gradio_api/file=/content/drive/MyDrive/DualSurance/policies/nli/nli_endowment_insurance.pdf",
+      "claim_badge": {
+        "available": false,
+        "text": "Claim ratio: not available"
+      },
+      "company": "National Life Insurance PLC",
+      "company_code": "NLI",
+      "compare": {
+        "death_benefit": {
+          "text": "On death of the insured during the term of the inforce policy, Sum Assured with accrued bonuses will be paid to the nominee(s).",
+          "website": false
+        },
+        "education_benefit": {
+          "text": null,
+          "website": false
+        },
+        "entry_age": {
+          "text": "18–60",
+          "website": false
+        },
+        "health_cover": {
+          "text": "Yes: health, hospital",
+          "website": false
+        },
+        "key_exclusion": {
+          "text": null,
+          "website": false
+        },
+        "maturity_benefit": {
+          "text": "On the survival of the insured till the end of the term full Sum Assured with accrued bonuses will be paid to the insured.",
+          "website": false
+        },
+        "payment_modes": {
+          "text": "yearly, half-yearly, quarterly, monthly",
+          "website": false
+        },
+        "term": {
+          "text": "10–35 years (allowed: 10, 15, 20, 25, 30, 35)",
+          "website": false
+        }
+      },
+      "cosine": 0.782333,
+      "exclusions": {
+        "items": [],
+        "text": "Exclusions not stated in the brochure: ask the insurer."
+      },
+      "final": 0.756652,
+      "fit_score": 0.8354,
+      "flags": [
+        "lexical=unavailable"
+      ],
+      "match_reasons": [
+        {
+          "field": [
+            "min_entry_age",
+            "max_entry_age"
+          ],
+          "pages": [
+            1
+          ],
+          "text": "Accepts applicants aged 18–60, so age 28 qualifies (brochure p. 1)",
+          "value": [
+            18,
+            60
+          ]
+        },
+        {
+          "field": "death_benefit",
+          "pages": [
+            1
+          ],
+          "text": "Pays a death benefit to your nominee (brochure p. 1)",
+          "value": true
+        },
+        {
+          "field": "has_hospitalization",
+          "pages": [
+            1
+          ],
+          "text": "Includes hospital cover (brochure p. 1)",
+          "value": 1
+        }
+      ],
+      "name": "Endowment Insurance Plan (With Bonus)",
+      "notes": [],
+      "policy_id": "NLI-02",
+      "premium_basis": {
+        "annual_bdt": null,
+        "basis": "unknown",
+        "detail": "no rate row or stated minimum (premium_source=none)",
+        "text": "Premium on request"
+      },
+      "product_page_url": null,
+      "rank": 2,
+      "relative_strength": 0.6811,
+      "status": "eligible",
+      "type": "endowment",
+      "unknowns": [
+        "The maximum sum assured is not stated: verify with insurer",
+        "The premium for your age is not stated: verify with insurer"
+      ],
+      "v1": 0.842333,
+      "variant_id": "NLI-02-V1",
+      "variants_kept": [
+        "NLI-02-V1"
+      ]
+    },
+    {
+      "S_lex": null,
+      "S_sem": 0.62244,
+      "S_struct": 1.0,
+      "badges": [
+        {
+          "kind": "verify",
+          "text": "Verify eligibility with the insurer"
+        }
+      ],
+      "brochure_url": "/gradio_api/file=/content/drive/MyDrive/DualSurance/policies/fareast/fareast_assurance_cum_pension.pdf",
+      "claim_badge": {
+        "available": false,
+        "text": "Claim ratio: not available"
+      },
+      "company": "Fareast Islami Life Insurance Company Limited",
+      "company_code": "FAR",
+      "compare": {
+        "death_benefit": {
+          "text": "On death of the insured during the term of the policy the nominee(s) will be paid ten times the annual pension. Or, On death of the insured during 10 years guaranteed pension period the nominee(s) will be paid the remaining installment of guaranteed pension.",
+          "website": false
+        },
+        "education_benefit": {
+          "text": null,
+          "website": false
+        },
+        "entry_age": {
+          "text": "up to 55",
+          "website": false
+        },
+        "health_cover": {
+          "text": null,
+          "website": false
+        },
+        "key_exclusion": {
+          "text": null,
+          "website": false
+        },
+        "maturity_benefit": {
+          "text": "10 years guaranteed pension and for life thereafter will be paid to the insured. Or, The insured can commute/ encash 50% of the pension and receive the remaining 50% as pension installment.",
+          "website": false
+        },
+        "payment_modes": {
+          "text": "half-yearly, yearly",
+          "website": false
+        },
+        "term": {
+          "text": "from 5 years",
+          "website": false
+        }
+      },
+      "cosine": 0.819638,
+      "exclusions": {
+        "items": [],
+        "text": "Exclusions not stated in the brochure: ask the insurer."
+      },
+      "final": 0.740244,
+      "fit_score": 0.7439,
+      "flags": [
+        "lexical=unavailable"
+      ],
+      "match_reasons": [
+        {
+          "field": "max_entry_age",
+          "pages": [
+            1
+          ],
+          "text": "Accepts applicants up to age 55, so age 28 qualifies (brochure p. 1)",
+          "value": 55
+        },
+        {
+          "field": "death_benefit",
+          "pages": [
+            1
+          ],
+          "text": "Pays a death benefit to your nominee (brochure p. 1)",
+          "value": true
+        }
+      ],
+      "name": "Pension Plan",
+      "notes": [],
+      "policy_id": "FAR-01",
+      "premium_basis": {
+        "annual_bdt": 1728.0,
+        "basis": "stated_minimum",
+        "detail": "stated minimum annual premium",
+        "text": "Brochure minimum premium: BDT 1,728 a year. Not a quote."
+      },
+      "product_page_url": "https://www.fareastislamilife.com/products/product-single/35",
+      "rank": 3,
+      "relative_strength": 0.3045,
+      "status": "unverified",
+      "type": "pension",
+      "unknowns": [
+        "The minimum entry age is not stated: verify with insurer",
+        "The maximum sum assured is not stated: verify with insurer",
+        "Health cover is not stated: verify with insurer"
+      ],
+      "v1": 0.829638,
+      "variant_id": "FAR-01-V1",
+      "variants_kept": [
+        "FAR-01-V1"
+      ]
+    }
+  ],
+  "profile_flags": [
+    "tobacco use: real premiums are usually higher than these estimates"
+  ],
+  "query_sections_known": [
+    "## 1. Purpose and best suited for",
+    "## 2. Eligibility",
+    "## 3. Premium and payment",
+    "## 4. Coverage and death benefit",
+    "## 6. Health and critical illness coverage",
+    "## 8. Riders and extra benefits",
+    "## 9. Exclusions",
+    "## 10. Conditions and limitations",
+    "## 11. Ideal customer profile"
+  ],
+  "relaxed_rules": [],
+  "schema": "phase5-result-v1",
+  "session_id": "417e9091-1a3c-44e9-a7e3-e514e2a91c08",
+  "speculative": "hit",
+  "speculative_detail": {
+    "job_ms": {
+      "embed": 599.23,
+      "hyde": 9322.97,
+      "lexical": 0.02,
+      "total": 9954.59
+    },
+    "status": "hit",
+    "time_saved_ms": 9922.2
+  },
+  "status": "ok",
+  "suggested_term": 30,
+  "swaps": [],
+  "unverified_count": 3,
+  "weights": {
+    "alpha": 0.5555555555555556,
+    "beta": 0.0,
+    "lexical_available": false,
+    "requested": {
+      "alpha": 0.5,
+      "beta": 0.1
+    },
+    "rescaled": true,
+    "source": "defaults",
+    "struct": 0.4444444444
+  }
+}

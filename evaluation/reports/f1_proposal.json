@@ -1,0 +1,6 @@
+{
+  "F1_DECISION": null,
+  "created_at": "2026-12-09T11:45:52+00:00",
+  "proposal": null,
+  "why": "no dev labels: F1 must be decided on dev NDCG@3, so it stays pending. HYDE_MODE keeps its current value (llm); the other mode is reported as the S5 ablation only."
+}

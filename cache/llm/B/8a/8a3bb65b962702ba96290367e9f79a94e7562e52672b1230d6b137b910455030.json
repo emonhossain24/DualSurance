@@ -1,0 +1,7 @@
+{
+  "created": "2026-12-03T09:47:36+00:00",
+  "kind": "json",
+  "model": "models/gemini-3.5-flash-lite",
+  "pdf_sha256": "ae95c6a0c88f7c8ef82ed0609149d69853630b5e8b7ec2e89d6ffa80f2bb55e5",
+  "text": "{\n  \"unsupported\": []\n}"
+}

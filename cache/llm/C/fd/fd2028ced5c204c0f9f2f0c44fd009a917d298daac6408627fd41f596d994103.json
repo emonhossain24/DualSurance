@@ -1,0 +1,7 @@
+{
+  "created": "2026-12-03T09:54:52+00:00",
+  "kind": "json",
+  "model": "models/gemini-3.5-flash-lite",
+  "pdf_sha256": "225ad90c96e4653a2a8b23e3abdbfb629fa4c673f077f9c67765fa986f616100",
+  "text": "{\n  \"unsupported\": [\n    {\n      \"heading\": \"1. Purpose and best suited for\",\n      \"sentence_no\": 2,\n      \"sentence\": \"It is designed to provide regular income after retirement through a guaranteed pension structure.\",\n      \"reason\": \"Not stated in the reviewed source.\"\n    },\n    {\n      \"heading\": \"7. Child education and retirement features\",\n      \"sentence_no\": 13,\n      \"sentence\": \"It does not include specific child education features.\",\n      \"reason\": \"Not stated in the reviewed source.\"\n    }\n  ]\n}"
+}

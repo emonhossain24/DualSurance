@@ -1,0 +1,13 @@
+{
+  "created_at": "2026-12-03T09:47:36+00:00",
+  "facts_sha256": "4563ff7a0ba3a4f0fa13c03f07144a58e16f47e9f6f976f141d689f6ecd9ef66",
+  "final_unsupported": [],
+  "first_unsupported": [],
+  "model_grounding": "models/gemini-3.5-flash-lite",
+  "model_summary": "models/gemini-3.5-flash-lite",
+  "n_regens": 0,
+  "pdf": "nli_single_premium_policy.pdf",
+  "policy_id": "NLI-05",
+  "status": "pass",
+  "summary_sha256": "16be8eb7de60a29b04489dbef58449c1c5c7c97312a2a24022ef8585b01abfc1"
+}

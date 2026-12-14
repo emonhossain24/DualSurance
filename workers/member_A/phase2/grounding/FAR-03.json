@@ -1,0 +1,20 @@
+{
+  "created_at": "2026-12-03T10:17:25+00:00",
+  "facts_sha256": "333852ae7a928b8f79471ead321b8d167dfd45f1302b18c125f1033d01b96ce3",
+  "final_unsupported": [],
+  "first_unsupported": [
+    {
+      "heading": "1. Purpose and best suited for",
+      "reason": "Not stated in the reviewed source.",
+      "sentence": "It provides life cover combined with a savings component over a fixed term.",
+      "sentence_no": 2
+    }
+  ],
+  "model_grounding": "models/gemini-3.5-flash-lite",
+  "model_summary": "models/gemini-3.5-flash-lite",
+  "n_regens": 1,
+  "pdf": "fareast_endowment_assurance_long.pdf",
+  "policy_id": "FAR-03",
+  "status": "pass_after_regen",
+  "summary_sha256": "494828f96471e81d5b5d385ecbd6d3ca32fea6b3421ffcb1314d806650dce910"
+}

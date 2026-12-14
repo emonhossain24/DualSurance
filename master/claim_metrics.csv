@@ -1,0 +1,15 @@
+company_code,year,metric,value,source,as_of,claimed,settled,unit
+FAR,2023,claim_settlement_pct_amount,15.99,"IDRA Annual Report 2024-2025, Annex 15 (life insurers' claims)",2024-12-31,2903.71,464.35,crore BDT
+FAR,2024,claim_settlement_pct_amount,6.59,"IDRA Annual Report 2024-2025, Annex 15 (life insurers' claims)",2024-12-31,2946.92,194.22,crore BDT
+MET,2023,claim_settlement_pct_amount,97.63,"IDRA Annual Report 2024-2025, Annex 15 (life insurers' claims)",2024-12-31,3054.01,2981.53,crore BDT
+MET,2024,claim_settlement_pct_amount,97.79,"IDRA Annual Report 2024-2025, Annex 15 (life insurers' claims)",2024-12-31,2960.69,2895.19,crore BDT
+NLI,2023,claim_settlement_pct_amount,93.74,"IDRA Annual Report 2024-2025, Annex 15 (life insurers' claims)",2024-12-31,1216.47,1140.37,crore BDT
+NLI,2024,claim_settlement_pct_amount,92.56,"IDRA Annual Report 2024-2025, Annex 15 (life insurers' claims)",2024-12-31,1280.43,1185.23,crore BDT
+ALL,2023,claim_settlement_pct_amount,71.3,"IDRA Annual Report 2024-2025, Annex 15 (life insurers' claims)",2024-12-31,12117.08,8639.94,crore BDT
+ALL,2024,claim_settlement_pct_amount,65.94,"IDRA Annual Report 2024-2025, Annex 15 (life insurers' claims)",2024-12-31,13056.03,8609.55,crore BDT
+FAR,2023,claim_settlement_pct_count,14.75,"IDRA Annual Report 2024-2025, Annex 15 (life insurers' claims)",2024-12-31,587742,86683,claims
+FAR,2024,claim_settlement_pct_count,5.56,"IDRA Annual Report 2024-2025, Annex 15 (life insurers' claims)",2024-12-31,558239,31028,claims
+MET,2024,claim_settlement_pct_count,98.96,"IDRA Annual Report 2024-2025, Annex 15 (life insurers' claims)",2024-12-31,270853,268023,claims
+NLI,2023,claim_settlement_pct_count,89.43,"IDRA Annual Report 2024-2025, Annex 15 (life insurers' claims)",2024-12-31,258950,231573,claims
+NLI,2024,claim_settlement_pct_count,90.57,"IDRA Annual Report 2024-2025, Annex 15 (life insurers' claims)",2024-12-31,238199,215728,claims
+ALL,2024,claim_settlement_pct_count,54.93,"IDRA Annual Report 2024-2025, Annex 15 (life insurers' claims)",2024-12-31,2890180,1587551,claims

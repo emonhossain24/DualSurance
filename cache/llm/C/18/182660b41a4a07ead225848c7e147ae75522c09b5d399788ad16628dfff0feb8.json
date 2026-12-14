@@ -1,0 +1,7 @@
+{
+  "created": "2026-12-03T09:55:57+00:00",
+  "kind": "json",
+  "model": "models/gemini-3.5-flash-lite",
+  "pdf_sha256": "4cbc46057b4891f6eb0a3f96ed6e486da4bfadefeabfbe5083b2892caa34de15",
+  "text": "{\n  \"unsupported\": [\n    {\n      \"heading\": \"11. Ideal customer profile\",\n      \"sentence_no\": 14,\n      \"sentence\": \"Individuals outside the 18 to 50 age bracket should not buy it.\",\n      \"reason\": \"This restriction or recommendation is not stated in the source PDF or verified facts block.\"\n    }\n  ]\n}"
+}

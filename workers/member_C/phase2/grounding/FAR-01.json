@@ -1,0 +1,26 @@
+{
+  "created_at": "2026-12-03T09:54:56+00:00",
+  "facts_sha256": "7eb49ea3bf2615855676c4a4ae8f209be5cd4c3cb366a4e70f30ce93cfb0030d",
+  "final_unsupported": [],
+  "first_unsupported": [
+    {
+      "heading": "1. Purpose and best suited for",
+      "reason": "Not stated in the reviewed source.",
+      "sentence": "It is designed to provide regular income after retirement through a guaranteed pension structure.",
+      "sentence_no": 2
+    },
+    {
+      "heading": "7. Child education and retirement features",
+      "reason": "Not stated in the reviewed source.",
+      "sentence": "It does not include specific child education features.",
+      "sentence_no": 13
+    }
+  ],
+  "model_grounding": "models/gemini-3.5-flash-lite",
+  "model_summary": "models/gemini-3.5-flash-lite",
+  "n_regens": 1,
+  "pdf": "fareast_assurance_cum_pension.pdf",
+  "policy_id": "FAR-01",
+  "status": "pass_after_regen",
+  "summary_sha256": "6c1b668265cf34f55024f077dfbb532dee31488ba1ffa8c07df154df68bcce92"
+}

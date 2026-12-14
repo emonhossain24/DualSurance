@@ -1,0 +1,10 @@
+{
+  "expert": "E1",
+  "file": "E1_scores_draft_v4.csv",
+  "sha256": "9b1b2c8810114c1af5160b3d8d74be921f823a565782e28a45a8468fe9abd697",
+  "status": "draft",
+  "rows": 600,
+  "scenarios_sha256": "6d7bc78f873747d4c2f3be8c8d951129e6ea956bdf2d10fb1041f6bd4b1e64bd",
+  "imported_at": "2026-12-09 11:45:12",
+  "how": "the expert's own scores file, copied unchanged into the form (no value added or changed)"
+}

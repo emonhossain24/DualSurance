@@ -1,0 +1,13 @@
+{
+  "created_at": "2026-12-03T10:22:36+00:00",
+  "facts_sha256": "4c7e108ca8bca3ac7d703a71622de56f010fe106a18a65498511bbb075f92567",
+  "final_unsupported": [],
+  "first_unsupported": [],
+  "model_grounding": "models/gemini-3.5-flash-lite",
+  "model_summary": "models/gemini-3.5-flash-lite",
+  "n_regens": 0,
+  "pdf": "nli_takaful_three_payments.pdf",
+  "policy_id": "NLI-06",
+  "status": "pass",
+  "summary_sha256": "001dd94db78231f41220191795f988fe407b08c2185eb3832f6f6ac48015c13e"
+}

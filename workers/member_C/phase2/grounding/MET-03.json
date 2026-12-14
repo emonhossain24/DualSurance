@@ -1,0 +1,13 @@
+{
+  "created_at": "2026-12-03T09:59:03+00:00",
+  "facts_sha256": "ae8c131f335f5627a5d6c952b48364eab3bafbcca045ab155ac331892c021b71",
+  "final_unsupported": [],
+  "first_unsupported": [],
+  "model_grounding": "models/gemini-3.5-flash-lite",
+  "model_summary": "models/gemini-3.5-flash-lite",
+  "n_regens": 0,
+  "pdf": "metlife_critical_illness_rop.pdf",
+  "policy_id": "MET-03",
+  "status": "pass",
+  "summary_sha256": "9edaa810067b0c88bf1430a85eb05a515741d771a66c2e871b724bb0700fb44d"
+}

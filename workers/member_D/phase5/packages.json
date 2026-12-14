@@ -1,0 +1,30 @@
+{
+  "packages": {
+    "FlagEmbedding": "1.4.2",
+    "accelerate": "1.16.0",
+    "chromadb": "1.5.9",
+    "datasets": "4.8.5",
+    "google-genai": "2.12.1",
+    "gradio": "6.33.0",
+    "numpy": "2.4.6",
+    "peft": "0.22.0",
+    "sentence-transformers": "6.3.0",
+    "torch": "2.14.1+cu130",
+    "transformers": "5.24.0"
+  },
+  "bundle_packages": {
+    "chromadb": "1.5.9",
+    "google-genai": "2.12.1",
+    "numpy": "2.4.6",
+    "sentence-transformers": "6.3.0",
+    "torch": "2.14.1+cpu"
+  },
+  "installed_now": [
+    "chromadb==1.5.9",
+    "sentence-transformers==6.3.0",
+    "gradio==6.33.0",
+    "FlagEmbedding==1.4.2"
+  ],
+  "core_drift": {},
+  "flagembedding_import": "ModuleNotFoundError: No module named 'transformers.modeling_attn_mask_utils'"
+}

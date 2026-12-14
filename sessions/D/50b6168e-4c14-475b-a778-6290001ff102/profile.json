@@ -1,0 +1,90 @@
+{
+  "catalogue_version": "e541a7ab2c1fba69a1ec7d06deebf44c9ce459ba4274b7527ce41d926040682e",
+  "created_at": "2026-12-09T09:02:19+00:00",
+  "method": "Symmetric Need-Product Filtering (SNPF)",
+  "normalized": {
+    "age": 75,
+    "annual_budget_bdt": 1200000.0,
+    "budget_ratio": 0.1,
+    "children_ages": [
+      21,
+      25
+    ],
+    "consent": true,
+    "education_cost_bdt": null,
+    "existing_cover_bdt": 5000000.0,
+    "islamic_pref": "any",
+    "loans_bdt": 20000000.0,
+    "monthly_budget_bdt": 100000.0,
+    "monthly_family_cost_bdt": 700000.0,
+    "monthly_income_bdt": 1000000.0,
+    "need_breakdown": {
+      "annual_support_bdt": 8400000.0,
+      "debts": 20000000.0,
+      "education_fund": 0.0,
+      "emergency_fund": 4200000.0,
+      "existing_cover_bdt": 5000000.0,
+      "gross_bdt": 41000000.0,
+      "income_multiple_check_bdt": 120000000.0,
+      "income_replacement": 16800000.0,
+      "need_bdt": 36000000,
+      "real_discount_rate": 0.0,
+      "support_years": 2
+    },
+    "num_dependents": 6,
+    "occupation_type": "business",
+    "ongoing_condition": "no",
+    "payment_mode_pref": "monthly",
+    "preferred_term_yrs": 10,
+    "profile_flags": [
+      "you have dependents but did not choose protection; your protection need is 36,000,000 BDT"
+    ],
+    "protection_need_bdt": 36000000,
+    "purposes": [
+      "savings",
+      "health"
+    ],
+    "retirement_age": 60,
+    "suggested_term": 5,
+    "suggested_term_rule": "your preferred term (10 adjusted to 5: limits 5-30 years, maturity by 70)",
+    "term_candidates": {
+      "education": 25,
+      "health": 10,
+      "protection": 2,
+      "retirement": -15,
+      "savings": 10
+    },
+    "tobacco": false,
+    "wants_health": false,
+    "years_to_education": 25
+  },
+  "profile": {
+    "age": 75,
+    "children_ages": [
+      21,
+      25
+    ],
+    "consent": true,
+    "education_cost_bdt": null,
+    "existing_cover_bdt": 5000000.0,
+    "islamic_pref": "any",
+    "loans_bdt": 20000000.0,
+    "monthly_budget_bdt": 100000.0,
+    "monthly_family_cost_bdt": 700000.0,
+    "monthly_income_bdt": 1000000.0,
+    "num_dependents": 6,
+    "occupation_type": "business",
+    "ongoing_condition": "no",
+    "payment_mode_pref": "monthly",
+    "preferred_term_yrs": 10,
+    "purposes": [
+      "savings",
+      "health"
+    ],
+    "tobacco": false,
+    "wants_health": false,
+    "years_to_education": 25
+  },
+  "session_id": "50b6168e-4c14-475b-a778-6290001ff102",
+  "worker": "D"
+}

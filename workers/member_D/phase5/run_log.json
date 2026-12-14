@@ -1,0 +1,1543 @@
+{
+  "created_at": "2026-12-05T19:49:19+00:00",
+  "data_as_of": "2026-12-02",
+  "engine": {
+    "brochure_links": {
+      "FAR-01": "ok",
+      "FAR-02": "ok",
+      "FAR-03": "ok",
+      "FAR-04": "ok",
+      "FAR-05": "ok",
+      "FAR-06": "ok",
+      "MET-01": "ok",
+      "MET-02": "ok",
+      "MET-03": "ok",
+      "MET-04": "ok",
+      "MET-05": "ok",
+      "MET-06": "ok",
+      "MET-07": "ok",
+      "MET-08": "ok",
+      "NLI-01": "ok",
+      "NLI-02": "ok",
+      "NLI-03": "ok",
+      "NLI-04": "ok",
+      "NLI-05": "ok",
+      "NLI-06": "ok"
+    },
+    "counters": {
+      "embed_calls": 35,
+      "embedded_texts": 303,
+      "spec_hit": 7,
+      "spec_miss": 1,
+      "spec_started": 8
+    },
+    "device": "cuda",
+    "embedder": {
+      "dim": 1024,
+      "model": "BAAI/bge-m3",
+      "package_mismatches": [
+        "torch 2.14.1+cu130 here, bundle built with 2.14.1+cpu"
+      ],
+      "revision": "5617a9f61b028005a4858fdac845db406aefb181"
+    },
+    "hyde_mode": "llm",
+    "lexical": {
+      "available": false,
+      "reason": "ModuleNotFoundError: No module named 'transformers.modeling_attn_mask_utils'"
+    },
+    "load_ms": {
+      "bundle": 3776.4,
+      "embedder": 68072.3,
+      "lexical": 33.3,
+      "links": 161.1,
+      "policies": 3.5,
+      "riders": 0.4,
+      "sections": 18266.7,
+      "total": 91366.2,
+      "weights": 1051.9
+    },
+    "product_urls": {
+      "FAR-01": "https://www.fareastislamilife.com/products/product-single/35",
+      "FAR-02": "https://www.fareastislamilife.com/products/product-single/43",
+      "FAR-03": "https://www.fareastislamilife.com/public/products/product-single/34",
+      "FAR-04": "https://www.fareastislamilife.com/products/product-single/52",
+      "FAR-05": "https://www.fareastislamilife.com/products/product-single/54",
+      "FAR-06": "https://www.fareastislamilife.com/products/product-single/37",
+      "MET-01": "https://www.metlife.com.bd/solutions/retirement/lifeline-updated/",
+      "MET-02": "https://www.metlife.com.bd/solutions/education/my-childs-education-protection-plan/",
+      "MET-03": "https://www.metlife.com.bd/solutions/health-and-protection/mciirop/",
+      "MET-04": "https://www.metlife.com.bd/solutions/savings-investments/metlife-endowment-growth/",
+      "MET-05": "https://www.metlife.com.bd/solutions/health-and-protection/hospital-care/",
+      "MET-06": "https://www.metlife.com.bd/solutions/savings-investments/mdps/",
+      "MET-07": "https://www.metlife.com.bd/solutions/health-and-protection/mhsp/",
+      "MET-08": "https://www.metlife.com.bd/solutions/takaful-updated/takaful-dps-updated/",
+      "NLI-01": "https://www.nlibd.com/product-by-category/8/child-insurance",
+      "NLI-02": "https://nlibd.com/storage/app/public/banca/Endowment_ins.pdf",
+      "NLI-03": "https://www.nlibd.com/product-by-category/13/survival-benefit-sb",
+      "NLI-04": "https://www.nlibd.com/product-by-category/16/group-insurance",
+      "NLI-05": "https://www.nlibd.com/product-by-category/11/dps",
+      "NLI-06": "https://www.nlibd.com/product-by-category/14/islami-takaful"
+    },
+    "section_cache": {
+      "embedded_now": 0,
+      "path": "cache/phase5/D/section_vectors_e541a7ab2c1f_5617a9f61b02.npz",
+      "reused": 165,
+      "sections_known": 165
+    },
+    "smoke": {
+      "problems": [],
+      "ran": true,
+      "rows": [
+        {
+          "bundle": [
+            [
+              "MET-02",
+              0.6139
+            ],
+            [
+              "FAR-02",
+              0.5441
+            ],
+            [
+              "NLI-01",
+              0.5383
+            ]
+          ],
+          "got": [
+            [
+              "MET-02",
+              0.6139
+            ],
+            [
+              "FAR-02",
+              0.5441
+            ],
+            [
+              "NLI-01",
+              0.5383
+            ]
+          ],
+          "max_abs_diff": 0.0,
+          "query": "child education savings plan"
+        },
+        {
+          "bundle": [
+            [
+              "FAR-02",
+              0.5921
+            ],
+            [
+              "NLI-01",
+              0.5789
+            ],
+            [
+              "NLI-05",
+              0.5637
+            ]
+          ],
+          "got": [
+            [
+              "FAR-02",
+              0.5921
+            ],
+            [
+              "NLI-01",
+              0.5789
+            ],
+            [
+              "NLI-05",
+              0.5637
+            ]
+          ],
+          "max_abs_diff": 0.0,
+          "query": "pure term protection for young earner"
+        },
+        {
+          "bundle": [
+            [
+              "FAR-01",
+              0.5651
+            ],
+            [
+              "MET-01",
+              0.5114
+            ],
+            [
+              "FAR-04",
+              0.509
+            ]
+          ],
+          "got": [
+            [
+              "FAR-01",
+              0.5651
+            ],
+            [
+              "MET-01",
+              0.5114
+            ],
+            [
+              "FAR-04",
+              0.509
+            ]
+          ],
+          "max_abs_diff": 0.0,
+          "query": "pension after 60"
+        }
+      ],
+      "warnings": []
+    },
+    "weights": {
+      "alpha": 0.5555555555555556,
+      "beta": 0.0,
+      "lexical_available": false,
+      "requested": {
+        "alpha": 0.5,
+        "beta": 0.1
+      },
+      "rescaled": true,
+      "source": "defaults",
+      "struct": 0.4444444444
+    }
+  },
+  "fallbacks": [
+    "claim_metrics is empty in the bundle: using master/claim_metrics.csv until WORKER D rebuilds the bundle (python run.py bundle)",
+    "no logo file for ['NLI'] in bundle/logos or assets/logos: a text wordmark is shown",
+    "bundle/weights.json not found: weights alpha=0.5, beta=0.1 (defaults)",
+    "doc 7.5 section-weights table missing: S_sem uses equal weights over the known sections",
+    "S_struct table missing from the doc: pass=1, relaxed fail=0, unknown and n/a left out",
+    "F1 decision pending: HYDE_MODE='llm' is the default, not a documented decision",
+    "no PHASE5_P95_TARGET_MS: latency is reported only (no PASS/FAIL gate)",
+    "lexical signal unavailable (ModuleNotFoundError: No module named 'transformers.modeling_attn_mask_utils'): beta=0, alpha rescaled to alpha/(1-beta)",
+    "Gemini needs a request deadline >= 10s: requests use 10s, the visitor waits at most HYDE_TIMEOUT_S=6s; a slower answer finishes in the background and is cached for the next identical profile",
+    "llm.gemini_text has no max_output_tokens parameter: output length is bounded by the prompt and the 1-4 sentence validation only"
+  ],
+  "latency": {
+    "per_profile": [
+      {
+        "first_ms": 5240.06,
+        "first_path": "llm",
+        "first_steps": {
+          "build": 1.64,
+          "embed": 838.65,
+          "filter": 4.5,
+          "hyde": 4375.84,
+          "lexical": 0.01,
+          "save": 16.88,
+          "score": 2.41,
+          "total": 5240.06,
+          "validate": 0.02
+        },
+        "scenario": "young single",
+        "speculative": "hit",
+        "speculative_ms": 30.33,
+        "time_saved_ms": 2219.9,
+        "warm_median_ms": 21.4,
+        "warm_p95_ms": 413.2
+      },
+      {
+        "first_ms": 3518.87,
+        "first_path": "llm",
+        "first_steps": {
+          "build": 1.94,
+          "embed": 1350.13,
+          "filter": 2.44,
+          "hyde": 2144.07,
+          "lexical": 0.01,
+          "save": 17.8,
+          "score": 2.34,
+          "total": 3518.87,
+          "validate": 0.02
+        },
+        "scenario": "parent of 2",
+        "speculative": "hit",
+        "speculative_ms": 34.49,
+        "time_saved_ms": 2074.2,
+        "warm_median_ms": 22.1,
+        "warm_p95_ms": 269.2
+      },
+      {
+        "first_ms": 1890.11,
+        "first_path": "llm",
+        "first_steps": {
+          "build": 3.28,
+          "embed": 546.79,
+          "filter": 1.74,
+          "hyde": 1317.82,
+          "lexical": 0.01,
+          "save": 18.56,
+          "score": 1.74,
+          "total": 1890.11,
+          "validate": 0.03
+        },
+        "scenario": "age 58",
+        "speculative": "hit",
+        "speculative_ms": 23.18,
+        "time_saved_ms": 2069.5,
+        "warm_median_ms": 22.5,
+        "warm_p95_ms": 329.8
+      },
+      {
+        "first_ms": 16.15,
+        "first_path": null,
+        "first_steps": {
+          "build": 0.26,
+          "filter": 1.16,
+          "save": 14.7,
+          "total": 16.15,
+          "validate": 0.03
+        },
+        "scenario": "age 66 (expect 0)",
+        "speculative": "miss",
+        "speculative_ms": 17.48,
+        "time_saved_ms": null,
+        "warm_median_ms": 13.9,
+        "warm_p95_ms": 14.8
+      },
+      {
+        "first_ms": 1964.77,
+        "first_path": "llm",
+        "first_steps": {
+          "build": 3.34,
+          "embed": 618.47,
+          "filter": 3.52,
+          "hyde": 1309.97,
+          "lexical": 0.01,
+          "save": 23.43,
+          "score": 5.88,
+          "total": 1964.77,
+          "validate": 0.03
+        },
+        "scenario": "health-interested",
+        "speculative": "hit",
+        "speculative_ms": 31.08,
+        "time_saved_ms": 1849.1,
+        "warm_median_ms": 35.9,
+        "warm_p95_ms": 285.1
+      },
+      {
+        "first_ms": 2835.85,
+        "first_path": "llm",
+        "first_steps": {
+          "build": 3.99,
+          "embed": 1065.16,
+          "filter": 2.32,
+          "hyde": 1743.12,
+          "lexical": 0.02,
+          "save": 17.96,
+          "score": 3.13,
+          "total": 2835.85,
+          "validate": 0.03
+        },
+        "scenario": "budget below all premiums",
+        "speculative": "hit",
+        "speculative_ms": 33.65,
+        "time_saved_ms": 2088.5,
+        "warm_median_ms": 27.6,
+        "warm_p95_ms": 280.1
+      },
+      {
+        "first_ms": 2436.57,
+        "first_path": "llm",
+        "first_steps": {
+          "build": 4.18,
+          "embed": 729.03,
+          "filter": 3.19,
+          "hyde": 1668.11,
+          "lexical": 0.02,
+          "save": 25.21,
+          "score": 6.69,
+          "total": 2436.57,
+          "validate": 0.03
+        },
+        "scenario": "extra: no child, education",
+        "speculative": "hit",
+        "speculative_ms": 32.86,
+        "time_saved_ms": 2303.8,
+        "warm_median_ms": 40.9,
+        "warm_p95_ms": 312.7
+      },
+      {
+        "first_ms": 4295.31,
+        "first_path": "llm",
+        "first_steps": {
+          "build": 2.28,
+          "embed": 1710.2,
+          "filter": 2.91,
+          "hyde": 2551.55,
+          "lexical": 0.02,
+          "save": 23.08,
+          "score": 5.12,
+          "total": 4295.31,
+          "validate": 0.03
+        },
+        "scenario": "extra: Islamic only",
+        "speculative": "hit",
+        "speculative_ms": 29.73,
+        "time_saved_ms": 2123.3,
+        "warm_median_ms": 31.4,
+        "warm_p95_ms": 535.7
+      }
+    ],
+    "summary": {
+      "device": "cuda",
+      "first_max_ms": 5240.06,
+      "first_p50_ms": 2835.8,
+      "gpu": "Tesla T4",
+      "measured_from": "submit",
+      "p95_target_ms": null,
+      "runs_per_profile": 10,
+      "speculative_hits": 7,
+      "speculative_n": 7,
+      "speculative_p50_ms": 31.1,
+      "warm_p50_ms": 27.3,
+      "warm_p95_ms": 488.4
+    }
+  },
+  "llm_stats_delta": {
+    "cache_misses": 7,
+    "call_cap": 0,
+    "calls": 14,
+    "tokens_in": 9948,
+    "tokens_out": 6640
+  },
+  "problems": [],
+  "profile": "final",
+  "rows": [
+    {
+      "checks": "PASS",
+      "eligible": 5,
+      "hyde_path": "cache",
+      "hyde_reason": "",
+      "mode": "llm",
+      "no_result": null,
+      "picks": [
+        {
+          "S_lex": null,
+          "S_sem": 0.655327,
+          "S_struct": 1.0,
+          "final": 0.808515,
+          "policy_id": "NLI-03",
+          "reasons": [
+            "Accepts applicants aged 18–55, so age 24 qualifies (brochure p. 1)",
+            "Pays a death benefit to your nominee (brochure p. 2)",
+            "Pays a maturity benefit at the end of the term (brochure p. 2)"
+          ],
+          "status": "eligible",
+          "v1": 0.887757
+        },
+        {
+          "S_lex": null,
+          "S_sem": 0.646217,
+          "S_struct": 1.0,
+          "final": 0.803454,
+          "policy_id": "MET-06",
+          "reasons": [
+            "Accepts applicants aged 18–54, so age 24 qualifies (brochure p. 4)",
+            "Pays a death benefit to your nominee (brochure p. 2)",
+            "Pays a maturity benefit at the end of the term (brochure p. 3)"
+          ],
+          "status": "eligible",
+          "v1": 0.83827
+        },
+        {
+          "S_lex": null,
+          "S_sem": 0.645243,
+          "S_struct": 1.0,
+          "final": 0.802913,
+          "policy_id": "NLI-02",
+          "reasons": [
+            "Accepts applicants aged 18–60, so age 24 qualifies (brochure p. 1)",
+            "Pays a death benefit to your nominee (brochure p. 1)",
+            "Pays a maturity benefit at the end of the term (brochure p. 1)"
+          ],
+          "status": "eligible",
+          "v1": 0.898545
+        }
+      ],
+      "problems": [],
+      "scenario": "young single",
+      "status": "ok",
+      "swaps": [],
+      "timing_ms": {
+        "build": 3.56,
+        "embed": 827.03,
+        "filter": 3.09,
+        "hyde": 2347.36,
+        "lexical": 0.03,
+        "save": 24.57,
+        "score": 6.35,
+        "total": 3212.15,
+        "validate": 0.02
+      },
+      "unverified": 5
+    },
+    {
+      "checks": "PASS",
+      "eligible": 5,
+      "hyde_path": "template",
+      "hyde_reason": "forced template",
+      "mode": "template",
+      "no_result": null,
+      "picks": [
+        {
+          "S_lex": null,
+          "S_sem": 0.607854,
+          "S_struct": 1.0,
+          "final": 0.782141,
+          "policy_id": "MET-06",
+          "reasons": [
+            "Accepts applicants aged 18–54, so age 24 qualifies (brochure p. 4)",
+            "Pays a death benefit to your nominee (brochure p. 2)",
+            "Pays a maturity benefit at the end of the term (brochure p. 3)"
+          ],
+          "status": "eligible",
+          "v1": 0.847289
+        },
+        {
+          "S_lex": null,
+          "S_sem": 0.601537,
+          "S_struct": 1.0,
+          "final": 0.778632,
+          "policy_id": "NLI-02",
+          "reasons": [
+            "Accepts applicants aged 18–60, so age 24 qualifies (brochure p. 1)",
+            "Pays a death benefit to your nominee (brochure p. 1)",
+            "Pays a maturity benefit at the end of the term (brochure p. 1)"
+          ],
+          "status": "eligible",
+          "v1": 0.904112
+        },
+        {
+          "S_lex": null,
+          "S_sem": 0.600865,
+          "S_struct": 1.0,
+          "final": 0.778258,
+          "policy_id": "NLI-03",
+          "reasons": [
+            "Accepts applicants aged 18–55, so age 24 qualifies (brochure p. 1)",
+            "Pays a death benefit to your nominee (brochure p. 2)",
+            "Pays a maturity benefit at the end of the term (brochure p. 2)"
+          ],
+          "status": "eligible",
+          "v1": 0.888089
+        }
+      ],
+      "problems": [],
+      "scenario": "young single",
+      "status": "ok",
+      "swaps": [],
+      "timing_ms": {
+        "build": 1.88,
+        "embed": 392.61,
+        "filter": 4.48,
+        "hyde": 0.59,
+        "lexical": 0.01,
+        "save": 29.53,
+        "score": 3.86,
+        "total": 433.09,
+        "validate": 0.02
+      },
+      "unverified": 5
+    },
+    {
+      "checks": "PASS",
+      "eligible": 3,
+      "hyde_path": "cache",
+      "hyde_reason": "",
+      "mode": "llm",
+      "no_result": null,
+      "picks": [
+        {
+          "S_lex": null,
+          "S_sem": 0.584786,
+          "S_struct": 1.0,
+          "final": 0.769326,
+          "policy_id": "FAR-02",
+          "reasons": [
+            "Accepts applicants aged 20–50, so age 36 qualifies (brochure p. 1)",
+            "Includes a child education benefit (brochure p. 2)",
+            "Pays a death benefit to your nominee (brochure p. 2)"
+          ],
+          "status": "eligible",
+          "v1": 0.85267
+        },
+        {
+          "S_lex": null,
+          "S_sem": 0.553679,
+          "S_struct": 1.0,
+          "final": 0.752044,
+          "policy_id": "MET-01",
+          "reasons": [
+            "Accepts applicants aged 18–55, so age 36 qualifies (brochure p. 13)",
+            "Pays a death benefit to your nominee (brochure p. 14)",
+            "Offers terms of 10–20 years, which covers the 13-year term we suggest (brochure p. 13)"
+          ],
+          "status": "eligible",
+          "v1": 0.733413
+        },
+        {
+          "S_lex": null,
+          "S_sem": 0.552115,
+          "S_struct": 1.0,
+          "final": 0.751175,
+          "policy_id": "MET-06",
+          "reasons": [
+            "Accepts applicants aged 18–54, so age 36 qualifies (brochure p. 4)",
+            "Pays a death benefit to your nominee (brochure p. 2)",
+            "Offers terms of 7–20 years, which covers the 13-year term we suggest (brochure p. 5)"
+          ],
+          "status": "eligible",
+          "v1": 0.736384
+        }
+      ],
+      "problems": [],
+      "scenario": "parent of 2",
+      "status": "ok",
+      "swaps": [],
+      "timing_ms": {
+        "build": 3.22,
+        "embed": 435.89,
+        "filter": 5.01,
+        "hyde": 600.22,
+        "lexical": 0.01,
+        "save": 17.78,
+        "score": 3.86,
+        "total": 1066.14,
+        "validate": 0.02
+      },
+      "unverified": 6
+    },
+    {
+      "checks": "PASS",
+      "eligible": 3,
+      "hyde_path": "template",
+      "hyde_reason": "forced template",
+      "mode": "template",
+      "no_result": null,
+      "picks": [
+        {
+          "S_lex": null,
+          "S_sem": 0.588363,
+          "S_struct": 1.0,
+          "final": 0.771313,
+          "policy_id": "MET-06",
+          "reasons": [
+            "Accepts applicants aged 18–54, so age 36 qualifies (brochure p. 4)",
+            "Pays a death benefit to your nominee (brochure p. 2)",
+            "Offers terms of 7–20 years, which covers the 13-year term we suggest (brochure p. 5)"
+          ],
+          "status": "eligible",
+          "v1": 0.75905
+        },
+        {
+          "S_lex": null,
+          "S_sem": 0.577042,
+          "S_struct": 1.0,
+          "final": 0.765023,
+          "policy_id": "FAR-02",
+          "reasons": [
+            "Accepts applicants aged 20–50, so age 36 qualifies (brochure p. 1)",
+            "Includes a child education benefit (brochure p. 2)",
+            "Pays a death benefit to your nominee (brochure p. 2)"
+          ],
+          "status": "eligible",
+          "v1": 0.886309
+        },
+        {
+          "S_lex": null,
+          "S_sem": 0.56215,
+          "S_struct": 1.0,
+          "final": 0.75675,
+          "policy_id": "MET-01",
+          "reasons": [
+            "Accepts applicants aged 18–55, so age 36 qualifies (brochure p. 13)",
+            "Pays a death benefit to your nominee (brochure p. 14)",
+            "Offers terms of 10–20 years, which covers the 13-year term we suggest (brochure p. 13)"
+          ],
+          "status": "eligible",
+          "v1": 0.7427
+        }
+      ],
+      "problems": [],
+      "scenario": "parent of 2",
+      "status": "ok",
+      "swaps": [],
+      "timing_ms": {
+        "build": 3.31,
+        "embed": 571.44,
+        "filter": 4.07,
+        "hyde": 0.58,
+        "lexical": 0.01,
+        "save": 19.46,
+        "score": 3.38,
+        "total": 602.38,
+        "validate": 0.03
+      },
+      "unverified": 6
+    },
+    {
+      "checks": "PASS",
+      "eligible": 3,
+      "hyde_path": "cache",
+      "hyde_reason": "",
+      "mode": "llm",
+      "no_result": null,
+      "picks": [
+        {
+          "S_lex": null,
+          "S_sem": 0.667411,
+          "S_struct": 1.0,
+          "final": 0.815228,
+          "policy_id": "FAR-04",
+          "reasons": [
+            "Accepts applicants aged 20–60, so age 58 qualifies (brochure p. 1)",
+            "Pays a maturity benefit at the end of the term (brochure p. 1)",
+            "Offers a 5-year term, the length we suggest for you (brochure p. 1)"
+          ],
+          "status": "eligible",
+          "v1": 0.860682
+        },
+        {
+          "S_lex": null,
+          "S_sem": 0.638,
+          "S_struct": 0.666667,
+          "final": 0.650741,
+          "policy_id": "MET-06",
+          "reasons": [
+            "Accepts applicants aged 18–63, so age 58 qualifies (brochure p. 4)",
+            "Pays a maturity benefit at the end of the term (brochure p. 3)"
+          ],
+          "status": "eligible",
+          "v1": 0.747082
+        },
+        {
+          "S_lex": null,
+          "S_sem": 0.684134,
+          "S_struct": 0.666667,
+          "final": 0.626371,
+          "policy_id": "MET-07",
+          "reasons": [
+            "Accepts applicants aged 18–63, so age 58 qualifies (brochure p. 3)",
+            "Pays a maturity benefit at the end of the term (brochure p. 3)"
+          ],
+          "status": "unverified",
+          "v1": 0.708776
+        }
+      ],
+      "problems": [],
+      "scenario": "age 58",
+      "status": "ok",
+      "swaps": [],
+      "timing_ms": {
+        "build": 1.67,
+        "embed": 535.69,
+        "filter": 1.71,
+        "hyde": 843.01,
+        "lexical": 0.01,
+        "save": 15.04,
+        "score": 0.75,
+        "total": 1398.0,
+        "validate": 0.02
+      },
+      "unverified": 1
+    },
+    {
+      "checks": "PASS",
+      "eligible": 3,
+      "hyde_path": "template",
+      "hyde_reason": "forced template",
+      "mode": "template",
+      "no_result": null,
+      "picks": [
+        {
+          "S_lex": null,
+          "S_sem": 0.605661,
+          "S_struct": 1.0,
+          "final": 0.780923,
+          "policy_id": "FAR-04",
+          "reasons": [
+            "Accepts applicants aged 20–60, so age 58 qualifies (brochure p. 1)",
+            "Pays a maturity benefit at the end of the term (brochure p. 1)",
+            "Offers a 5-year term, the length we suggest for you (brochure p. 1)"
+          ],
+          "status": "eligible",
+          "v1": 0.868698
+        },
+        {
+          "S_lex": null,
+          "S_sem": 0.615587,
+          "S_struct": 0.666667,
+          "final": 0.638289,
+          "policy_id": "MET-06",
+          "reasons": [
+            "Accepts applicants aged 18–63, so age 58 qualifies (brochure p. 4)",
+            "Pays a maturity benefit at the end of the term (brochure p. 3)"
+          ],
+          "status": "eligible",
+          "v1": 0.758295
+        },
+        {
+          "S_lex": null,
+          "S_sem": 0.632365,
+          "S_struct": 0.666667,
+          "final": 0.59761,
+          "policy_id": "MET-07",
+          "reasons": [
+            "Accepts applicants aged 18–63, so age 58 qualifies (brochure p. 3)",
+            "Pays a maturity benefit at the end of the term (brochure p. 3)"
+          ],
+          "status": "unverified",
+          "v1": 0.715202
+        }
+      ],
+      "problems": [],
+      "scenario": "age 58",
+      "status": "ok",
+      "swaps": [],
+      "timing_ms": {
+        "build": 1.84,
+        "embed": 423.0,
+        "filter": 1.56,
+        "hyde": 0.3,
+        "lexical": 0.01,
+        "save": 15.25,
+        "score": 1.1,
+        "total": 443.15,
+        "validate": 0.02
+      },
+      "unverified": 1
+    },
+    {
+      "checks": "PASS",
+      "eligible": 0,
+      "hyde_path": null,
+      "hyde_reason": "no eligible policy: no HyDE text, no Gemini call, no embedding",
+      "mode": "llm",
+      "no_result": {
+        "reasons": [
+          {
+            "policies": 20,
+            "policy_ids": [],
+            "rule": "max_entry_age",
+            "text": "No policy in our catalogue accepts applicants older than 63 (you entered 66)."
+          },
+          {
+            "policies": 19,
+            "policy_ids": [
+              "FAR-01",
+              "FAR-02",
+              "FAR-03",
+              "FAR-04",
+              "FAR-05",
+              "FAR-06",
+              "MET-01",
+              "MET-02",
+              "MET-03",
+              "MET-04",
+              "MET-05",
+              "MET-06",
+              "MET-07",
+              "MET-08",
+              "NLI-01",
+              "NLI-02",
+              "NLI-03",
+              "NLI-05",
+              "NLI-06"
+            ],
+            "rule": "max_entry_age",
+            "text": "19 of 20 policies do not accept applicants of your age."
+          },
+          {
+            "policies": 12,
+            "policy_ids": [
+              "FAR-01",
+              "FAR-02",
+              "FAR-03",
+              "FAR-04",
+              "FAR-05",
+              "FAR-06",
+              "MET-05",
+              "NLI-02",
+              "NLI-03",
+              "NLI-04",
+              "NLI-05",
+              "NLI-06"
+            ],
+            "rule": "maturity_at_min_term",
+            "text": "12 of 20 policies would run past their maximum maturity age at your age."
+          },
+          {
+            "policies": 3,
+            "policy_ids": [
+              "FAR-02",
+              "MET-02",
+              "NLI-01"
+            ],
+            "rule": "child_plan_needs_child",
+            "text": "3 of 20 policies are child plans that need a child aged 17 or younger."
+          }
+        ],
+        "suggestions": [
+          "If your age was entered by mistake, go back to step 1 and correct it.",
+          "Our catalogue only has plans for applicants up to age 63. Ask an insurer directly about plans for older applicants."
+        ]
+      },
+      "picks": [],
+      "problems": [],
+      "scenario": "age 66 (expect 0)",
+      "status": "no_result",
+      "swaps": [],
+      "timing_ms": {
+        "build": 0.12,
+        "filter": 1.2,
+        "save": 13.3,
+        "total": 14.64,
+        "validate": 0.02
+      },
+      "unverified": 0
+    },
+    {
+      "checks": "PASS",
+      "eligible": 0,
+      "hyde_path": null,
+      "hyde_reason": "no eligible policy: no HyDE text, no Gemini call, no embedding",
+      "mode": "template",
+      "no_result": {
+        "reasons": [
+          {
+            "policies": 20,
+            "policy_ids": [],
+            "rule": "max_entry_age",
+            "text": "No policy in our catalogue accepts applicants older than 63 (you entered 66)."
+          },
+          {
+            "policies": 19,
+            "policy_ids": [
+              "FAR-01",
+              "FAR-02",
+              "FAR-03",
+              "FAR-04",
+              "FAR-05",
+              "FAR-06",
+              "MET-01",
+              "MET-02",
+              "MET-03",
+              "MET-04",
+              "MET-05",
+              "MET-06",
+              "MET-07",
+              "MET-08",
+              "NLI-01",
+              "NLI-02",
+              "NLI-03",
+              "NLI-05",
+              "NLI-06"
+            ],
+            "rule": "max_entry_age",
+            "text": "19 of 20 policies do not accept applicants of your age."
+          },
+          {
+            "policies": 12,
+            "policy_ids": [
+              "FAR-01",
+              "FAR-02",
+              "FAR-03",
+              "FAR-04",
+              "FAR-05",
+              "FAR-06",
+              "MET-05",
+              "NLI-02",
+              "NLI-03",
+              "NLI-04",
+              "NLI-05",
+              "NLI-06"
+            ],
+            "rule": "maturity_at_min_term",
+            "text": "12 of 20 policies would run past their maximum maturity age at your age."
+          },
+          {
+            "policies": 3,
+            "policy_ids": [
+              "FAR-02",
+              "MET-02",
+              "NLI-01"
+            ],
+            "rule": "child_plan_needs_child",
+            "text": "3 of 20 policies are child plans that need a child aged 17 or younger."
+          }
+        ],
+        "suggestions": [
+          "If your age was entered by mistake, go back to step 1 and correct it.",
+          "Our catalogue only has plans for applicants up to age 63. Ask an insurer directly about plans for older applicants."
+        ]
+      },
+      "picks": [],
+      "problems": [],
+      "scenario": "age 66 (expect 0)",
+      "status": "no_result",
+      "swaps": [],
+      "timing_ms": {
+        "build": 0.09,
+        "filter": 0.96,
+        "save": 13.43,
+        "total": 14.5,
+        "validate": 0.01
+      },
+      "unverified": 0
+    },
+    {
+      "checks": "PASS",
+      "eligible": 7,
+      "hyde_path": "cache",
+      "hyde_reason": "",
+      "mode": "llm",
+      "no_result": null,
+      "picks": [
+        {
+          "S_lex": null,
+          "S_sem": 0.645785,
+          "S_struct": 1.0,
+          "final": 0.803214,
+          "policy_id": "MET-01",
+          "reasons": [
+            "Accepts applicants aged 18–55, so age 42 qualifies (brochure p. 13)",
+            "Pays a death benefit to your nominee (brochure p. 14)",
+            "Offers terms of 10–20 years, which covers the 10-year term we suggest (brochure p. 13)"
+          ],
+          "status": "eligible",
+          "v1": 0.820938
+        },
+        {
+          "S_lex": null,
+          "S_sem": 0.635202,
+          "S_struct": 1.0,
+          "final": 0.797334,
+          "policy_id": "FAR-04",
+          "reasons": [
+            "Accepts applicants aged 20–60, so age 42 qualifies (brochure p. 1)",
+            "Pays a death benefit to your nominee (brochure p. 1)",
+            "Offers a 10-year term, the length we suggest for you (brochure p. 1)"
+          ],
+          "status": "eligible",
+          "v1": 0.850107
+        },
+        {
+          "S_lex": null,
+          "S_sem": 0.611905,
+          "S_struct": 1.0,
+          "final": 0.784392,
+          "policy_id": "NLI-03",
+          "reasons": [
+            "Accepts applicants aged 18–55, so age 42 qualifies (brochure p. 1)",
+            "Pays a death benefit to your nominee (brochure p. 2)",
+            "Offers a 10-year term, the length we suggest for you (brochure p. 1)"
+          ],
+          "status": "eligible",
+          "v1": 0.816268
+        }
+      ],
+      "problems": [],
+      "scenario": "health-interested",
+      "status": "ok",
+      "swaps": [],
+      "timing_ms": {
+        "build": 2.03,
+        "embed": 425.81,
+        "filter": 3.8,
+        "hyde": 810.66,
+        "lexical": 0.01,
+        "save": 22.23,
+        "score": 4.0,
+        "total": 1268.65,
+        "validate": 0.02
+      },
+      "unverified": 6
+    },
+    {
+      "checks": "PASS",
+      "eligible": 7,
+      "hyde_path": "template",
+      "hyde_reason": "forced template",
+      "mode": "template",
+      "no_result": null,
+      "picks": [
+        {
+          "S_lex": null,
+          "S_sem": 0.601569,
+          "S_struct": 1.0,
+          "final": 0.778649,
+          "policy_id": "MET-06",
+          "reasons": [
+            "Accepts applicants aged 18–54, so age 42 qualifies (brochure p. 4)",
+            "Includes critical illness cover (brochure p. 2)",
+            "Pays a death benefit to your nominee (brochure p. 2)"
+          ],
+          "status": "eligible",
+          "v1": 0.755009
+        },
+        {
+          "S_lex": null,
+          "S_sem": 0.599063,
+          "S_struct": 1.0,
+          "final": 0.777257,
+          "policy_id": "FAR-04",
+          "reasons": [
+            "Accepts applicants aged 20–60, so age 42 qualifies (brochure p. 1)",
+            "Pays a death benefit to your nominee (brochure p. 1)",
+            "Offers a 10-year term, the length we suggest for you (brochure p. 1)"
+          ],
+          "status": "eligible",
+          "v1": 0.801474
+        },
+        {
+          "S_lex": null,
+          "S_sem": 0.59023,
+          "S_struct": 1.0,
+          "final": 0.77235,
+          "policy_id": "NLI-03",
+          "reasons": [
+            "Accepts applicants aged 18–55, so age 42 qualifies (brochure p. 1)",
+            "Pays a death benefit to your nominee (brochure p. 2)",
+            "Offers a 10-year term, the length we suggest for you (brochure p. 1)"
+          ],
+          "status": "eligible",
+          "v1": 0.770132
+        }
+      ],
+      "problems": [],
+      "scenario": "health-interested",
+      "status": "ok",
+      "swaps": [],
+      "timing_ms": {
+        "build": 1.73,
+        "embed": 360.6,
+        "filter": 3.18,
+        "hyde": 0.21,
+        "lexical": 0.01,
+        "save": 15.97,
+        "score": 3.34,
+        "total": 385.11,
+        "validate": 0.01
+      },
+      "unverified": 6
+    },
+    {
+      "checks": "PASS",
+      "eligible": 6,
+      "hyde_path": "cache",
+      "hyde_reason": "",
+      "mode": "llm",
+      "no_result": null,
+      "picks": [
+        {
+          "S_lex": null,
+          "S_sem": 0.681786,
+          "S_struct": 1.0,
+          "final": 0.823214,
+          "policy_id": "FAR-04",
+          "reasons": [
+            "Accepts applicants aged 20–60, so age 30 qualifies (brochure p. 1)",
+            "Pays a death benefit to your nominee (brochure p. 1)",
+            "Pays a maturity benefit at the end of the term (brochure p. 1)"
+          ],
+          "status": "eligible",
+          "v1": 0.915988
+        },
+        {
+          "S_lex": null,
+          "S_sem": 0.666839,
+          "S_struct": 1.0,
+          "final": 0.814911,
+          "policy_id": "NLI-03",
+          "reasons": [
+            "Accepts applicants aged 18–55, so age 30 qualifies (brochure p. 1)",
+            "Pays a death benefit to your nominee (brochure p. 2)",
+            "Pays a maturity benefit at the end of the term (brochure p. 2)"
+          ],
+          "status": "eligible",
+          "v1": 0.884658
+        },
+        {
+          "S_lex": null,
+          "S_sem": 0.649817,
+          "S_struct": 1.0,
+          "final": 0.805454,
+          "policy_id": "MET-01",
+          "reasons": [
+            "Accepts applicants aged 18–55, so age 30 qualifies (brochure p. 13)",
+            "Pays a death benefit to your nominee (brochure p. 14)",
+            "Pays a maturity benefit at the end of the term (brochure p. 14)"
+          ],
+          "status": "eligible",
+          "v1": 0.796137
+        }
+      ],
+      "problems": [],
+      "scenario": "budget below all premiums",
+      "status": "ok",
+      "swaps": [],
+      "timing_ms": {
+        "build": 1.74,
+        "embed": 448.06,
+        "filter": 2.89,
+        "hyde": 791.37,
+        "lexical": 0.01,
+        "save": 16.0,
+        "score": 1.8,
+        "total": 1262.0,
+        "validate": 0.02
+      },
+      "unverified": 1
+    },
+    {
+      "checks": "PASS",
+      "eligible": 6,
+      "hyde_path": "template",
+      "hyde_reason": "forced template",
+      "mode": "template",
+      "no_result": null,
+      "picks": [
+        {
+          "S_lex": null,
+          "S_sem": 0.607727,
+          "S_struct": 1.0,
+          "final": 0.782071,
+          "policy_id": "NLI-02",
+          "reasons": [
+            "Accepts applicants aged 18–60, so age 30 qualifies (brochure p. 1)",
+            "Pays a death benefit to your nominee (brochure p. 1)",
+            "Pays a maturity benefit at the end of the term (brochure p. 1)"
+          ],
+          "status": "eligible",
+          "v1": 0.891804
+        },
+        {
+          "S_lex": null,
+          "S_sem": 0.606271,
+          "S_struct": 1.0,
+          "final": 0.781262,
+          "policy_id": "NLI-03",
+          "reasons": [
+            "Accepts applicants aged 18–55, so age 30 qualifies (brochure p. 1)",
+            "Pays a death benefit to your nominee (brochure p. 2)",
+            "Pays a maturity benefit at the end of the term (brochure p. 2)"
+          ],
+          "status": "eligible",
+          "v1": 0.873641
+        },
+        {
+          "S_lex": null,
+          "S_sem": 0.602927,
+          "S_struct": 1.0,
+          "final": 0.779404,
+          "policy_id": "FAR-04",
+          "reasons": [
+            "Accepts applicants aged 20–60, so age 30 qualifies (brochure p. 1)",
+            "Pays a death benefit to your nominee (brochure p. 1)",
+            "Pays a maturity benefit at the end of the term (brochure p. 1)"
+          ],
+          "status": "eligible",
+          "v1": 0.906367
+        }
+      ],
+      "problems": [],
+      "scenario": "budget below all premiums",
+      "status": "ok",
+      "swaps": [],
+      "timing_ms": {
+        "build": 1.62,
+        "embed": 187.0,
+        "filter": 2.27,
+        "hyde": 0.24,
+        "lexical": 0.01,
+        "save": 18.1,
+        "score": 1.87,
+        "total": 211.22,
+        "validate": 0.01
+      },
+      "unverified": 1
+    },
+    {
+      "checks": "PASS",
+      "eligible": 9,
+      "hyde_path": "cache",
+      "hyde_reason": "",
+      "mode": "llm",
+      "no_result": null,
+      "picks": [
+        {
+          "S_lex": null,
+          "S_sem": 0.594861,
+          "S_struct": 0.666667,
+          "final": 0.626775,
+          "policy_id": "MET-06",
+          "reasons": [
+            "Accepts applicants aged 18–54, so age 28 qualifies (brochure p. 4)",
+            "Offers terms of 7–20 years, which covers the 15-year term we suggest (brochure p. 5)"
+          ],
+          "status": "eligible",
+          "v1": 0.729866
+        },
+        {
+          "S_lex": null,
+          "S_sem": 0.670184,
+          "S_struct": 0.666667,
+          "final": 0.618621,
+          "policy_id": "FAR-03",
+          "reasons": [
+            "Accepts applicants up to age 55, so age 28 qualifies (brochure p. 1)",
+            "Offers a 15-year term, the length we suggest for you (brochure p. 1)"
+          ],
+          "status": "unverified",
+          "v1": 0.789428
+        },
+        {
+          "S_lex": null,
+          "S_sem": 0.632062,
+          "S_struct": 0.666667,
+          "final": 0.597442,
+          "policy_id": "FAR-01",
+          "reasons": [
+            "Accepts applicants up to age 55, so age 28 qualifies (brochure p. 1)"
+          ],
+          "status": "unverified",
+          "v1": 0.787191
+        }
+      ],
+      "problems": [],
+      "scenario": "extra: no child, education",
+      "status": "ok",
+      "swaps": [],
+      "timing_ms": {
+        "build": 2.12,
+        "embed": 479.77,
+        "filter": 3.61,
+        "hyde": 625.14,
+        "lexical": 0.01,
+        "save": 16.51,
+        "score": 4.17,
+        "total": 1131.42,
+        "validate": 0.02
+      },
+      "unverified": 8
+    },
+    {
+      "checks": "PASS",
+      "eligible": 9,
+      "hyde_path": "template",
+      "hyde_reason": "forced template",
+      "mode": "template",
+      "no_result": null,
+      "picks": [
+        {
+          "S_lex": null,
+          "S_sem": 0.599902,
+          "S_struct": 0.666667,
+          "final": 0.629575,
+          "policy_id": "MET-06",
+          "reasons": [
+            "Accepts applicants aged 18–54, so age 28 qualifies (brochure p. 4)",
+            "Offers terms of 7–20 years, which covers the 15-year term we suggest (brochure p. 5)"
+          ],
+          "status": "eligible",
+          "v1": 0.724211
+        },
+        {
+          "S_lex": null,
+          "S_sem": 0.608714,
+          "S_struct": 0.666667,
+          "final": 0.584471,
+          "policy_id": "FAR-03",
+          "reasons": [
+            "Accepts applicants up to age 55, so age 28 qualifies (brochure p. 1)",
+            "Offers a 15-year term, the length we suggest for you (brochure p. 1)"
+          ],
+          "status": "unverified",
+          "v1": 0.781337
+        },
+        {
+          "S_lex": null,
+          "S_sem": 0.587766,
+          "S_struct": 0.666667,
+          "final": 0.572833,
+          "policy_id": "FAR-01",
+          "reasons": [
+            "Accepts applicants up to age 55, so age 28 qualifies (brochure p. 1)"
+          ],
+          "status": "unverified",
+          "v1": 0.783063
+        }
+      ],
+      "problems": [],
+      "scenario": "extra: no child, education",
+      "status": "ok",
+      "swaps": [],
+      "timing_ms": {
+        "build": 2.21,
+        "embed": 368.27,
+        "filter": 3.07,
+        "hyde": 0.25,
+        "lexical": 0.01,
+        "save": 16.65,
+        "score": 4.15,
+        "total": 394.73,
+        "validate": 0.01
+      },
+      "unverified": 8
+    },
+    {
+      "checks": "PASS",
+      "eligible": 5,
+      "hyde_path": "cache",
+      "hyde_reason": "",
+      "mode": "llm",
+      "no_result": null,
+      "picks": [
+        {
+          "S_lex": null,
+          "S_sem": 0.640512,
+          "S_struct": 1.0,
+          "final": 0.800284,
+          "policy_id": "MET-01",
+          "reasons": [
+            "Accepts applicants aged 18–55, so age 33 qualifies (brochure p. 13)",
+            "Pays a death benefit to your nominee (brochure p. 14)",
+            "Pays a maturity benefit at the end of the term (brochure p. 14)"
+          ],
+          "status": "eligible",
+          "v1": 0.806699
+        },
+        {
+          "S_lex": null,
+          "S_sem": 0.63909,
+          "S_struct": 1.0,
+          "final": 0.799494,
+          "policy_id": "NLI-03",
+          "reasons": [
+            "Accepts applicants aged 18–55, so age 33 qualifies (brochure p. 1)",
+            "Pays a death benefit to your nominee (brochure p. 2)",
+            "Pays a maturity benefit at the end of the term (brochure p. 2)"
+          ],
+          "status": "eligible",
+          "v1": 0.881498
+        },
+        {
+          "S_lex": null,
+          "S_sem": 0.631722,
+          "S_struct": 1.0,
+          "final": 0.795401,
+          "policy_id": "MET-06",
+          "reasons": [
+            "Accepts applicants aged 18–54, so age 33 qualifies (brochure p. 4)",
+            "Pays a death benefit to your nominee (brochure p. 2)",
+            "Pays a maturity benefit at the end of the term (brochure p. 3)"
+          ],
+          "status": "eligible",
+          "v1": 0.833851
+        }
+      ],
+      "problems": [],
+      "scenario": "extra: Islamic only",
+      "status": "ok",
+      "swaps": [],
+      "timing_ms": {
+        "build": 1.5,
+        "embed": 864.39,
+        "filter": 2.78,
+        "hyde": 649.86,
+        "lexical": 0.01,
+        "save": 17.81,
+        "score": 3.11,
+        "total": 1539.55,
+        "validate": 0.02
+      },
+      "unverified": 7
+    },
+    {
+      "checks": "PASS",
+      "eligible": 5,
+      "hyde_path": "template",
+      "hyde_reason": "forced template",
+      "mode": "template",
+      "no_result": null,
+      "picks": [
+        {
+          "S_lex": null,
+          "S_sem": 0.62128,
+          "S_struct": 1.0,
+          "final": 0.7896,
+          "policy_id": "MET-06",
+          "reasons": [
+            "Accepts applicants aged 18–54, so age 33 qualifies (brochure p. 4)",
+            "Pays a death benefit to your nominee (brochure p. 2)",
+            "Pays a maturity benefit at the end of the term (brochure p. 3)"
+          ],
+          "status": "eligible",
+          "v1": 0.825356
+        },
+        {
+          "S_lex": null,
+          "S_sem": 0.614929,
+          "S_struct": 1.0,
+          "final": 0.786072,
+          "policy_id": "NLI-03",
+          "reasons": [
+            "Accepts applicants aged 18–55, so age 33 qualifies (brochure p. 1)",
+            "Pays a death benefit to your nominee (brochure p. 2)",
+            "Pays a maturity benefit at the end of the term (brochure p. 2)"
+          ],
+          "status": "eligible",
+          "v1": 0.862902
+        },
+        {
+          "S_lex": null,
+          "S_sem": 0.600909,
+          "S_struct": 1.0,
+          "final": 0.778283,
+          "policy_id": "NLI-02",
+          "reasons": [
+            "Accepts applicants aged 18–60, so age 33 qualifies (brochure p. 1)",
+            "Pays a death benefit to your nominee (brochure p. 1)",
+            "Pays a maturity benefit at the end of the term (brochure p. 1)"
+          ],
+          "status": "eligible",
+          "v1": 0.881648
+        }
+      ],
+      "problems": [],
+      "scenario": "extra: Islamic only",
+      "status": "ok",
+      "swaps": [],
+      "timing_ms": {
+        "build": 1.19,
+        "embed": 343.07,
+        "filter": 2.62,
+        "hyde": 0.26,
+        "lexical": 0.01,
+        "save": 18.77,
+        "score": 3.02,
+        "total": 369.03,
+        "validate": 0.01
+      },
+      "unverified": 7
+    }
+  ],
+  "session_roundtrip": {
+    "files": [
+      "filter_log.csv",
+      "filter_result.json",
+      "hyde.txt",
+      "latency.json",
+      "profile.json",
+      "recommendation.json"
+    ],
+    "session_id": "9d942182-fda9-4868-8ea4-7476a14de5e7",
+    "store_errors": []
+  },
+  "status": "PARTIAL",
+  "warnings": [
+    "lexical signal unavailable: ModuleNotFoundError: No module named 'transformers.modeling_attn_mask_utils'"
+  ],
+  "worker": "D"
+}

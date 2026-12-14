@@ -1,0 +1,90 @@
+{
+  "catalogue_version": "e541a7ab2c1fba69a1ec7d06deebf44c9ce459ba4274b7527ce41d926040682e",
+  "created_at": "2026-12-06T06:30:17+00:00",
+  "method": "Symmetric Need-Product Filtering (SNPF)",
+  "normalized": {
+    "age": 32,
+    "annual_budget_bdt": 60000.0,
+    "budget_ratio": 0.0417,
+    "children_ages": [
+      5,
+      8
+    ],
+    "consent": true,
+    "education_cost_bdt": null,
+    "existing_cover_bdt": null,
+    "islamic_pref": "any",
+    "loans_bdt": 0.0,
+    "monthly_budget_bdt": 5000.0,
+    "monthly_family_cost_bdt": 70000.0,
+    "monthly_income_bdt": 120000.0,
+    "need_breakdown": {
+      "annual_support_bdt": 840000.0,
+      "debts": 0.0,
+      "education_fund": 0.0,
+      "emergency_fund": 420000.0,
+      "existing_cover_bdt": 0.0,
+      "gross_bdt": 15540000.0,
+      "income_multiple_check_bdt": 14400000.0,
+      "income_replacement": 15120000.0,
+      "need_bdt": 15540000,
+      "real_discount_rate": 0.0,
+      "support_years": 18
+    },
+    "num_dependents": 6,
+    "occupation_type": "business",
+    "ongoing_condition": "no",
+    "payment_mode_pref": "quarterly",
+    "preferred_term_yrs": 25,
+    "profile_flags": [
+      "tobacco use: real premiums are usually higher than these estimates"
+    ],
+    "protection_need_bdt": 15540000,
+    "purposes": [
+      "protection",
+      "savings"
+    ],
+    "retirement_age": 60,
+    "suggested_term": 25,
+    "suggested_term_rule": "your preferred term",
+    "term_candidates": {
+      "education": 25,
+      "health": 10,
+      "protection": 18,
+      "retirement": 28,
+      "savings": 10
+    },
+    "tobacco": true,
+    "wants_health": true,
+    "years_to_education": 25
+  },
+  "profile": {
+    "age": 32,
+    "children_ages": [
+      5,
+      8
+    ],
+    "consent": true,
+    "education_cost_bdt": null,
+    "existing_cover_bdt": null,
+    "islamic_pref": "any",
+    "loans_bdt": 0.0,
+    "monthly_budget_bdt": 5000.0,
+    "monthly_family_cost_bdt": 70000.0,
+    "monthly_income_bdt": 120000.0,
+    "num_dependents": 6,
+    "occupation_type": "business",
+    "ongoing_condition": "no",
+    "payment_mode_pref": "quarterly",
+    "preferred_term_yrs": 25,
+    "purposes": [
+      "protection",
+      "savings"
+    ],
+    "tobacco": true,
+    "wants_health": true,
+    "years_to_education": 25
+  },
+  "session_id": "9878b34f-0d9a-4df6-bff1-37761f548707",
+  "worker": "D"
+}

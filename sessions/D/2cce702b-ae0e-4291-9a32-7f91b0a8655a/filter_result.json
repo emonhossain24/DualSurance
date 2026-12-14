@@ -1,0 +1,113 @@
+{
+  "best_variant": {
+    "MET-01": "MET-01-V1",
+    "MET-02": "MET-02-V1",
+    "MET-04": "MET-04-V1",
+    "MET-06": "MET-06-V2",
+    "NLI-02": "NLI-02-V1"
+  },
+  "catalogue_version": "e541a7ab2c1fba69a1ec7d06deebf44c9ce459ba4274b7527ce41d926040682e",
+  "elapsed_ms": 5.148,
+  "eligible_ids": [
+    "MET-06",
+    "MET-01",
+    "NLI-02"
+  ],
+  "fit_scores": {
+    "MET-01": 0.8412,
+    "MET-02": 0.8412,
+    "MET-04": 0.8412,
+    "MET-06": 0.9588,
+    "NLI-02": 0.8412
+  },
+  "method": "Symmetric Need-Product Filtering (SNPF)",
+  "n_mandatory_pass": 20,
+  "premium_estimates": {
+    "MET-01": {
+      "annual_bdt": null,
+      "basis": "unknown",
+      "detail": "no rate row or stated minimum (premium_source=example_only)"
+    },
+    "MET-02": {
+      "annual_bdt": null,
+      "basis": "unknown",
+      "detail": "no rate row or stated minimum (premium_source=none)"
+    },
+    "MET-04": {
+      "annual_bdt": null,
+      "basis": "unknown",
+      "detail": "no rate row or stated minimum (premium_source=none)"
+    },
+    "MET-06": {
+      "annual_bdt": 24000.0,
+      "basis": "stated_minimum",
+      "detail": "stated minimum annual premium"
+    },
+    "NLI-02": {
+      "annual_bdt": null,
+      "basis": "unknown",
+      "detail": "no rate row or stated minimum (premium_source=none)"
+    }
+  },
+  "relaxed_rules": [],
+  "soft_flags": {
+    "MET-01": [
+      "unknown:cover_capacity (maximum sum assured not stated)",
+      "unknown:budget (no rate row or stated minimum (premium_source=example_only))",
+      "info: premiums qualify for an income-tax rebate"
+    ],
+    "MET-02": [
+      "unverified:maturity_at_min_term (age + min_term_yrs <= max_maturity_age: not stated)",
+      "unknown:cover_capacity (maximum sum assured not stated)",
+      "unknown:budget (no rate row or stated minimum (premium_source=none))",
+      "info: premiums qualify for an income-tax rebate"
+    ],
+    "MET-04": [
+      "unverified:maturity_at_min_term (age + min_term_yrs <= max_maturity_age: not stated)",
+      "unknown:cover_capacity (maximum sum assured not stated)",
+      "unknown:budget (no rate row or stated minimum (premium_source=none))",
+      "info: premiums qualify for an income-tax rebate"
+    ],
+    "MET-06": [
+      "unknown:cover_capacity (maximum sum assured not stated)",
+      "info: waiting period 6 months",
+      "info: premiums qualify for an income-tax rebate"
+    ],
+    "NLI-02": [
+      "unknown:cover_capacity (maximum sum assured not stated)",
+      "unknown:budget (no rate row or stated minimum (premium_source=none))",
+      "info: premiums qualify for an income-tax rebate"
+    ]
+  },
+  "uncertainty": {
+    "MET-01": 0.3176,
+    "MET-02": 0.3176,
+    "MET-04": 0.3176,
+    "MET-06": 0.0824,
+    "NLI-02": 0.3176
+  },
+  "unverified_ids": [
+    "MET-02",
+    "MET-04"
+  ],
+  "variants": {
+    "MET-01": [
+      "MET-01-V1"
+    ],
+    "MET-02": [
+      "MET-02-V1"
+    ],
+    "MET-04": [
+      "MET-04-V1",
+      "MET-04-V2"
+    ],
+    "MET-06": [
+      "MET-06-V2",
+      "MET-06-V3",
+      "MET-06-V4"
+    ],
+    "NLI-02": [
+      "NLI-02-V1"
+    ]
+  }
+}

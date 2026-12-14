@@ -1,0 +1,69 @@
+{
+  "failed": {},
+  "finished_at": "2026-11-30T08:23:44+00:00",
+  "ids": [
+    "FAR-02",
+    "FAR-06",
+    "MET-04",
+    "NLI-01",
+    "NLI-05"
+  ],
+  "llm_modes": {
+    "FAR-02": "schema",
+    "FAR-06": "schema",
+    "MET-04": "schema",
+    "NLI-01": "schema",
+    "NLI-05": "schema"
+  },
+  "llm_stats": {
+    "by_model": {
+      "models/gemini-3.6-flash": {
+        "calls": 5,
+        "tokens_in": 17432,
+        "tokens_out": 11609
+      }
+    },
+    "cache_misses": 5,
+    "call_cap": 150,
+    "calls": 5,
+    "tokens_in": 17432,
+    "tokens_out": 11609,
+    "uploads": 5
+  },
+  "profile": "final",
+  "scanned_ids": [
+    "MET-04"
+  ],
+  "timings_s": {
+    "per_id": {
+      "FAR-02": 23.3,
+      "FAR-06": 26.7,
+      "MET-04": 40.9,
+      "NLI-01": 30.6,
+      "NLI-05": 22.3
+    },
+    "total": 144.4
+  },
+  "variants_per_id": {
+    "FAR-02": 1,
+    "FAR-06": 1,
+    "MET-04": 2,
+    "NLI-01": 1,
+    "NLI-05": 1
+  },
+  "warnings": {
+    "FAR-02-V1": [
+      "evidence quote for maturity_benefit has 26 words (> 25)"
+    ],
+    "MET-04-V1": [
+      "scanned PDF? 3 text chars/page via pypdf"
+    ],
+    "MET-04-V2": [
+      "scanned PDF? 3 text chars/page via pypdf"
+    ],
+    "NLI-05-V1": [
+      "evidence for unknown field 'variant_n'"
+    ]
+  },
+  "worker": "B"
+}

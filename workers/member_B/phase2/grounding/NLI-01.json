@@ -1,0 +1,13 @@
+{
+  "created_at": "2026-12-03T09:46:43+00:00",
+  "facts_sha256": "e003519a73cf1db1d7cbf85061e4824099f62d6fb1f4cd281d66786fc71c3c11",
+  "final_unsupported": [],
+  "first_unsupported": [],
+  "model_grounding": "models/gemini-3.5-flash-lite",
+  "model_summary": "models/gemini-3.5-flash-lite",
+  "n_regens": 0,
+  "pdf": "nli_child_protection_policy.pdf",
+  "policy_id": "NLI-01",
+  "status": "pass",
+  "summary_sha256": "a8c7042f7eaec591e47dedfb8dac4140e98c6352b83ef0332042fbe490401244"
+}

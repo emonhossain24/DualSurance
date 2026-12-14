@@ -1,0 +1,152 @@
+=== 2026-12-03T21:04:12+00:00 path=template sha256=5c1b2ed0fe54f90a embed=BAAI/bge-m3@5617a9f61b02
+Policy name: Ideal policy for visitor
+Company: Any
+Policy type: Savings plan with life cover
+
+## 1. Purpose and best suited for
+The visitor needs a savings plan with life cover that serves these goals: savings and health. The main need is financial protection of about 120,000 BDT for the family.
+
+## 2. Eligibility
+The policy must accept a 66-year-old applicant. The visitor would be 71 years old at the end of the term.
+
+## 3. Premium and payment
+The visitor can pay about 2,500 BDT per month (30,000 BDT per year).
+
+## 4. Coverage and death benefit
+The visitor needs a death benefit of about 120,000 BDT to support 1 dependents.
+
+## 5. Savings, maturity and returns
+The visitor wants the policy to build savings and pay a maturity benefit after about 5 years.
+
+## 6. Health and critical illness coverage
+The visitor wants health or critical illness cover with the policy.
+
+## 7. Child education and retirement features
+Not specified by the visitor.
+
+## 8. Riders and extra benefits
+A health or critical illness rider would suit the visitor.
+
+## 9. Exclusions
+Not specified by the visitor.
+
+## 10. Conditions and limitations
+The visitor needs a policy term of about 5 years.
+
+## 11. Ideal customer profile
+The visitor is a 66-year-old person with 1 dependents. The visitor's goals are savings and health on a budget of about 2,500 BDT per month.
+
+=== 2026-12-03T21:04:17+00:00 path=template sha256=5c1b2ed0fe54f90a embed=BAAI/bge-m3@5617a9f61b02
+Policy name: Ideal policy for visitor
+Company: Any
+Policy type: Savings plan with life cover
+
+## 1. Purpose and best suited for
+The visitor needs a savings plan with life cover that serves these goals: savings and health. The main need is financial protection of about 120,000 BDT for the family.
+
+## 2. Eligibility
+The policy must accept a 66-year-old applicant. The visitor would be 71 years old at the end of the term.
+
+## 3. Premium and payment
+The visitor can pay about 2,500 BDT per month (30,000 BDT per year).
+
+## 4. Coverage and death benefit
+The visitor needs a death benefit of about 120,000 BDT to support 1 dependents.
+
+## 5. Savings, maturity and returns
+The visitor wants the policy to build savings and pay a maturity benefit after about 5 years.
+
+## 6. Health and critical illness coverage
+The visitor wants health or critical illness cover with the policy.
+
+## 7. Child education and retirement features
+Not specified by the visitor.
+
+## 8. Riders and extra benefits
+A health or critical illness rider would suit the visitor.
+
+## 9. Exclusions
+Not specified by the visitor.
+
+## 10. Conditions and limitations
+The visitor needs a policy term of about 5 years.
+
+## 11. Ideal customer profile
+The visitor is a 66-year-old person with 1 dependents. The visitor's goals are savings and health on a budget of about 2,500 BDT per month.
+
+=== 2026-12-04T09:06:40+00:00 path=llm sha256=c003f82e48340bb2 embed=BAAI/bge-m3@5617a9f61b02
+Policy name: Ideal policy for visitor
+Company: Any
+Policy type: Savings plan with life cover
+
+## 1. Purpose and best suited for
+The visitor needs a savings plan with life cover to achieve their personal savings and health goals. The policy should serve as a dual-purpose financial tool combining wealth accumulation with protection.
+
+## 2. Eligibility
+The policy should accept an entry age of 66 and provide coverage up to age 71. The suggested term of 5 years should be fully supported by the plan.
+
+## 3. Premium and payment
+The policy should fit an annual budget of 30,000 BDT or a monthly budget of 2,500 BDT. Payment terms should accommodate these specific financial thresholds without exceeding them.
+
+## 4. Coverage and death benefit
+The policy should provide a protection need of 120,000 BDT to secure the 1 dependent. This death benefit ensures financial safety for the beneficiary if the insured passes away during the term.
+
+## 5. Savings, maturity and returns
+The policy should fulfill the savings purpose by accumulating funds over the 5 years. Upon reaching the end of the term at age 71, accumulated savings should be payable as maturity proceeds.
+
+## 6. Health and critical illness coverage
+The policy should satisfy the health requirement since the visitor wants health coverage. This feature supports their wellness and medical protection needs alongside the main savings plan.
+
+## 7. Child education and retirement features
+Not specified by the visitor.
+
+## 8. Riders and extra benefits
+Not specified by the visitor.
+
+## 9. Exclusions
+Not specified by the visitor.
+
+## 10. Conditions and limitations
+Not specified by the visitor.
+
+## 11. Ideal customer profile
+The visitor is a 66-year-old individual with 1 dependent, seeking a savings plan with life cover for a term of 5 years. They operate with an annual budget of 30,000 BDT or a monthly budget of 2,500 BDT, targeting a protection need of 120,000 BDT while prioritizing savings and health.
+
+=== 2026-12-04T09:06:44+00:00 path=template sha256=5c1b2ed0fe54f90a embed=BAAI/bge-m3@5617a9f61b02
+Policy name: Ideal policy for visitor
+Company: Any
+Policy type: Savings plan with life cover
+
+## 1. Purpose and best suited for
+The visitor needs a savings plan with life cover that serves these goals: savings and health. The main need is financial protection of about 120,000 BDT for the family.
+
+## 2. Eligibility
+The policy must accept a 66-year-old applicant. The visitor would be 71 years old at the end of the term.
+
+## 3. Premium and payment
+The visitor can pay about 2,500 BDT per month (30,000 BDT per year).
+
+## 4. Coverage and death benefit
+The visitor needs a death benefit of about 120,000 BDT to support 1 dependents.
+
+## 5. Savings, maturity and returns
+The visitor wants the policy to build savings and pay a maturity benefit after about 5 years.
+
+## 6. Health and critical illness coverage
+The visitor wants health or critical illness cover with the policy.
+
+## 7. Child education and retirement features
+Not specified by the visitor.
+
+## 8. Riders and extra benefits
+A health or critical illness rider would suit the visitor.
+
+## 9. Exclusions
+Not specified by the visitor.
+
+## 10. Conditions and limitations
+The visitor needs a policy term of about 5 years.
+
+## 11. Ideal customer profile
+The visitor is a 66-year-old person with 1 dependents. The visitor's goals are savings and health on a budget of about 2,500 BDT per month.
+

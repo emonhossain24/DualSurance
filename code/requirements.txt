@@ -1,0 +1,18 @@
+# DualSurance - installed into each Colab runtime with: pip install -q -r requirements.txt
+# torch and numpy come preinstalled on Colab; they are listed so check_env can verify them.
+google-genai>=1.20
+pypdf>=4.0
+pydantic>=2.5
+jsonschema>=4.20
+pandas>=2.0
+numpy>=1.26
+sentence-transformers>=3.0
+torch
+chromadb>=0.5
+gradio>=4.0
+
+# Pins for Colab's preinstalled packages (google-adk, tweepy). chromadb would otherwise
+# upgrade these past what those packages allow. DualSurance itself works with either version.
+opentelemetry-api>=1.39,<=1.42.1
+opentelemetry-sdk>=1.39,<=1.42.1
+oauthlib>=3.2.0,<4

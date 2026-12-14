@@ -1,0 +1,45 @@
+{
+  "counts": {
+    "assigned": 5,
+    "embedded": 5,
+    "valid": 5
+  },
+  "created_at": "2026-12-03T10:01:25+00:00",
+  "embed_model": "BAAI/bge-m3",
+  "embed_revision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "grounding_status_counts": {
+    "pass": 3,
+    "pass_after_regen": 1,
+    "residual_unsupported": 1
+  },
+  "ids": [
+    "FAR-01",
+    "FAR-05",
+    "MET-03",
+    "MET-07",
+    "NLI-04"
+  ],
+  "llm_stats": {
+    "by_model": {
+      "models/gemini-3.5-flash-lite": {
+        "calls": 9,
+        "tokens_in": 34935,
+        "tokens_out": 1808
+      }
+    },
+    "cache_hits": 4,
+    "cache_misses": 6,
+    "call_cap": 150,
+    "calls": 9,
+    "retries": 3,
+    "tokens_in": 34935,
+    "tokens_out": 1808,
+    "upload_reuse": 3,
+    "uploads": 3
+  },
+  "models_used": [
+    "models/gemini-3.5-flash-lite"
+  ],
+  "profile": "final",
+  "worker": "C"
+}

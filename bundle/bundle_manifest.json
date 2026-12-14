@@ -1,0 +1,294 @@
+{
+  "catalogue_version": "e541a7ab2c1fba69a1ec7d06deebf44c9ce459ba4274b7527ce41d926040682e",
+  "chroma": {
+    "collection": "policy_summaries",
+    "metadata_keys": [
+      "company_code",
+      "policy_type",
+      "min_entry_age",
+      "max_entry_age",
+      "max_maturity_age",
+      "is_islamic",
+      "premium_source",
+      "n_variants",
+      "has_null_mandatory",
+      "scanned_pdf"
+    ],
+    "note": "a missing metadata key means UNKNOWN: Phase 3 filters must keep the policy",
+    "space": "cosine"
+  },
+  "counts": {
+    "chroma": 20,
+    "claim_metrics": 0,
+    "policies": 20,
+    "rates": 152,
+    "rates_rejected": 0,
+    "residual_unsupported": 1,
+    "riders": 38,
+    "riders_rejected": 0,
+    "variants": 26,
+    "variants_null_mandatory": 13
+  },
+  "created_at": "2026-12-03T11:11:17+00:00",
+  "files_sha256": {
+    "cards.json": "c9ca305ed4c5c37f80a8454a710a50f186612ed7a497a2a39ec04dc0f5fb385d",
+    "catalogue_version.txt": "ded130062006ab27036ff52a44fd911b8b3a1a9a859756f4c259fbdf5a005fb7",
+    "chroma_policy.zip": "7d8499545ea704fb544e484a435cef9d6f504616695d4d56df5fadc3c799bc8b",
+    "dualsurance.db": "e2510fa62466927745226955fc8b6138675539fa07e45028d54ef9c57ac62e04",
+    "logos/FAR.png": "f5c3fde14bcfbaef6afeceaa4b5a1dadd76ab3c6156f4615f18445a793969b16",
+    "logos/MET.png": "43fb239fc6a49c0d0ef0bd78b7d08eba73b150ba1d0d5363fbf066200a991a56",
+    "policies_master.csv": "e541a7ab2c1fba69a1ec7d06deebf44c9ce459ba4274b7527ce41d926040682e",
+    "policy_ids.json": "829583368538846594146dabbba31efff8aea08e1a085ab32a91fb37c9f7726b",
+    "policy_vectors.npy": "8292ffd1cb119de783442b5cebe7d3eaca362a6eca822b9d025170bc892122d7",
+    "rates.csv": "583d68b107aa87064f7db37559938670f86c50515a4e4b281d3c7850a3a63172",
+    "riders.csv": "3265fd711ca345d3cba3a2c482dc74ba0f338201bb6eed4c76ffde2f7a5174de",
+    "summaries/FAR-01.txt": "6c1b668265cf34f55024f077dfbb532dee31488ba1ffa8c07df154df68bcce92",
+    "summaries/FAR-02.txt": "ea7e7cf55f3e85e41bee451d930d9eac3a54cf02e3e8c07db68084e7b220e380",
+    "summaries/FAR-03.txt": "494828f96471e81d5b5d385ecbd6d3ca32fea6b3421ffcb1314d806650dce910",
+    "summaries/FAR-04.txt": "fb43d0a68e23dcbea3fb1d46bb75bcd34848d621459483b4f028ec5bc4971f72",
+    "summaries/FAR-05.txt": "79d953eabedb7b5851fe040aebfe48a74cd811077396e2d19cf7fba35fc087b6",
+    "summaries/FAR-06.txt": "f890be7a738399181446de08cba46e0a98cf349f9c30e84ec0e4d6d16eff27db",
+    "summaries/MET-01.txt": "cefcd587c09391b0ad667c3ab92b1d4349ea8ca281ccce129f4ecd6bda85b1a5",
+    "summaries/MET-02.txt": "099ca5095c8e787eae8e425e47813c3c94e03d9ab831471d75636791a05a7c1d",
+    "summaries/MET-03.txt": "9edaa810067b0c88bf1430a85eb05a515741d771a66c2e871b724bb0700fb44d",
+    "summaries/MET-04.txt": "40208def9812a2b621d9ad5395636fa4d5c98e1ce1cf0e3ce9eaf2a4c13ae411",
+    "summaries/MET-05.txt": "b0a5118facb1c681cdb890028b651ad772713b303f3c30239a6ab8867fb24d5a",
+    "summaries/MET-06.txt": "892c7953db286910cd649164a8444d307941acd70699ab12bc535f3b076699ac",
+    "summaries/MET-07.txt": "eca6d81b97d35974fe06e59984111e4ea958331bc14178f259ea761716f36c1e",
+    "summaries/MET-08.txt": "2e127ec1744e5062e74b7526cdb8dc9dd51e771495dbf13e39fa91b03d2ff78d",
+    "summaries/NLI-01.txt": "a8c7042f7eaec591e47dedfb8dac4140e98c6352b83ef0332042fbe490401244",
+    "summaries/NLI-02.txt": "bc0708675dcc034ee31657220fef76fd1a37d6bb22de8c122ba1a9120279d19b",
+    "summaries/NLI-03.txt": "3cd195c4a8c3dbeabdfacbe513712fb293ba0d5f6d5db59da0a332ffde9d892d",
+    "summaries/NLI-04.txt": "61b0da3c8a34787e0e0c104bfc06a7a4420e490cb07052512660279f088fdc55",
+    "summaries/NLI-05.txt": "16be8eb7de60a29b04489dbef58449c1c5c7c97312a2a24022ef8585b01abfc1",
+    "summaries/NLI-06.txt": "001dd94db78231f41220191795f988fe407b08c2185eb3832f6f6ac48015c13e"
+  },
+  "gates": [
+    {
+      "detail": "file=e541a7ab2c1f actual=e541a7ab2c1f (master edited after finalize?)",
+      "gate": "catalogue_version.txt == sha256(policies_master.csv)",
+      "kind": "hard",
+      "result": "PASS"
+    },
+    {
+      "detail": "variant dups=[], npz dups=[], summary dups=[]",
+      "gate": "no duplicates (registry ids, variant_id, npz ids, summary files)",
+      "kind": "hard",
+      "result": "PASS"
+    },
+    {
+      "detail": "registry only=[], master only=[]",
+      "gate": "registry ids == distinct master policy_ids",
+      "kind": "hard",
+      "result": "PASS"
+    },
+    {
+      "detail": "registry=20 master=20 summaries=20 npz=20",
+      "gate": "registry == master == summaries == npz == 20",
+      "kind": "complete",
+      "result": "PASS"
+    },
+    {
+      "detail": "missing for []",
+      "gate": "phase2/DONE.json for every worker",
+      "kind": "complete",
+      "result": "PASS"
+    },
+    {
+      "detail": "",
+      "gate": "every bundled policy has >= 1 verified row",
+      "kind": "hard",
+      "result": "PASS"
+    },
+    {
+      "detail": "bad: []",
+      "gate": "vectors float32, dim 1024, |norm-1| < 1e-3",
+      "kind": "hard",
+      "result": "PASS"
+    },
+    {
+      "detail": "models=['BAAI/bge-m3'] revisions=['5617a9f61b028005a4858fdac845db406aefb181']",
+      "gate": "one embed model + one revision across all npz",
+      "kind": "hard",
+      "result": "PASS"
+    },
+    {
+      "detail": "edited after embedding: []",
+      "gate": "npz summary_sha256 == current summary file",
+      "kind": "hard",
+      "result": "PASS"
+    },
+    {
+      "detail": "",
+      "gate": "every summary passes validate_summary",
+      "kind": "hard",
+      "result": "PASS"
+    },
+    {
+      "detail": "[]",
+      "gate": "grounding report present and not failed",
+      "kind": "hard",
+      "result": "PASS"
+    },
+    {
+      "detail": "ids=['FAR-05']",
+      "gate": "no residual_unsupported summaries",
+      "kind": "warn",
+      "result": "WARN"
+    },
+    {
+      "detail": "codes=[]",
+      "gate": "C.COMPANY_NAMES has no '<' placeholder",
+      "kind": "hard",
+      "result": "PASS"
+    },
+    {
+      "detail": "found 13",
+      "gate": "variants with a NULL mandatory field == 13 (Handoff 1)",
+      "kind": "warn",
+      "result": "PASS"
+    }
+  ],
+  "models": {
+    "dim": 1024,
+    "embed": "BAAI/bge-m3",
+    "embed_revision": "5617a9f61b028005a4858fdac845db406aefb181",
+    "extract": "models/gemini-3.5-flash-lite",
+    "fallback": "models/gemini-3.6-flash",
+    "fast": "gemini-flash-lite-latest"
+  },
+  "packages": {
+    "chromadb": "1.5.9",
+    "google-genai": "2.12.1",
+    "numpy": "2.4.6",
+    "sentence-transformers": "6.3.0",
+    "torch": "2.14.1+cpu"
+  },
+  "partial": false,
+  "policy_ids": [
+    "FAR-01",
+    "FAR-02",
+    "FAR-03",
+    "FAR-04",
+    "FAR-05",
+    "FAR-06",
+    "MET-01",
+    "MET-02",
+    "MET-03",
+    "MET-04",
+    "MET-05",
+    "MET-06",
+    "MET-07",
+    "MET-08",
+    "NLI-01",
+    "NLI-02",
+    "NLI-03",
+    "NLI-04",
+    "NLI-05",
+    "NLI-06"
+  ],
+  "profile": "final",
+  "rejects": {},
+  "schema_version": "v2",
+  "smoke_test": [
+    {
+      "chroma_top": [
+        [
+          "MET-02",
+          0.6139
+        ],
+        [
+          "FAR-02",
+          0.5441
+        ],
+        [
+          "NLI-01",
+          0.5383
+        ]
+      ],
+      "dot_top": [
+        [
+          "MET-02",
+          0.6139
+        ],
+        [
+          "FAR-02",
+          0.5441
+        ],
+        [
+          "NLI-01",
+          0.5383
+        ]
+      ],
+      "query": "child education savings plan"
+    },
+    {
+      "chroma_top": [
+        [
+          "FAR-02",
+          0.5921
+        ],
+        [
+          "NLI-01",
+          0.5789
+        ],
+        [
+          "NLI-05",
+          0.5637
+        ]
+      ],
+      "dot_top": [
+        [
+          "FAR-02",
+          0.5921
+        ],
+        [
+          "NLI-01",
+          0.5789
+        ],
+        [
+          "NLI-05",
+          0.5637
+        ]
+      ],
+      "query": "pure term protection for young earner"
+    },
+    {
+      "chroma_top": [
+        [
+          "FAR-01",
+          0.5651
+        ],
+        [
+          "MET-01",
+          0.5114
+        ],
+        [
+          "FAR-04",
+          0.509
+        ]
+      ],
+      "dot_top": [
+        [
+          "FAR-01",
+          0.5651
+        ],
+        [
+          "MET-01",
+          0.5114
+        ],
+        [
+          "FAR-04",
+          0.509
+        ]
+      ],
+      "query": "pension after 60"
+    }
+  ],
+  "warnings": [
+    "no residual_unsupported summaries: ids=['FAR-05']",
+    "master/claim_metrics.csv not found: no claim_metrics.csv in bundle",
+    "master/claim_metrics.csv not found: claim_metrics table created EMPTY (never invent claim data)",
+    "no logo in assets/logos for company codes ['NLI'] (cards show no image)"
+  ]
+}

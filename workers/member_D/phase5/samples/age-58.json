@@ -1,0 +1,1323 @@
+{
+  "llm": {
+    "candidates": [
+      {
+        "S_lex": null,
+        "S_sem": 0.667411,
+        "S_struct": 1.0,
+        "company": "FAR",
+        "cosine": 0.820682,
+        "final": 0.815228,
+        "fit_score": 0.5,
+        "flags": [
+          "lexical=unavailable"
+        ],
+        "lex_raw": null,
+        "policy_id": "FAR-04",
+        "relative_strength": 1.0,
+        "sem_sections": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11
+        ],
+        "soft_passed": 2,
+        "status": "eligible",
+        "struct_components": {
+          "affordability": {
+            "result": "unknown",
+            "rule": "budget",
+            "score": null
+          },
+          "payment_mode": {
+            "result": "n/a",
+            "rule": "payment_mode",
+            "score": null
+          },
+          "purpose": {
+            "result": "pass",
+            "rule": "purpose",
+            "score": 1.0
+          },
+          "sum_assured": {
+            "result": "n/a",
+            "rule": "cover_capacity",
+            "score": null
+          },
+          "term": {
+            "result": "pass",
+            "rule": "term",
+            "score": 1.0
+          }
+        },
+        "v1": 0.860682,
+        "variant_id": "FAR-04-V1"
+      },
+      {
+        "S_lex": null,
+        "S_sem": 0.638,
+        "S_struct": 0.666667,
+        "company": "MET",
+        "cosine": 0.707082,
+        "final": 0.650741,
+        "fit_score": 0.5,
+        "flags": [
+          "lexical=unavailable"
+        ],
+        "lex_raw": null,
+        "policy_id": "MET-06",
+        "relative_strength": 0.3104,
+        "sem_sections": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11
+        ],
+        "soft_passed": 2,
+        "status": "eligible",
+        "struct_components": {
+          "affordability": {
+            "result": "pass",
+            "rule": "budget",
+            "score": 1.0
+          },
+          "payment_mode": {
+            "result": "n/a",
+            "rule": "payment_mode",
+            "score": null
+          },
+          "purpose": {
+            "result": "pass",
+            "rule": "purpose",
+            "score": 1.0
+          },
+          "sum_assured": {
+            "result": "n/a",
+            "rule": "cover_capacity",
+            "score": null
+          },
+          "term": {
+            "result": "relaxed",
+            "rule": "term",
+            "score": 0.0
+          }
+        },
+        "v1": 0.747082,
+        "variant_id": "MET-06-V4"
+      },
+      {
+        "S_lex": null,
+        "S_sem": 0.638075,
+        "S_struct": 0.5,
+        "company": "NLI",
+        "cosine": 0.798063,
+        "final": 0.576708,
+        "fit_score": 0.3333,
+        "flags": [
+          "lexical=unavailable"
+        ],
+        "lex_raw": null,
+        "policy_id": "NLI-02",
+        "relative_strength": 0.0,
+        "sem_sections": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11
+        ],
+        "soft_passed": 1,
+        "status": "eligible",
+        "struct_components": {
+          "affordability": {
+            "result": "unknown",
+            "rule": "budget",
+            "score": null
+          },
+          "payment_mode": {
+            "result": "n/a",
+            "rule": "payment_mode",
+            "score": null
+          },
+          "purpose": {
+            "result": "pass",
+            "rule": "purpose",
+            "score": 1.0
+          },
+          "sum_assured": {
+            "result": "n/a",
+            "rule": "cover_capacity",
+            "score": null
+          },
+          "term": {
+            "result": "relaxed",
+            "rule": "term",
+            "score": 0.0
+          }
+        },
+        "v1": 0.818063,
+        "variant_id": "NLI-02-V1"
+      },
+      {
+        "S_lex": null,
+        "S_sem": 0.684134,
+        "S_struct": 0.666667,
+        "company": "MET",
+        "cosine": 0.718776,
+        "final": 0.626371,
+        "fit_score": 0.5,
+        "flags": [
+          "lexical=unavailable"
+        ],
+        "lex_raw": null,
+        "policy_id": "MET-07",
+        "relative_strength": 0.2082,
+        "sem_sections": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11
+        ],
+        "soft_passed": 2,
+        "status": "unverified",
+        "struct_components": {
+          "affordability": {
+            "result": "pass",
+            "rule": "budget",
+            "score": 1.0
+          },
+          "payment_mode": {
+            "result": "n/a",
+            "rule": "payment_mode",
+            "score": null
+          },
+          "purpose": {
+            "result": "pass",
+            "rule": "purpose",
+            "score": 1.0
+          },
+          "sum_assured": {
+            "result": "n/a",
+            "rule": "cover_capacity",
+            "score": null
+          },
+          "term": {
+            "result": "relaxed",
+            "rule": "term",
+            "score": 0.0
+          }
+        },
+        "v1": 0.708776,
+        "variant_id": "MET-07-V1"
+      }
+    ],
+    "catalogue_version": "e541a7ab2c1fba69a1ec7d06deebf44c9ce459ba4274b7527ce41d926040682e",
+    "created_at": "2026-12-05T19:47:27+00:00",
+    "data_as_of": "2026-12-02",
+    "device": "cuda",
+    "diversity_check": [],
+    "eligible_count": 3,
+    "embed_model": "BAAI/bge-m3",
+    "embed_revision": "5617a9f61b028005a4858fdac845db406aefb181",
+    "fallbacks": [
+      "claim_metrics is empty in the bundle: using master/claim_metrics.csv until WORKER D rebuilds the bundle (python run.py bundle)",
+      "no logo file for ['NLI'] in bundle/logos or assets/logos: a text wordmark is shown",
+      "bundle/weights.json not found: weights alpha=0.5, beta=0.1 (defaults)",
+      "doc 7.5 section-weights table missing: S_sem uses equal weights over the known sections",
+      "S_struct table missing from the doc: pass=1, relaxed fail=0, unknown and n/a left out",
+      "F1 decision pending: HYDE_MODE='llm' is the default, not a documented decision",
+      "no PHASE5_P95_TARGET_MS: latency is reported only (no PASS/FAIL gate)",
+      "lexical signal unavailable (ModuleNotFoundError: No module named 'transformers.modeling_attn_mask_utils'): beta=0, alpha rescaled to alpha/(1-beta)"
+    ],
+    "hyde_body_sha256": "a2f645277f3e5a1de37029da71a4819a71e2cead1177fa4be83a418fca2eff95",
+    "hyde_key": "9f89b835f4772b8bbeb73e3eb494c16b4be568c44dcd0a7b84a5ab214dfd786c",
+    "hyde_mode": "llm",
+    "hyde_path": "cache",
+    "hyde_problems": [],
+    "hyde_reason": "",
+    "hyde_text": "Policy name: Ideal policy for visitor\nCompany: Any\nPolicy type: Pension and retirement plan\n\n## 1. Purpose and best suited for\nThe visitor needs a policy that serves as a pension and retirement plan to meet their goals of savings and retirement. The policy should support a government employee who wants to secure funds as they approach retirement age.\n\n## 2. Eligibility\nThe policy should accept an applicant who is 58 years old with a suggested term of 5 years. It needs to accommodate someone whose age at the end of the term will be 63.\n\n## 3. Premium and payment\nThe visitor needs a plan that aligns with an annual budget of 60000 BDT or a monthly budget of 5000 BDT. The policy should structure premium payments to fit comfortably within these financial limits.\n\n## 4. Coverage and death benefit\nThe policy should provide a protection need of 540000 BDT for the dependent. This ensures financial safety for the 1 dependent listed in the visitor details.\n\n## 5. Savings, maturity and returns\nThe visitor needs a plan focused on building savings over the 5 years of the suggested term. The policy should mature to provide financial support as the visitor transitions past their retirement age of 59.\n\n## 6. Health and critical illness coverage\nNot specified by the visitor.\n\n## 7. Child education and retirement features\nThe policy should focus on retirement features to match the visitor purpose of retirement and savings. It should help build a secure financial foundation for the post-retirement phase.\n\n## 8. Riders and extra benefits\nNot specified by the visitor.\n\n## 9. Exclusions\nNot specified by the visitor.\n\n## 10. Conditions and limitations\nNot specified by the visitor.\n\n## 11. Ideal customer profile\nThe visitor is a 58-year-old government employee with 1 dependent, looking for a pension and retirement plan with a suggested term of 5 years. They have an annual budget of 60000 BDT and a monthly budget of 5000 BDT, with a protection need of 540000 BDT and a target retirement age of 59.\n",
+    "lexical": {
+      "available": false,
+      "reason": "ModuleNotFoundError: No module named 'transformers.modeling_attn_mask_utils'"
+    },
+    "picks": [
+      {
+        "S_lex": null,
+        "S_sem": 0.667411,
+        "S_struct": 1.0,
+        "badges": [
+          {
+            "kind": "risk",
+            "text": "Claim risk: 6.6% of claim money paid in 2024"
+          }
+        ],
+        "brochure_source": "app",
+        "brochure_url": "/gradio_api/file=/content/drive/MyDrive/DualSurance/policies/fareast/fareast_endowment_assurance_short.pdf",
+        "claim_badge": {
+          "as_of": "2024-12-31",
+          "available": true,
+          "count_pct": 5.56,
+          "industry_pct": 65.94,
+          "label": "High risk: most claim money unpaid",
+          "level": "poor",
+          "metric": "claim_settlement_pct_amount",
+          "pct": 6.59,
+          "source": "IDRA Annual Report 2024-2025, Annex 15 (life insurers' claims)",
+          "text": "Claims paid in 2024: 6.6% of the claimed money (5.6% of claims by number)",
+          "value": 6.59,
+          "year": "2024"
+        },
+        "company": "Fareast Islami Life Insurance Company Limited",
+        "company_code": "FAR",
+        "compare": {
+          "death_benefit": {
+            "text": "On death of the insured during the term of the policy double of the deposited premium with accrued bonuses will be paid to the nominee(s).",
+            "website": false
+          },
+          "education_benefit": {
+            "text": null,
+            "website": false
+          },
+          "entry_age": {
+            "text": "20–60",
+            "website": false
+          },
+          "health_cover": {
+            "text": null,
+            "website": false
+          },
+          "key_exclusion": {
+            "text": null,
+            "website": false
+          },
+          "maturity_benefit": {
+            "text": "On the survival of the insured till the end of the term full Sum Assured with compound reversionary bonus, bonus as per actuarial valuation will be paid to the insured.",
+            "website": false
+          },
+          "payment_modes": {
+            "text": "monthly, quarterly, half-yearly, yearly",
+            "website": false
+          },
+          "term": {
+            "text": "5–10 years (allowed: 5, 6, 7, 8, 9, 10)",
+            "website": false
+          }
+        },
+        "cosine": 0.820682,
+        "exclusions": {
+          "items": [],
+          "text": "Exclusions not stated in the brochure: ask the insurer."
+        },
+        "final": 0.815228,
+        "fit_score": 0.5,
+        "flags": [
+          "lexical=unavailable"
+        ],
+        "insurer_url": "https://www.fareastislamilife.com/",
+        "match_reasons": [
+          {
+            "field": [
+              "min_entry_age",
+              "max_entry_age"
+            ],
+            "pages": [
+              1
+            ],
+            "text": "Accepts applicants aged 20–60, so age 58 qualifies (brochure p. 1)",
+            "value": [
+              20,
+              60
+            ]
+          },
+          {
+            "field": "maturity_benefit",
+            "pages": [
+              1
+            ],
+            "text": "Pays a maturity benefit at the end of the term (brochure p. 1)",
+            "value": true
+          },
+          {
+            "field": "allowed_terms",
+            "pages": [
+              1
+            ],
+            "text": "Offers a 5-year term, the length we suggest for you (brochure p. 1)",
+            "value": 5
+          }
+        ],
+        "name": "Endowment Assurance (5–10 yrs)",
+        "notes": [],
+        "policy_id": "FAR-04",
+        "premium_basis": {
+          "annual_bdt": null,
+          "basis": "unknown",
+          "detail": "no rate row or stated minimum (premium_source=none)",
+          "text": "Premium on request"
+        },
+        "product_page_url": "https://www.fareastislamilife.com/products/product-single/52",
+        "rank": 1,
+        "relative_strength": 1.0,
+        "status": "eligible",
+        "type": "endowment",
+        "unknowns": [
+          "The premium for your age is not stated: verify with insurer"
+        ],
+        "v1": 0.860682,
+        "variant_id": "FAR-04-V1",
+        "variants_kept": [
+          "FAR-04-V1"
+        ]
+      },
+      {
+        "S_lex": null,
+        "S_sem": 0.638,
+        "S_struct": 0.666667,
+        "badges": [],
+        "brochure_source": "app",
+        "brochure_url": "/gradio_api/file=/content/drive/MyDrive/DualSurance/policies/metlife/metlife_mdps.pdf",
+        "claim_badge": {
+          "as_of": "2024-12-31",
+          "available": true,
+          "count_pct": 98.96,
+          "industry_pct": 65.94,
+          "label": "Strong claim record",
+          "level": "strong",
+          "metric": "claim_settlement_pct_amount",
+          "pct": 97.79,
+          "source": "IDRA Annual Report 2024-2025, Annex 15 (life insurers' claims)",
+          "text": "Claims paid in 2024: 97.8% of the claimed money (99.0% of claims by number)",
+          "value": 97.79,
+          "year": "2024"
+        },
+        "company": "MetLife Bangladesh",
+        "company_code": "MET",
+        "compare": {
+          "death_benefit": {
+            "text": "ব্রোঞ্জ প্ল্যানের ক্ষেত্রে অ্যাকাউন্ট ভ্যালু অথবা বেসিক প্ল্যানের জন্য প্রদত্ত প্রিমিয়াম/প্রিমিয়ামসমূহ এর মধ্যে যে অঙ্কটি বেশি তা থেকে কোম্পানির কাছে কোন দায় থাকলে তা বাদে বাকি অঙ্কটি প্রদান করা হবে।",
+            "website": false
+          },
+          "education_benefit": {
+            "text": null,
+            "website": false
+          },
+          "entry_age": {
+            "text": "18–63",
+            "website": false
+          },
+          "health_cover": {
+            "text": "No",
+            "website": false
+          },
+          "key_exclusion": {
+            "text": null,
+            "website": false
+          },
+          "maturity_benefit": {
+            "text": "পলিসির মেয়াদ শেষে মেয়াদপূর্তি মূল্য হবে অ্যাকাউন্ট ভ্যালুর ১০০% এর সমান তবে কোম্পানির কাছে কোন দায় থাকলে তা অ্যাকাউন্ট ভ্যালু থেকে বাদ দেওয়া হবে।",
+            "website": false
+          },
+          "payment_modes": {
+            "text": "yearly, half-yearly, quarterly, monthly",
+            "website": false
+          },
+          "term": {
+            "text": "7–20 years",
+            "website": false
+          }
+        },
+        "cosine": 0.707082,
+        "exclusions": {
+          "items": [],
+          "text": "Exclusions not stated in the brochure: ask the insurer."
+        },
+        "final": 0.650741,
+        "fit_score": 0.5,
+        "flags": [
+          "lexical=unavailable"
+        ],
+        "insurer_url": "https://www.metlife.com.bd/",
+        "match_reasons": [
+          {
+            "field": [
+              "min_entry_age",
+              "max_entry_age"
+            ],
+            "pages": [
+              4
+            ],
+            "text": "Accepts applicants aged 18–63, so age 58 qualifies (brochure p. 4)",
+            "value": [
+              18,
+              63
+            ]
+          },
+          {
+            "field": "maturity_benefit",
+            "pages": [
+              3
+            ],
+            "text": "Pays a maturity benefit at the end of the term (brochure p. 3)",
+            "value": true
+          }
+        ],
+        "name": "MetLife Depositors Protection Scheme - Bronze Plan",
+        "notes": [],
+        "policy_id": "MET-06",
+        "premium_basis": {
+          "annual_bdt": 24000.0,
+          "basis": "stated_minimum",
+          "detail": "stated minimum annual premium",
+          "text": "Brochure minimum premium: BDT 24,000 a year. Not a quote."
+        },
+        "product_page_url": "https://www.metlife.com.bd/solutions/savings-investments/mdps/",
+        "rank": 2,
+        "relative_strength": 0.3104,
+        "status": "eligible",
+        "type": "endowment",
+        "unknowns": [],
+        "v1": 0.747082,
+        "variant_id": "MET-06-V4",
+        "variants_kept": [
+          "MET-06-V4"
+        ]
+      },
+      {
+        "S_lex": null,
+        "S_sem": 0.684134,
+        "S_struct": 0.666667,
+        "badges": [
+          {
+            "kind": "verify",
+            "text": "Verify eligibility with the insurer"
+          }
+        ],
+        "brochure_source": "app",
+        "brochure_url": "/gradio_api/file=/content/drive/MyDrive/DualSurance/policies/metlife/metlife_mhsp_women.pdf",
+        "claim_badge": {
+          "as_of": "2024-12-31",
+          "available": true,
+          "count_pct": 98.96,
+          "industry_pct": 65.94,
+          "label": "Strong claim record",
+          "level": "strong",
+          "metric": "claim_settlement_pct_amount",
+          "pct": 97.79,
+          "source": "IDRA Annual Report 2024-2025, Annex 15 (life insurers' claims)",
+          "text": "Claims paid in 2024: 97.8% of the claimed money (99.0% of claims by number)",
+          "value": 97.79,
+          "year": "2024"
+        },
+        "company": "MetLife Bangladesh",
+        "company_code": "MET",
+        "compare": {
+          "death_benefit": {
+            "text": "Face Amount + Basic Account Value + Health Wallet Balance (if any). In case of accidental death, up to 5 times Face Amount additional benefit.",
+            "website": false
+          },
+          "education_benefit": {
+            "text": "No",
+            "website": false
+          },
+          "entry_age": {
+            "text": "18–63",
+            "website": false
+          },
+          "health_cover": {
+            "text": "Yes: health, critical illness, hospital",
+            "website": false
+          },
+          "key_exclusion": {
+            "text": null,
+            "website": false
+          },
+          "maturity_benefit": {
+            "text": "100% Basic Account Value + Health Wallet Balance (if any)",
+            "website": false
+          },
+          "payment_modes": {
+            "text": "monthly, quarterly, half-yearly, yearly",
+            "website": false
+          },
+          "term": {
+            "text": "7–25 years",
+            "website": false
+          }
+        },
+        "cosine": 0.718776,
+        "exclusions": {
+          "items": [],
+          "text": "Exclusions not stated in the brochure: ask the insurer."
+        },
+        "final": 0.626371,
+        "fit_score": 0.5,
+        "flags": [
+          "lexical=unavailable"
+        ],
+        "insurer_url": "https://www.metlife.com.bd/",
+        "match_reasons": [
+          {
+            "field": [
+              "min_entry_age",
+              "max_entry_age"
+            ],
+            "pages": [
+              3
+            ],
+            "text": "Accepts applicants aged 18–63, so age 58 qualifies (brochure p. 3)",
+            "value": [
+              18,
+              63
+            ]
+          },
+          {
+            "field": "maturity_benefit",
+            "pages": [
+              3
+            ],
+            "text": "Pays a maturity benefit at the end of the term (brochure p. 3)",
+            "value": true
+          }
+        ],
+        "name": "MetLife Health Savings Plan",
+        "notes": [],
+        "policy_id": "MET-07",
+        "premium_basis": {
+          "annual_bdt": 48000.0,
+          "basis": "stated_minimum",
+          "detail": "stated minimum annual premium",
+          "text": "Brochure minimum premium: BDT 48,000 a year. Not a quote."
+        },
+        "product_page_url": "https://www.metlife.com.bd/solutions/health-and-protection/mhsp/",
+        "rank": 3,
+        "relative_strength": 0.2082,
+        "status": "unverified",
+        "type": "endowment",
+        "unknowns": [
+          "The maximum maturity age or minimum term is not stated: verify with insurer"
+        ],
+        "v1": 0.708776,
+        "variant_id": "MET-07-V1",
+        "variants_kept": [
+          "MET-07-V1"
+        ]
+      }
+    ],
+    "profile_flags": [
+      "you have dependents but did not choose protection; your protection need is 540,000 BDT"
+    ],
+    "query_sections_known": [
+      "## 1. Purpose and best suited for",
+      "## 2. Eligibility",
+      "## 3. Premium and payment",
+      "## 4. Coverage and death benefit",
+      "## 5. Savings, maturity and returns",
+      "## 7. Child education and retirement features",
+      "## 11. Ideal customer profile"
+    ],
+    "relaxed_rules": [
+      "term"
+    ],
+    "schema": "phase5-result-v1",
+    "session_id": "1bacd49a-6f15-4f7f-b03e-f48b6330829d",
+    "speculative": "none",
+    "speculative_detail": {},
+    "status": "ok",
+    "suggested_term": 5,
+    "swaps": [],
+    "timing_ms": {
+      "build": 1.67,
+      "embed": 535.69,
+      "filter": 1.71,
+      "hyde": 843.01,
+      "lexical": 0.01,
+      "save": 15.04,
+      "score": 0.75,
+      "total": 1398.0,
+      "validate": 0.02
+    },
+    "unverified_count": 1,
+    "weights": {
+      "alpha": 0.5555555555555556,
+      "beta": 0.0,
+      "lexical_available": false,
+      "requested": {
+        "alpha": 0.5,
+        "beta": 0.1
+      },
+      "rescaled": true,
+      "source": "defaults",
+      "struct": 0.4444444444
+    }
+  },
+  "template": {
+    "candidates": [
+      {
+        "S_lex": null,
+        "S_sem": 0.605661,
+        "S_struct": 1.0,
+        "company": "FAR",
+        "cosine": 0.828698,
+        "final": 0.780923,
+        "fit_score": 0.5,
+        "flags": [
+          "lexical=unavailable"
+        ],
+        "lex_raw": null,
+        "policy_id": "FAR-04",
+        "relative_strength": 1.0,
+        "sem_sections": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          10,
+          11
+        ],
+        "soft_passed": 2,
+        "status": "eligible",
+        "struct_components": {
+          "affordability": {
+            "result": "unknown",
+            "rule": "budget",
+            "score": null
+          },
+          "payment_mode": {
+            "result": "n/a",
+            "rule": "payment_mode",
+            "score": null
+          },
+          "purpose": {
+            "result": "pass",
+            "rule": "purpose",
+            "score": 1.0
+          },
+          "sum_assured": {
+            "result": "n/a",
+            "rule": "cover_capacity",
+            "score": null
+          },
+          "term": {
+            "result": "pass",
+            "rule": "term",
+            "score": 1.0
+          }
+        },
+        "v1": 0.868698,
+        "variant_id": "FAR-04-V1"
+      },
+      {
+        "S_lex": null,
+        "S_sem": 0.615587,
+        "S_struct": 0.666667,
+        "company": "MET",
+        "cosine": 0.718295,
+        "final": 0.638289,
+        "fit_score": 0.5,
+        "flags": [
+          "lexical=unavailable"
+        ],
+        "lex_raw": null,
+        "policy_id": "MET-06",
+        "relative_strength": 0.3656,
+        "sem_sections": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          10,
+          11
+        ],
+        "soft_passed": 2,
+        "status": "eligible",
+        "struct_components": {
+          "affordability": {
+            "result": "pass",
+            "rule": "budget",
+            "score": 1.0
+          },
+          "payment_mode": {
+            "result": "n/a",
+            "rule": "payment_mode",
+            "score": null
+          },
+          "purpose": {
+            "result": "pass",
+            "rule": "purpose",
+            "score": 1.0
+          },
+          "sum_assured": {
+            "result": "n/a",
+            "rule": "cover_capacity",
+            "score": null
+          },
+          "term": {
+            "result": "relaxed",
+            "rule": "term",
+            "score": 0.0
+          }
+        },
+        "v1": 0.758295,
+        "variant_id": "MET-06-V4"
+      },
+      {
+        "S_lex": null,
+        "S_sem": 0.60095,
+        "S_struct": 0.5,
+        "company": "NLI",
+        "cosine": 0.803581,
+        "final": 0.556083,
+        "fit_score": 0.3333,
+        "flags": [
+          "lexical=unavailable"
+        ],
+        "lex_raw": null,
+        "policy_id": "NLI-02",
+        "relative_strength": 0.0,
+        "sem_sections": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          10,
+          11
+        ],
+        "soft_passed": 1,
+        "status": "eligible",
+        "struct_components": {
+          "affordability": {
+            "result": "unknown",
+            "rule": "budget",
+            "score": null
+          },
+          "payment_mode": {
+            "result": "n/a",
+            "rule": "payment_mode",
+            "score": null
+          },
+          "purpose": {
+            "result": "pass",
+            "rule": "purpose",
+            "score": 1.0
+          },
+          "sum_assured": {
+            "result": "n/a",
+            "rule": "cover_capacity",
+            "score": null
+          },
+          "term": {
+            "result": "relaxed",
+            "rule": "term",
+            "score": 0.0
+          }
+        },
+        "v1": 0.823581,
+        "variant_id": "NLI-02-V1"
+      },
+      {
+        "S_lex": null,
+        "S_sem": 0.632365,
+        "S_struct": 0.666667,
+        "company": "MET",
+        "cosine": 0.725202,
+        "final": 0.59761,
+        "fit_score": 0.5,
+        "flags": [
+          "lexical=unavailable"
+        ],
+        "lex_raw": null,
+        "policy_id": "MET-07",
+        "relative_strength": 0.1847,
+        "sem_sections": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          10,
+          11
+        ],
+        "soft_passed": 2,
+        "status": "unverified",
+        "struct_components": {
+          "affordability": {
+            "result": "pass",
+            "rule": "budget",
+            "score": 1.0
+          },
+          "payment_mode": {
+            "result": "n/a",
+            "rule": "payment_mode",
+            "score": null
+          },
+          "purpose": {
+            "result": "pass",
+            "rule": "purpose",
+            "score": 1.0
+          },
+          "sum_assured": {
+            "result": "n/a",
+            "rule": "cover_capacity",
+            "score": null
+          },
+          "term": {
+            "result": "relaxed",
+            "rule": "term",
+            "score": 0.0
+          }
+        },
+        "v1": 0.715202,
+        "variant_id": "MET-07-V1"
+      }
+    ],
+    "catalogue_version": "e541a7ab2c1fba69a1ec7d06deebf44c9ce459ba4274b7527ce41d926040682e",
+    "created_at": "2026-12-05T19:47:28+00:00",
+    "data_as_of": "2026-12-02",
+    "device": "cuda",
+    "diversity_check": [],
+    "eligible_count": 3,
+    "embed_model": "BAAI/bge-m3",
+    "embed_revision": "5617a9f61b028005a4858fdac845db406aefb181",
+    "fallbacks": [
+      "claim_metrics is empty in the bundle: using master/claim_metrics.csv until WORKER D rebuilds the bundle (python run.py bundle)",
+      "no logo file for ['NLI'] in bundle/logos or assets/logos: a text wordmark is shown",
+      "bundle/weights.json not found: weights alpha=0.5, beta=0.1 (defaults)",
+      "doc 7.5 section-weights table missing: S_sem uses equal weights over the known sections",
+      "S_struct table missing from the doc: pass=1, relaxed fail=0, unknown and n/a left out",
+      "F1 decision pending: HYDE_MODE='llm' is the default, not a documented decision",
+      "no PHASE5_P95_TARGET_MS: latency is reported only (no PASS/FAIL gate)",
+      "lexical signal unavailable (ModuleNotFoundError: No module named 'transformers.modeling_attn_mask_utils'): beta=0, alpha rescaled to alpha/(1-beta)"
+    ],
+    "hyde_body_sha256": "c4d541c503681044600c07ea815874c98f67f8d6398a2b8db66bb7908e4b4ec6",
+    "hyde_key": "9f89b835f4772b8bbeb73e3eb494c16b4be568c44dcd0a7b84a5ab214dfd786c",
+    "hyde_mode": "template",
+    "hyde_path": "template",
+    "hyde_problems": [],
+    "hyde_reason": "forced template",
+    "hyde_text": "Policy name: Ideal policy for visitor\nCompany: Any\nPolicy type: Pension and retirement plan\n\n## 1. Purpose and best suited for\nThe visitor needs a pension and retirement plan that serves these goals: retirement and savings. The main need is financial protection of about 540,000 BDT for the family.\n\n## 2. Eligibility\nThe policy must accept a 58-year-old applicant. The visitor would be 63 years old at the end of the term.\n\n## 3. Premium and payment\nThe visitor can pay about 5,000 BDT per month (60,000 BDT per year).\n\n## 4. Coverage and death benefit\nThe visitor needs a death benefit of about 540,000 BDT to support 1 dependent.\n\n## 5. Savings, maturity and returns\nThe visitor wants the policy to build savings and pay a maturity benefit after about 5 years.\n\n## 6. Health and critical illness coverage\nNot specified by the visitor.\n\n## 7. Child education and retirement features\nThe visitor wants retirement income from about age 59.\n\n## 8. Riders and extra benefits\nNot specified by the visitor.\n\n## 9. Exclusions\nNot specified by the visitor.\n\n## 10. Conditions and limitations\nThe visitor needs a policy term of about 5 years.\n\n## 11. Ideal customer profile\nThe visitor is a 58-year-old government employee with 1 dependent. The visitor's goals are retirement and savings on a budget of about 5,000 BDT per month.\n",
+    "lexical": {
+      "available": false,
+      "reason": "ModuleNotFoundError: No module named 'transformers.modeling_attn_mask_utils'"
+    },
+    "picks": [
+      {
+        "S_lex": null,
+        "S_sem": 0.605661,
+        "S_struct": 1.0,
+        "badges": [
+          {
+            "kind": "risk",
+            "text": "Claim risk: 6.6% of claim money paid in 2024"
+          }
+        ],
+        "brochure_source": "app",
+        "brochure_url": "/gradio_api/file=/content/drive/MyDrive/DualSurance/policies/fareast/fareast_endowment_assurance_short.pdf",
+        "claim_badge": {
+          "as_of": "2024-12-31",
+          "available": true,
+          "count_pct": 5.56,
+          "industry_pct": 65.94,
+          "label": "High risk: most claim money unpaid",
+          "level": "poor",
+          "metric": "claim_settlement_pct_amount",
+          "pct": 6.59,
+          "source": "IDRA Annual Report 2024-2025, Annex 15 (life insurers' claims)",
+          "text": "Claims paid in 2024: 6.6% of the claimed money (5.6% of claims by number)",
+          "value": 6.59,
+          "year": "2024"
+        },
+        "company": "Fareast Islami Life Insurance Company Limited",
+        "company_code": "FAR",
+        "compare": {
+          "death_benefit": {
+            "text": "On death of the insured during the term of the policy double of the deposited premium with accrued bonuses will be paid to the nominee(s).",
+            "website": false
+          },
+          "education_benefit": {
+            "text": null,
+            "website": false
+          },
+          "entry_age": {
+            "text": "20–60",
+            "website": false
+          },
+          "health_cover": {
+            "text": null,
+            "website": false
+          },
+          "key_exclusion": {
+            "text": null,
+            "website": false
+          },
+          "maturity_benefit": {
+            "text": "On the survival of the insured till the end of the term full Sum Assured with compound reversionary bonus, bonus as per actuarial valuation will be paid to the insured.",
+            "website": false
+          },
+          "payment_modes": {
+            "text": "monthly, quarterly, half-yearly, yearly",
+            "website": false
+          },
+          "term": {
+            "text": "5–10 years (allowed: 5, 6, 7, 8, 9, 10)",
+            "website": false
+          }
+        },
+        "cosine": 0.828698,
+        "exclusions": {
+          "items": [],
+          "text": "Exclusions not stated in the brochure: ask the insurer."
+        },
+        "final": 0.780923,
+        "fit_score": 0.5,
+        "flags": [
+          "lexical=unavailable"
+        ],
+        "insurer_url": "https://www.fareastislamilife.com/",
+        "match_reasons": [
+          {
+            "field": [
+              "min_entry_age",
+              "max_entry_age"
+            ],
+            "pages": [
+              1
+            ],
+            "text": "Accepts applicants aged 20–60, so age 58 qualifies (brochure p. 1)",
+            "value": [
+              20,
+              60
+            ]
+          },
+          {
+            "field": "maturity_benefit",
+            "pages": [
+              1
+            ],
+            "text": "Pays a maturity benefit at the end of the term (brochure p. 1)",
+            "value": true
+          },
+          {
+            "field": "allowed_terms",
+            "pages": [
+              1
+            ],
+            "text": "Offers a 5-year term, the length we suggest for you (brochure p. 1)",
+            "value": 5
+          }
+        ],
+        "name": "Endowment Assurance (5–10 yrs)",
+        "notes": [],
+        "policy_id": "FAR-04",
+        "premium_basis": {
+          "annual_bdt": null,
+          "basis": "unknown",
+          "detail": "no rate row or stated minimum (premium_source=none)",
+          "text": "Premium on request"
+        },
+        "product_page_url": "https://www.fareastislamilife.com/products/product-single/52",
+        "rank": 1,
+        "relative_strength": 1.0,
+        "status": "eligible",
+        "type": "endowment",
+        "unknowns": [
+          "The premium for your age is not stated: verify with insurer"
+        ],
+        "v1": 0.868698,
+        "variant_id": "FAR-04-V1",
+        "variants_kept": [
+          "FAR-04-V1"
+        ]
+      },
+      {
+        "S_lex": null,
+        "S_sem": 0.615587,
+        "S_struct": 0.666667,
+        "badges": [],
+        "brochure_source": "app",
+        "brochure_url": "/gradio_api/file=/content/drive/MyDrive/DualSurance/policies/metlife/metlife_mdps.pdf",
+        "claim_badge": {
+          "as_of": "2024-12-31",
+          "available": true,
+          "count_pct": 98.96,
+          "industry_pct": 65.94,
+          "label": "Strong claim record",
+          "level": "strong",
+          "metric": "claim_settlement_pct_amount",
+          "pct": 97.79,
+          "source": "IDRA Annual Report 2024-2025, Annex 15 (life insurers' claims)",
+          "text": "Claims paid in 2024: 97.8% of the claimed money (99.0% of claims by number)",
+          "value": 97.79,
+          "year": "2024"
+        },
+        "company": "MetLife Bangladesh",
+        "company_code": "MET",
+        "compare": {
+          "death_benefit": {
+            "text": "ব্রোঞ্জ প্ল্যানের ক্ষেত্রে অ্যাকাউন্ট ভ্যালু অথবা বেসিক প্ল্যানের জন্য প্রদত্ত প্রিমিয়াম/প্রিমিয়ামসমূহ এর মধ্যে যে অঙ্কটি বেশি তা থেকে কোম্পানির কাছে কোন দায় থাকলে তা বাদে বাকি অঙ্কটি প্রদান করা হবে।",
+            "website": false
+          },
+          "education_benefit": {
+            "text": null,
+            "website": false
+          },
+          "entry_age": {
+            "text": "18–63",
+            "website": false
+          },
+          "health_cover": {
+            "text": "No",
+            "website": false
+          },
+          "key_exclusion": {
+            "text": null,
+            "website": false
+          },
+          "maturity_benefit": {
+            "text": "পলিসির মেয়াদ শেষে মেয়াদপূর্তি মূল্য হবে অ্যাকাউন্ট ভ্যালুর ১০০% এর সমান তবে কোম্পানির কাছে কোন দায় থাকলে তা অ্যাকাউন্ট ভ্যালু থেকে বাদ দেওয়া হবে।",
+            "website": false
+          },
+          "payment_modes": {
+            "text": "yearly, half-yearly, quarterly, monthly",
+            "website": false
+          },
+          "term": {
+            "text": "7–20 years",
+            "website": false
+          }
+        },
+        "cosine": 0.718295,
+        "exclusions": {
+          "items": [],
+          "text": "Exclusions not stated in the brochure: ask the insurer."
+        },
+        "final": 0.638289,
+        "fit_score": 0.5,
+        "flags": [
+          "lexical=unavailable"
+        ],
+        "insurer_url": "https://www.metlife.com.bd/",
+        "match_reasons": [
+          {
+            "field": [
+              "min_entry_age",
+              "max_entry_age"
+            ],
+            "pages": [
+              4
+            ],
+            "text": "Accepts applicants aged 18–63, so age 58 qualifies (brochure p. 4)",
+            "value": [
+              18,
+              63
+            ]
+          },
+          {
+            "field": "maturity_benefit",
+            "pages": [
+              3
+            ],
+            "text": "Pays a maturity benefit at the end of the term (brochure p. 3)",
+            "value": true
+          }
+        ],
+        "name": "MetLife Depositors Protection Scheme - Bronze Plan",
+        "notes": [],
+        "policy_id": "MET-06",
+        "premium_basis": {
+          "annual_bdt": 24000.0,
+          "basis": "stated_minimum",
+          "detail": "stated minimum annual premium",
+          "text": "Brochure minimum premium: BDT 24,000 a year. Not a quote."
+        },
+        "product_page_url": "https://www.metlife.com.bd/solutions/savings-investments/mdps/",
+        "rank": 2,
+        "relative_strength": 0.3656,
+        "status": "eligible",
+        "type": "endowment",
+        "unknowns": [],
+        "v1": 0.758295,
+        "variant_id": "MET-06-V4",
+        "variants_kept": [
+          "MET-06-V4"
+        ]
+      },
+      {
+        "S_lex": null,
+        "S_sem": 0.632365,
+        "S_struct": 0.666667,
+        "badges": [
+          {
+            "kind": "verify",
+            "text": "Verify eligibility with the insurer"
+          }
+        ],
+        "brochure_source": "app",
+        "brochure_url": "/gradio_api/file=/content/drive/MyDrive/DualSurance/policies/metlife/metlife_mhsp_women.pdf",
+        "claim_badge": {
+          "as_of": "2024-12-31",
+          "available": true,
+          "count_pct": 98.96,
+          "industry_pct": 65.94,
+          "label": "Strong claim record",
+          "level": "strong",
+          "metric": "claim_settlement_pct_amount",
+          "pct": 97.79,
+          "source": "IDRA Annual Report 2024-2025, Annex 15 (life insurers' claims)",
+          "text": "Claims paid in 2024: 97.8% of the claimed money (99.0% of claims by number)",
+          "value": 97.79,
+          "year": "2024"
+        },
+        "company": "MetLife Bangladesh",
+        "company_code": "MET",
+        "compare": {
+          "death_benefit": {
+            "text": "Face Amount + Basic Account Value + Health Wallet Balance (if any). In case of accidental death, up to 5 times Face Amount additional benefit.",
+            "website": false
+          },
+          "education_benefit": {
+            "text": "No",
+            "website": false
+          },
+          "entry_age": {
+            "text": "18–63",
+            "website": false
+          },
+          "health_cover": {
+            "text": "Yes: health, critical illness, hospital",
+            "website": false
+          },
+          "key_exclusion": {
+            "text": null,
+            "website": false
+          },
+          "maturity_benefit": {
+            "text": "100% Basic Account Value + Health Wallet Balance (if any)",
+            "website": false
+          },
+          "payment_modes": {
+            "text": "monthly, quarterly, half-yearly, yearly",
+            "website": false
+          },
+          "term": {
+            "text": "7–25 years",
+            "website": false
+          }
+        },
+        "cosine": 0.725202,
+        "exclusions": {
+          "items": [],
+          "text": "Exclusions not stated in the brochure: ask the insurer."
+        },
+        "final": 0.59761,
+        "fit_score": 0.5,
+        "flags": [
+          "lexical=unavailable"
+        ],
+        "insurer_url": "https://www.metlife.com.bd/",
+        "match_reasons": [
+          {
+            "field": [
+              "min_entry_age",
+              "max_entry_age"
+            ],
+            "pages": [
+              3
+            ],
+            "text": "Accepts applicants aged 18–63, so age 58 qualifies (brochure p. 3)",
+            "value": [
+              18,
+              63
+            ]
+          },
+          {
+            "field": "maturity_benefit",
+            "pages": [
+              3
+            ],
+            "text": "Pays a maturity benefit at the end of the term (brochure p. 3)",
+            "value": true
+          }
+        ],
+        "name": "MetLife Health Savings Plan",
+        "notes": [],
+        "policy_id": "MET-07",
+        "premium_basis": {
+          "annual_bdt": 48000.0,
+          "basis": "stated_minimum",
+          "detail": "stated minimum annual premium",
+          "text": "Brochure minimum premium: BDT 48,000 a year. Not a quote."
+        },
+        "product_page_url": "https://www.metlife.com.bd/solutions/health-and-protection/mhsp/",
+        "rank": 3,
+        "relative_strength": 0.1847,
+        "status": "unverified",
+        "type": "endowment",
+        "unknowns": [
+          "The maximum maturity age or minimum term is not stated: verify with insurer"
+        ],
+        "v1": 0.715202,
+        "variant_id": "MET-07-V1",
+        "variants_kept": [
+          "MET-07-V1"
+        ]
+      }
+    ],
+    "profile_flags": [
+      "you have dependents but did not choose protection; your protection need is 540,000 BDT"
+    ],
+    "query_sections_known": [
+      "## 1. Purpose and best suited for",
+      "## 2. Eligibility",
+      "## 3. Premium and payment",
+      "## 4. Coverage and death benefit",
+      "## 5. Savings, maturity and returns",
+      "## 7. Child education and retirement features",
+      "## 10. Conditions and limitations",
+      "## 11. Ideal customer profile"
+    ],
+    "relaxed_rules": [
+      "term"
+    ],
+    "schema": "phase5-result-v1",
+    "session_id": "3327451c-1d21-4249-9bc6-275e98503417",
+    "speculative": "none",
+    "speculative_detail": {},
+    "status": "ok",
+    "suggested_term": 5,
+    "swaps": [],
+    "timing_ms": {
+      "build": 1.84,
+      "embed": 423.0,
+      "filter": 1.56,
+      "hyde": 0.3,
+      "lexical": 0.01,
+      "save": 15.25,
+      "score": 1.1,
+      "total": 443.15,
+      "validate": 0.02
+    },
+    "unverified_count": 1,
+    "weights": {
+      "alpha": 0.5555555555555556,
+      "beta": 0.0,
+      "lexical_available": false,
+      "requested": {
+        "alpha": 0.5,
+        "beta": 0.1
+      },
+      "rescaled": true,
+      "source": "defaults",
+      "struct": 0.4444444444
+    }
+  }
+}

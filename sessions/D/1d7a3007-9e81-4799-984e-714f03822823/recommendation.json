@@ -1,0 +1,122 @@
+{
+  "candidates": [],
+  "catalogue_version": "e541a7ab2c1fba69a1ec7d06deebf44c9ce459ba4274b7527ce41d926040682e",
+  "created_at": "2026-12-09T08:17:24+00:00",
+  "data_as_of": "2026-12-02",
+  "device": "cpu",
+  "eligible_count": 0,
+  "embed_model": "BAAI/bge-m3",
+  "embed_revision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "fallbacks": [
+    "claim_metrics is empty in the bundle: using master/claim_metrics.csv until WORKER D rebuilds the bundle (python run.py bundle)",
+    "S_struct table missing from the doc: pass=1, relaxed fail=0, unknown and n/a left out",
+    "F1 decision pending: HYDE_MODE='llm' is the default, not a documented decision",
+    "no PHASE5_P95_TARGET_MS: latency is reported only (no PASS/FAIL gate)",
+    "lexical signal unavailable (ModuleNotFoundError: No module named 'FlagEmbedding'): beta=0, alpha rescaled to alpha/(1-beta)"
+  ],
+  "hyde_mode": "llm",
+  "hyde_path": null,
+  "hyde_reason": "no eligible policy: no HyDE text, no Gemini call, no embedding",
+  "lexical": {
+    "available": false,
+    "reason": "ModuleNotFoundError: No module named 'FlagEmbedding'"
+  },
+  "no_result": {
+    "reasons": [
+      {
+        "policies": 20,
+        "policy_ids": [],
+        "rule": "max_entry_age",
+        "text": "No policy in our catalogue accepts applicants older than 63 (you entered 75)."
+      },
+      {
+        "policies": 19,
+        "policy_ids": [
+          "FAR-01",
+          "FAR-02",
+          "FAR-03",
+          "FAR-04",
+          "FAR-05",
+          "FAR-06",
+          "MET-01",
+          "MET-02",
+          "MET-03",
+          "MET-04",
+          "MET-05",
+          "MET-06",
+          "MET-07",
+          "MET-08",
+          "NLI-01",
+          "NLI-02",
+          "NLI-03",
+          "NLI-05",
+          "NLI-06"
+        ],
+        "rule": "max_entry_age",
+        "text": "19 of 20 policies do not accept applicants of your age."
+      },
+      {
+        "policies": 13,
+        "policy_ids": [
+          "FAR-01",
+          "FAR-02",
+          "FAR-03",
+          "FAR-04",
+          "FAR-05",
+          "FAR-06",
+          "MET-05",
+          "MET-06",
+          "NLI-02",
+          "NLI-03",
+          "NLI-04",
+          "NLI-05",
+          "NLI-06"
+        ],
+        "rule": "maturity_at_min_term",
+        "text": "13 of 20 policies would run past their maximum maturity age at your age."
+      },
+      {
+        "policies": 3,
+        "policy_ids": [
+          "FAR-02",
+          "MET-02",
+          "NLI-01"
+        ],
+        "rule": "child_plan_needs_child",
+        "text": "3 of 20 policies are child plans that need a child aged 17 or younger."
+      }
+    ],
+    "suggestions": [
+      "If your age was entered by mistake, go back to step 1 and correct it.",
+      "Our catalogue only has plans for applicants up to age 63. Ask an insurer directly about plans for older applicants."
+    ]
+  },
+  "picks": [],
+  "profile_flags": [
+    "you have dependents but did not choose protection; your protection need is 36,000,000 BDT"
+  ],
+  "relaxed_rules": [],
+  "schema": "phase5-result-v1",
+  "session_id": "1d7a3007-9e81-4799-984e-714f03822823",
+  "speculative": "miss",
+  "speculative_detail": {
+    "reason": "job found no eligible policy",
+    "status": "miss"
+  },
+  "status": "no_result",
+  "suggested_term": 5,
+  "swaps": [],
+  "unverified_count": 0,
+  "weights": {
+    "alpha": 0.5555555555555556,
+    "beta": 0.0,
+    "lexical_available": false,
+    "requested": {
+      "alpha": 0.5,
+      "beta": 0.1
+    },
+    "rescaled": true,
+    "source": "bundle/weights.json",
+    "struct": 0.4444444444
+  }
+}

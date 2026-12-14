@@ -1,0 +1,30 @@
+{
+  "counts": {
+    "assigned": 5,
+    "embedded": 5,
+    "valid": 5
+  },
+  "created_at": "2026-12-03T11:09:51+00:00",
+  "embed_model": "BAAI/bge-m3",
+  "embed_revision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "grounding_status_counts": {
+    "pass": 4,
+    "pass_after_regen": 1
+  },
+  "ids": [
+    "FAR-04",
+    "MET-02",
+    "MET-06",
+    "MET-08",
+    "NLI-03"
+  ],
+  "llm_stats": {
+    "by_model": {},
+    "call_cap": 150
+  },
+  "models_used": [
+    "models/gemini-3.5-flash-lite"
+  ],
+  "profile": "final",
+  "worker": "D"
+}

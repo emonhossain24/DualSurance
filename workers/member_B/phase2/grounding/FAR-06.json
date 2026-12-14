@@ -1,0 +1,13 @@
+{
+  "created_at": "2026-12-03T08:12:59+00:00",
+  "facts_sha256": "536d69862ffbbadf53d679a6fff7d8baec43d92e3adbd2808de81c06efec79e8",
+  "final_unsupported": [],
+  "first_unsupported": [],
+  "model_grounding": "models/gemini-3.5-flash-lite",
+  "model_summary": "models/gemini-3.5-flash-lite",
+  "n_regens": 0,
+  "pdf": "fareast_term_assurance.pdf",
+  "policy_id": "FAR-06",
+  "status": "pass",
+  "summary_sha256": "f890be7a738399181446de08cba46e0a98cf349f9c30e84ec0e4d6d16eff27db"
+}

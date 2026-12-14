@@ -1,0 +1,203 @@
+policy_id,variant_id,rule,value,result,reason
+FAR-01,FAR-01-V1,verified,verification_status=verified,pass,meets verification_status = 'verified'
+FAR-01,FAR-01-V1,active,is_active=1,pass,meets is_active <> 0
+FAR-01,FAR-01-V1,min_entry_age,min_entry_age=NULL; age=75,unknown,"not stated (NULL), cannot check age >= min_entry_age"
+FAR-01,FAR-01-V1,max_entry_age,max_entry_age=55; age=75,fail,fails age <= max_entry_age
+FAR-01,FAR-01-V1,maturity_at_min_term,max_maturity_age=60; min_term_yrs=5; age=75,fail,fails age + min_term_yrs <= max_maturity_age
+FAR-01,FAR-01-V1,child_plan_needs_child,"policy_type=pension; children=[21, 25]",n/a,not applicable: child plan -> a child aged <= 17
+FAR-02,FAR-02-V1,verified,verification_status=verified,pass,meets verification_status = 'verified'
+FAR-02,FAR-02-V1,active,is_active=1,pass,meets is_active <> 0
+FAR-02,FAR-02-V1,min_entry_age,min_entry_age=20; age=75,pass,meets age >= min_entry_age
+FAR-02,FAR-02-V1,max_entry_age,max_entry_age=50; age=75,fail,fails age <= max_entry_age
+FAR-02,FAR-02-V1,maturity_at_min_term,max_maturity_age=65; min_term_yrs=10; age=75,fail,fails age + min_term_yrs <= max_maturity_age
+FAR-02,FAR-02-V1,child_plan_needs_child,"policy_type=child_education; children=[21, 25]",fail,fails child plan -> a child aged <= 17
+FAR-03,FAR-03-V1,verified,verification_status=verified,pass,meets verification_status = 'verified'
+FAR-03,FAR-03-V1,active,is_active=1,pass,meets is_active <> 0
+FAR-03,FAR-03-V1,min_entry_age,min_entry_age=NULL; age=75,unknown,"not stated (NULL), cannot check age >= min_entry_age"
+FAR-03,FAR-03-V1,max_entry_age,max_entry_age=55; age=75,fail,fails age <= max_entry_age
+FAR-03,FAR-03-V1,maturity_at_min_term,max_maturity_age=70; min_term_yrs=10; age=75,fail,fails age + min_term_yrs <= max_maturity_age
+FAR-03,FAR-03-V1,child_plan_needs_child,"policy_type=endowment; children=[21, 25]",n/a,not applicable: child plan -> a child aged <= 17
+FAR-04,FAR-04-V1,verified,verification_status=verified,pass,meets verification_status = 'verified'
+FAR-04,FAR-04-V1,active,is_active=1,pass,meets is_active <> 0
+FAR-04,FAR-04-V1,min_entry_age,min_entry_age=20; age=75,pass,meets age >= min_entry_age
+FAR-04,FAR-04-V1,max_entry_age,max_entry_age=60; age=75,fail,fails age <= max_entry_age
+FAR-04,FAR-04-V1,maturity_at_min_term,max_maturity_age=67; min_term_yrs=5; age=75,fail,fails age + min_term_yrs <= max_maturity_age
+FAR-04,FAR-04-V1,child_plan_needs_child,"policy_type=endowment; children=[21, 25]",n/a,not applicable: child plan -> a child aged <= 17
+FAR-05,FAR-05-V1,verified,verification_status=verified,pass,meets verification_status = 'verified'
+FAR-05,FAR-05-V1,active,is_active=1,pass,meets is_active <> 0
+FAR-05,FAR-05-V1,min_entry_age,min_entry_age=18; age=75,pass,meets age >= min_entry_age
+FAR-05,FAR-05-V1,max_entry_age,max_entry_age=50; age=75,fail,fails age <= max_entry_age
+FAR-05,FAR-05-V1,maturity_at_min_term,max_maturity_age=60; min_term_yrs=10; age=75,fail,fails age + min_term_yrs <= max_maturity_age
+FAR-05,FAR-05-V1,child_plan_needs_child,"policy_type=endowment; children=[21, 25]",n/a,not applicable: child plan -> a child aged <= 17
+FAR-06,FAR-06-V1,verified,verification_status=verified,pass,meets verification_status = 'verified'
+FAR-06,FAR-06-V1,active,is_active=1,pass,meets is_active <> 0
+FAR-06,FAR-06-V1,min_entry_age,min_entry_age=NULL; age=75,unknown,"not stated (NULL), cannot check age >= min_entry_age"
+FAR-06,FAR-06-V1,max_entry_age,max_entry_age=55; age=75,fail,fails age <= max_entry_age
+FAR-06,FAR-06-V1,maturity_at_min_term,max_maturity_age=70; min_term_yrs=12; age=75,fail,fails age + min_term_yrs <= max_maturity_age
+FAR-06,FAR-06-V1,child_plan_needs_child,"policy_type=money_back; children=[21, 25]",n/a,not applicable: child plan -> a child aged <= 17
+MET-01,MET-01-V1,verified,verification_status=verified,pass,meets verification_status = 'verified'
+MET-01,MET-01-V1,active,is_active=1,pass,meets is_active <> 0
+MET-01,MET-01-V1,min_entry_age,min_entry_age=18; age=75,pass,meets age >= min_entry_age
+MET-01,MET-01-V1,max_entry_age,max_entry_age=55; age=75,fail,fails age <= max_entry_age
+MET-01,MET-01-V1,maturity_at_min_term,max_maturity_age=100; min_term_yrs=10; age=75,pass,meets age + min_term_yrs <= max_maturity_age
+MET-01,MET-01-V1,child_plan_needs_child,"policy_type=pension; children=[21, 25]",n/a,not applicable: child plan -> a child aged <= 17
+MET-02,MET-02-V1,verified,verification_status=verified,pass,meets verification_status = 'verified'
+MET-02,MET-02-V1,active,is_active=1,pass,meets is_active <> 0
+MET-02,MET-02-V1,min_entry_age,min_entry_age=21; age=75,pass,meets age >= min_entry_age
+MET-02,MET-02-V1,max_entry_age,max_entry_age=55; age=75,fail,fails age <= max_entry_age
+MET-02,MET-02-V1,maturity_at_min_term,max_maturity_age=NULL; min_term_yrs=12; age=75,unknown,"not stated (NULL), cannot check age + min_term_yrs <= max_maturity_age"
+MET-02,MET-02-V1,child_plan_needs_child,"policy_type=child_education; children=[21, 25]",fail,fails child plan -> a child aged <= 17
+MET-03,MET-03-V1,verified,verification_status=verified,pass,meets verification_status = 'verified'
+MET-03,MET-03-V1,active,is_active=1,pass,meets is_active <> 0
+MET-03,MET-03-V1,min_entry_age,min_entry_age=18; age=75,pass,meets age >= min_entry_age
+MET-03,MET-03-V1,max_entry_age,max_entry_age=55; age=75,fail,fails age <= max_entry_age
+MET-03,MET-03-V1,maturity_at_min_term,max_maturity_age=NULL; min_term_yrs=10; age=75,unknown,"not stated (NULL), cannot check age + min_term_yrs <= max_maturity_age"
+MET-03,MET-03-V1,child_plan_needs_child,"policy_type=term; children=[21, 25]",n/a,not applicable: child plan -> a child aged <= 17
+MET-04,MET-04-V1,verified,verification_status=verified,pass,meets verification_status = 'verified'
+MET-04,MET-04-V1,active,is_active=1,pass,meets is_active <> 0
+MET-04,MET-04-V1,min_entry_age,min_entry_age=0; age=75,pass,meets age >= min_entry_age
+MET-04,MET-04-V1,max_entry_age,max_entry_age=55; age=75,fail,fails age <= max_entry_age
+MET-04,MET-04-V1,maturity_at_min_term,max_maturity_age=NULL; min_term_yrs=16; age=75,unknown,"not stated (NULL), cannot check age + min_term_yrs <= max_maturity_age"
+MET-04,MET-04-V1,child_plan_needs_child,"policy_type=endowment; children=[21, 25]",n/a,not applicable: child plan -> a child aged <= 17
+MET-04,MET-04-V2,verified,verification_status=verified,pass,meets verification_status = 'verified'
+MET-04,MET-04-V2,active,is_active=1,pass,meets is_active <> 0
+MET-04,MET-04-V2,min_entry_age,min_entry_age=0; age=75,pass,meets age >= min_entry_age
+MET-04,MET-04-V2,max_entry_age,max_entry_age=55; age=75,fail,fails age <= max_entry_age
+MET-04,MET-04-V2,maturity_at_min_term,max_maturity_age=NULL; min_term_yrs=10; age=75,unknown,"not stated (NULL), cannot check age + min_term_yrs <= max_maturity_age"
+MET-04,MET-04-V2,child_plan_needs_child,"policy_type=endowment; children=[21, 25]",n/a,not applicable: child plan -> a child aged <= 17
+MET-05,MET-05-V1,verified,verification_status=verified,pass,meets verification_status = 'verified'
+MET-05,MET-05-V1,active,is_active=1,pass,meets is_active <> 0
+MET-05,MET-05-V1,min_entry_age,min_entry_age=1; age=75,pass,meets age >= min_entry_age
+MET-05,MET-05-V1,max_entry_age,max_entry_age=59; age=75,fail,fails age <= max_entry_age
+MET-05,MET-05-V1,maturity_at_min_term,max_maturity_age=65; min_term_yrs=1; age=75,fail,fails age + min_term_yrs <= max_maturity_age
+MET-05,MET-05-V1,child_plan_needs_child,"policy_type=health_rider; children=[21, 25]",n/a,not applicable: child plan -> a child aged <= 17
+MET-06,MET-06-V1,verified,verification_status=verified,pass,meets verification_status = 'verified'
+MET-06,MET-06-V1,active,is_active=1,pass,meets is_active <> 0
+MET-06,MET-06-V1,min_entry_age,min_entry_age=18; age=75,pass,meets age >= min_entry_age
+MET-06,MET-06-V1,max_entry_age,max_entry_age=54; age=75,fail,fails age <= max_entry_age
+MET-06,MET-06-V1,maturity_at_min_term,max_maturity_age=74; min_term_yrs=7; age=75,fail,fails age + min_term_yrs <= max_maturity_age
+MET-06,MET-06-V1,child_plan_needs_child,"policy_type=endowment; children=[21, 25]",n/a,not applicable: child plan -> a child aged <= 17
+MET-06,MET-06-V2,verified,verification_status=verified,pass,meets verification_status = 'verified'
+MET-06,MET-06-V2,active,is_active=1,pass,meets is_active <> 0
+MET-06,MET-06-V2,min_entry_age,min_entry_age=18; age=75,pass,meets age >= min_entry_age
+MET-06,MET-06-V2,max_entry_age,max_entry_age=54; age=75,fail,fails age <= max_entry_age
+MET-06,MET-06-V2,maturity_at_min_term,max_maturity_age=74; min_term_yrs=7; age=75,fail,fails age + min_term_yrs <= max_maturity_age
+MET-06,MET-06-V2,child_plan_needs_child,"policy_type=endowment; children=[21, 25]",n/a,not applicable: child plan -> a child aged <= 17
+MET-06,MET-06-V3,verified,verification_status=verified,pass,meets verification_status = 'verified'
+MET-06,MET-06-V3,active,is_active=1,pass,meets is_active <> 0
+MET-06,MET-06-V3,min_entry_age,min_entry_age=18; age=75,pass,meets age >= min_entry_age
+MET-06,MET-06-V3,max_entry_age,max_entry_age=54; age=75,fail,fails age <= max_entry_age
+MET-06,MET-06-V3,maturity_at_min_term,max_maturity_age=74; min_term_yrs=7; age=75,fail,fails age + min_term_yrs <= max_maturity_age
+MET-06,MET-06-V3,child_plan_needs_child,"policy_type=endowment; children=[21, 25]",n/a,not applicable: child plan -> a child aged <= 17
+MET-06,MET-06-V4,verified,verification_status=verified,pass,meets verification_status = 'verified'
+MET-06,MET-06-V4,active,is_active=1,pass,meets is_active <> 0
+MET-06,MET-06-V4,min_entry_age,min_entry_age=18; age=75,pass,meets age >= min_entry_age
+MET-06,MET-06-V4,max_entry_age,max_entry_age=63; age=75,fail,fails age <= max_entry_age
+MET-06,MET-06-V4,maturity_at_min_term,max_maturity_age=83; min_term_yrs=7; age=75,pass,meets age + min_term_yrs <= max_maturity_age
+MET-06,MET-06-V4,child_plan_needs_child,"policy_type=endowment; children=[21, 25]",n/a,not applicable: child plan -> a child aged <= 17
+MET-07,MET-07-V1,verified,verification_status=verified,pass,meets verification_status = 'verified'
+MET-07,MET-07-V1,active,is_active=1,pass,meets is_active <> 0
+MET-07,MET-07-V1,min_entry_age,min_entry_age=18; age=75,pass,meets age >= min_entry_age
+MET-07,MET-07-V1,max_entry_age,max_entry_age=63; age=75,fail,fails age <= max_entry_age
+MET-07,MET-07-V1,maturity_at_min_term,max_maturity_age=NULL; min_term_yrs=7; age=75,unknown,"not stated (NULL), cannot check age + min_term_yrs <= max_maturity_age"
+MET-07,MET-07-V1,child_plan_needs_child,"policy_type=endowment; children=[21, 25]",n/a,not applicable: child plan -> a child aged <= 17
+MET-08,MET-08-V1,verified,verification_status=verified,pass,meets verification_status = 'verified'
+MET-08,MET-08-V1,active,is_active=1,pass,meets is_active <> 0
+MET-08,MET-08-V1,min_entry_age,min_entry_age=18; age=75,pass,meets age >= min_entry_age
+MET-08,MET-08-V1,max_entry_age,max_entry_age=54; age=75,fail,fails age <= max_entry_age
+MET-08,MET-08-V1,maturity_at_min_term,max_maturity_age=NULL; min_term_yrs=7; age=75,unknown,"not stated (NULL), cannot check age + min_term_yrs <= max_maturity_age"
+MET-08,MET-08-V1,child_plan_needs_child,"policy_type=endowment; children=[21, 25]",n/a,not applicable: child plan -> a child aged <= 17
+MET-08,MET-08-V2,verified,verification_status=verified,pass,meets verification_status = 'verified'
+MET-08,MET-08-V2,active,is_active=1,pass,meets is_active <> 0
+MET-08,MET-08-V2,min_entry_age,min_entry_age=18; age=75,pass,meets age >= min_entry_age
+MET-08,MET-08-V2,max_entry_age,max_entry_age=54; age=75,fail,fails age <= max_entry_age
+MET-08,MET-08-V2,maturity_at_min_term,max_maturity_age=NULL; min_term_yrs=7; age=75,unknown,"not stated (NULL), cannot check age + min_term_yrs <= max_maturity_age"
+MET-08,MET-08-V2,child_plan_needs_child,"policy_type=endowment; children=[21, 25]",n/a,not applicable: child plan -> a child aged <= 17
+MET-08,MET-08-V3,verified,verification_status=verified,pass,meets verification_status = 'verified'
+MET-08,MET-08-V3,active,is_active=1,pass,meets is_active <> 0
+MET-08,MET-08-V3,min_entry_age,min_entry_age=18; age=75,pass,meets age >= min_entry_age
+MET-08,MET-08-V3,max_entry_age,max_entry_age=54; age=75,fail,fails age <= max_entry_age
+MET-08,MET-08-V3,maturity_at_min_term,max_maturity_age=NULL; min_term_yrs=7; age=75,unknown,"not stated (NULL), cannot check age + min_term_yrs <= max_maturity_age"
+MET-08,MET-08-V3,child_plan_needs_child,"policy_type=endowment; children=[21, 25]",n/a,not applicable: child plan -> a child aged <= 17
+NLI-01,NLI-01-V1,verified,verification_status=verified,pass,meets verification_status = 'verified'
+NLI-01,NLI-01-V1,active,is_active=1,pass,meets is_active <> 0
+NLI-01,NLI-01-V1,min_entry_age,min_entry_age=21; age=75,pass,meets age >= min_entry_age
+NLI-01,NLI-01-V1,max_entry_age,max_entry_age=55; age=75,fail,fails age <= max_entry_age
+NLI-01,NLI-01-V1,maturity_at_min_term,max_maturity_age=NULL; min_term_yrs=10; age=75,unknown,"not stated (NULL), cannot check age + min_term_yrs <= max_maturity_age"
+NLI-01,NLI-01-V1,child_plan_needs_child,"policy_type=child_education; children=[21, 25]",fail,fails child plan -> a child aged <= 17
+NLI-02,NLI-02-V1,verified,verification_status=verified,pass,meets verification_status = 'verified'
+NLI-02,NLI-02-V1,active,is_active=1,pass,meets is_active <> 0
+NLI-02,NLI-02-V1,min_entry_age,min_entry_age=18; age=75,pass,meets age >= min_entry_age
+NLI-02,NLI-02-V1,max_entry_age,max_entry_age=60; age=75,fail,fails age <= max_entry_age
+NLI-02,NLI-02-V1,maturity_at_min_term,max_maturity_age=70; min_term_yrs=10; age=75,fail,fails age + min_term_yrs <= max_maturity_age
+NLI-02,NLI-02-V1,child_plan_needs_child,"policy_type=endowment; children=[21, 25]",n/a,not applicable: child plan -> a child aged <= 17
+NLI-03,NLI-03-V1,verified,verification_status=verified,pass,meets verification_status = 'verified'
+NLI-03,NLI-03-V1,active,is_active=1,pass,meets is_active <> 0
+NLI-03,NLI-03-V1,min_entry_age,min_entry_age=18; age=75,pass,meets age >= min_entry_age
+NLI-03,NLI-03-V1,max_entry_age,max_entry_age=55; age=75,fail,fails age <= max_entry_age
+NLI-03,NLI-03-V1,maturity_at_min_term,max_maturity_age=70; min_term_yrs=10; age=75,fail,fails age + min_term_yrs <= max_maturity_age
+NLI-03,NLI-03-V1,child_plan_needs_child,"policy_type=money_back; children=[21, 25]",n/a,not applicable: child plan -> a child aged <= 17
+NLI-04,NLI-04-V1,verified,verification_status=verified,pass,meets verification_status = 'verified'
+NLI-04,NLI-04-V1,active,is_active=1,pass,meets is_active <> 0
+NLI-04,NLI-04-V1,min_entry_age,min_entry_age=NULL; age=75,unknown,"not stated (NULL), cannot check age >= min_entry_age"
+NLI-04,NLI-04-V1,max_entry_age,max_entry_age=NULL; age=75,unknown,"not stated (NULL), cannot check age <= max_entry_age"
+NLI-04,NLI-04-V1,maturity_at_min_term,max_maturity_age=60; min_term_yrs=NULL; age=75,fail,fails age + min_term_yrs <= max_maturity_age
+NLI-04,NLI-04-V1,child_plan_needs_child,"policy_type=other; children=[21, 25]",n/a,not applicable: child plan -> a child aged <= 17
+NLI-05,NLI-05-V1,verified,verification_status=verified,pass,meets verification_status = 'verified'
+NLI-05,NLI-05-V1,active,is_active=1,pass,meets is_active <> 0
+NLI-05,NLI-05-V1,min_entry_age,min_entry_age=18; age=75,pass,meets age >= min_entry_age
+NLI-05,NLI-05-V1,max_entry_age,max_entry_age=56; age=75,fail,fails age <= max_entry_age
+NLI-05,NLI-05-V1,maturity_at_min_term,max_maturity_age=62; min_term_yrs=6; age=75,fail,fails age + min_term_yrs <= max_maturity_age
+NLI-05,NLI-05-V1,child_plan_needs_child,"policy_type=endowment; children=[21, 25]",n/a,not applicable: child plan -> a child aged <= 17
+NLI-06,NLI-06-V1,verified,verification_status=verified,pass,meets verification_status = 'verified'
+NLI-06,NLI-06-V1,active,is_active=1,pass,meets is_active <> 0
+NLI-06,NLI-06-V1,min_entry_age,min_entry_age=18; age=75,pass,meets age >= min_entry_age
+NLI-06,NLI-06-V1,max_entry_age,max_entry_age=55; age=75,fail,fails age <= max_entry_age
+NLI-06,NLI-06-V1,maturity_at_min_term,max_maturity_age=70; min_term_yrs=12; age=75,fail,fails age + min_term_yrs <= max_maturity_age
+NLI-06,NLI-06-V1,child_plan_needs_child,"policy_type=money_back; children=[21, 25]",n/a,not applicable: child plan -> a child aged <= 17
+FAR-01,FAR-01-V1,decision,,excluded,"fails ['max_entry_age', 'maturity_at_min_term']"
+FAR-02,FAR-02-V1,decision,,excluded,"fails ['max_entry_age', 'maturity_at_min_term', 'child_plan_needs_child']"
+FAR-03,FAR-03-V1,decision,,excluded,"fails ['max_entry_age', 'maturity_at_min_term']"
+FAR-04,FAR-04-V1,decision,,excluded,"fails ['max_entry_age', 'maturity_at_min_term']"
+FAR-05,FAR-05-V1,decision,,excluded,"fails ['max_entry_age', 'maturity_at_min_term']"
+FAR-06,FAR-06-V1,decision,,excluded,"fails ['max_entry_age', 'maturity_at_min_term']"
+MET-01,MET-01-V1,decision,,excluded,fails ['max_entry_age']
+MET-02,MET-02-V1,decision,,excluded,"fails ['max_entry_age', 'child_plan_needs_child']"
+MET-03,MET-03-V1,decision,,excluded,fails ['max_entry_age']
+MET-04,MET-04-V1,decision,,excluded,fails ['max_entry_age']
+MET-04,MET-04-V2,decision,,excluded,fails ['max_entry_age']
+MET-05,MET-05-V1,decision,,excluded,"fails ['max_entry_age', 'maturity_at_min_term']"
+MET-06,MET-06-V1,decision,,excluded,"fails ['max_entry_age', 'maturity_at_min_term']"
+MET-06,MET-06-V2,decision,,excluded,"fails ['max_entry_age', 'maturity_at_min_term']"
+MET-06,MET-06-V3,decision,,excluded,"fails ['max_entry_age', 'maturity_at_min_term']"
+MET-06,MET-06-V4,decision,,excluded,fails ['max_entry_age']
+MET-07,MET-07-V1,decision,,excluded,fails ['max_entry_age']
+MET-08,MET-08-V1,decision,,excluded,fails ['max_entry_age']
+MET-08,MET-08-V2,decision,,excluded,fails ['max_entry_age']
+MET-08,MET-08-V3,decision,,excluded,fails ['max_entry_age']
+NLI-01,NLI-01-V1,decision,,excluded,"fails ['max_entry_age', 'child_plan_needs_child']"
+NLI-02,NLI-02-V1,decision,,excluded,"fails ['max_entry_age', 'maturity_at_min_term']"
+NLI-03,NLI-03-V1,decision,,excluded,"fails ['max_entry_age', 'maturity_at_min_term']"
+NLI-04,NLI-04-V1,decision,,excluded,fails ['maturity_at_min_term']
+NLI-05,NLI-05-V1,decision,,excluded,"fails ['max_entry_age', 'maturity_at_min_term']"
+NLI-06,NLI-06-V1,decision,,excluded,"fails ['max_entry_age', 'maturity_at_min_term']"
+FAR-01,,policy_decision,,excluded,no variant kept
+FAR-02,,policy_decision,,excluded,no variant kept
+FAR-03,,policy_decision,,excluded,no variant kept
+FAR-04,,policy_decision,,excluded,no variant kept
+FAR-05,,policy_decision,,excluded,no variant kept
+FAR-06,,policy_decision,,excluded,no variant kept
+MET-01,,policy_decision,,excluded,no variant kept
+MET-02,,policy_decision,,excluded,no variant kept
+MET-03,,policy_decision,,excluded,no variant kept
+MET-04,,policy_decision,,excluded,no variant kept
+MET-05,,policy_decision,,excluded,no variant kept
+MET-06,,policy_decision,,excluded,no variant kept
+MET-07,,policy_decision,,excluded,no variant kept
+MET-08,,policy_decision,,excluded,no variant kept
+NLI-01,,policy_decision,,excluded,no variant kept
+NLI-02,,policy_decision,,excluded,no variant kept
+NLI-03,,policy_decision,,excluded,no variant kept
+NLI-04,,policy_decision,,excluded,no variant kept
+NLI-05,,policy_decision,,excluded,no variant kept
+NLI-06,,policy_decision,,excluded,no variant kept

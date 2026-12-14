@@ -1,0 +1,343 @@
+{
+  "catalogue_version": "e541a7ab2c1fba69a1ec7d06deebf44c9ce459ba4274b7527ce41d926040682e",
+  "created_at": "2026-12-03T19:24:06+00:00",
+  "fuzz": {
+    "kept_mean": 6.84,
+    "n_problems": 0,
+    "problems": [],
+    "profiles": 500,
+    "relaxation_rate": 0.418,
+    "seed": 42,
+    "zero_result_rate": 0.208
+  },
+  "latency_ms": {
+    "db_load_ms": 729.2,
+    "max": 14.287,
+    "p50": 2.255,
+    "p95": 5.808,
+    "runs": 240,
+    "target": 50.0
+  },
+  "method": "Symmetric Need-Product Filtering (SNPF)",
+  "null_policy_ids": {
+    "is_islamic": [
+      "FAR-01",
+      "FAR-02",
+      "FAR-03",
+      "FAR-04",
+      "FAR-05",
+      "FAR-06",
+      "MET-01",
+      "MET-02",
+      "MET-03",
+      "MET-04",
+      "MET-05",
+      "MET-06",
+      "MET-07",
+      "NLI-01",
+      "NLI-02",
+      "NLI-03",
+      "NLI-04",
+      "NLI-05"
+    ],
+    "max_entry_age": [
+      "NLI-04"
+    ],
+    "max_maturity_age": [
+      "MET-02",
+      "MET-03",
+      "MET-04",
+      "MET-07",
+      "MET-08",
+      "NLI-01"
+    ],
+    "max_sum_assured_bdt": [
+      "FAR-01",
+      "FAR-02",
+      "FAR-03",
+      "FAR-04",
+      "FAR-06",
+      "MET-01",
+      "MET-02",
+      "MET-04",
+      "MET-05",
+      "MET-06",
+      "MET-07",
+      "MET-08",
+      "NLI-01",
+      "NLI-02",
+      "NLI-03",
+      "NLI-05",
+      "NLI-06"
+    ],
+    "min_entry_age": [
+      "FAR-01",
+      "FAR-03",
+      "FAR-06",
+      "NLI-04"
+    ],
+    "min_term_yrs": [
+      "NLI-04"
+    ],
+    "payment_modes": [
+      "NLI-04"
+    ],
+    "policy_type": []
+  },
+  "premium_unknown_at_age30": [
+    "FAR-04",
+    "FAR-05",
+    "MET-01",
+    "MET-02",
+    "MET-04",
+    "MET-05",
+    "NLI-01",
+    "NLI-02",
+    "NLI-03",
+    "NLI-04",
+    "NLI-05",
+    "NLI-06"
+  ],
+  "problems": [],
+  "profile": "final",
+  "session_roundtrip": true,
+  "status": "PASS",
+  "tests": [
+    {
+      "age": 24,
+      "eligible": [
+        "MET-06",
+        "FAR-04",
+        "MET-01",
+        "NLI-02",
+        "NLI-03"
+      ],
+      "mandatory_pass": 17,
+      "mandatory_violations": 0,
+      "note": "",
+      "problems": [],
+      "protection_need_bdt": 0,
+      "purposes": [
+        "protection",
+        "savings"
+      ],
+      "relaxed": [],
+      "result": "PASS",
+      "suggested_term": 10,
+      "test": "young single",
+      "unverified": [
+        "FAR-01",
+        "FAR-03",
+        "MET-03",
+        "MET-08",
+        "MET-04"
+      ]
+    },
+    {
+      "age": 36,
+      "eligible": [
+        "FAR-02",
+        "MET-06",
+        "MET-01"
+      ],
+      "mandatory_pass": 20,
+      "mandatory_violations": 0,
+      "note": "",
+      "problems": [],
+      "protection_need_bdt": 12400000,
+      "purposes": [
+        "education",
+        "protection"
+      ],
+      "relaxed": [],
+      "result": "PASS",
+      "suggested_term": 13,
+      "test": "parent of 2",
+      "unverified": [
+        "MET-02",
+        "NLI-01",
+        "FAR-01",
+        "FAR-03",
+        "MET-07",
+        "MET-04"
+      ]
+    },
+    {
+      "age": 58,
+      "eligible": [
+        "FAR-04",
+        "MET-06",
+        "NLI-02"
+      ],
+      "mandatory_pass": 6,
+      "mandatory_violations": 0,
+      "note": "",
+      "problems": [],
+      "protection_need_bdt": 540000,
+      "purposes": [
+        "retirement",
+        "savings"
+      ],
+      "relaxed": [
+        "term"
+      ],
+      "result": "PASS",
+      "suggested_term": 5,
+      "test": "age 58",
+      "unverified": [
+        "MET-07"
+      ]
+    },
+    {
+      "age": 66,
+      "eligible": [],
+      "mandatory_pass": 0,
+      "mandatory_violations": 0,
+      "note": "",
+      "problems": [],
+      "protection_need_bdt": 120000,
+      "purposes": [
+        "savings",
+        "health"
+      ],
+      "relaxed": [],
+      "result": "PASS",
+      "suggested_term": 5,
+      "test": "age 66 (expect 0)",
+      "unverified": []
+    },
+    {
+      "age": 42,
+      "eligible": [
+        "MET-06",
+        "MET-01",
+        "NLI-02",
+        "FAR-02",
+        "FAR-04",
+        "NLI-03",
+        "NLI-05"
+      ],
+      "mandatory_pass": 20,
+      "mandatory_violations": 0,
+      "note": "",
+      "problems": [],
+      "protection_need_bdt": 4830000,
+      "purposes": [
+        "health",
+        "protection"
+      ],
+      "relaxed": [],
+      "result": "PASS",
+      "suggested_term": 10,
+      "test": "health-interested",
+      "unverified": [
+        "MET-07",
+        "MET-08",
+        "MET-04",
+        "FAR-01",
+        "FAR-03",
+        "NLI-01"
+      ]
+    },
+    {
+      "age": 30,
+      "eligible": [
+        "FAR-04",
+        "FAR-05",
+        "MET-01",
+        "NLI-02",
+        "NLI-03",
+        "NLI-05"
+      ],
+      "mandatory_pass": 17,
+      "mandatory_violations": 0,
+      "note": "monthly budget 85 BDT (= 1020/yr) < lowest known premium 1,026/yr",
+      "problems": [],
+      "protection_need_bdt": 0,
+      "purposes": [
+        "protection",
+        "savings"
+      ],
+      "relaxed": [],
+      "result": "PASS",
+      "suggested_term": 10,
+      "test": "budget below all premiums",
+      "unverified": [
+        "MET-04"
+      ]
+    },
+    {
+      "age": 28,
+      "eligible": [
+        "MET-06",
+        "FAR-05",
+        "MET-01",
+        "NLI-02",
+        "NLI-03",
+        "NLI-05",
+        "NLI-06",
+        "FAR-04",
+        "MET-05"
+      ],
+      "mandatory_pass": 17,
+      "mandatory_violations": 0,
+      "note": "",
+      "problems": [],
+      "protection_need_bdt": 7800000,
+      "purposes": [
+        "education"
+      ],
+      "relaxed": [
+        "term",
+        "budget",
+        "purpose"
+      ],
+      "result": "PASS",
+      "suggested_term": 15,
+      "test": "extra: no child, education",
+      "unverified": [
+        "FAR-01",
+        "FAR-03",
+        "FAR-06",
+        "MET-03",
+        "MET-04",
+        "MET-08",
+        "NLI-04",
+        "MET-07"
+      ]
+    },
+    {
+      "age": 33,
+      "eligible": [
+        "FAR-02",
+        "MET-06",
+        "MET-01",
+        "NLI-02",
+        "NLI-03"
+      ],
+      "mandatory_pass": 20,
+      "mandatory_violations": 0,
+      "note": "",
+      "problems": [],
+      "protection_need_bdt": 4920000,
+      "purposes": [
+        "protection",
+        "savings"
+      ],
+      "relaxed": [],
+      "result": "PASS",
+      "suggested_term": 20,
+      "test": "extra: Islamic only",
+      "unverified": [
+        "FAR-01",
+        "FAR-03",
+        "FAR-06",
+        "MET-07",
+        "MET-02",
+        "MET-04",
+        "NLI-01"
+      ]
+    }
+  ],
+  "worker": "D"
+}

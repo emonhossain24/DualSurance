@@ -1,0 +1,963 @@
+{
+  "candidates": [
+    {
+      "S_lex": null,
+      "S_sem": 0.577042,
+      "S_struct": 1.0,
+      "company": "FAR",
+      "cosine": 0.826309,
+      "final": 0.765023,
+      "fit_score": 0.9478,
+      "flags": [
+        "lexical=unavailable"
+      ],
+      "lex_raw": null,
+      "policy_id": "FAR-02",
+      "relative_strength": 0.8943,
+      "sem_sections": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        10,
+        11
+      ],
+      "soft_passed": 3,
+      "status": "eligible",
+      "struct_components": {
+        "affordability": {
+          "result": "pass",
+          "rule": "budget",
+          "score": 1.0
+        },
+        "payment_mode": {
+          "result": "n/a",
+          "rule": "payment_mode",
+          "score": null
+        },
+        "purpose": {
+          "result": "pass",
+          "rule": "purpose",
+          "score": 1.0
+        },
+        "sum_assured": {
+          "result": "unknown",
+          "rule": "cover_capacity",
+          "score": null
+        },
+        "term": {
+          "result": "pass",
+          "rule": "term",
+          "score": 1.0
+        }
+      },
+      "v1": 0.886309,
+      "variant_id": "FAR-02-V1"
+    },
+    {
+      "S_lex": null,
+      "S_sem": 0.588363,
+      "S_struct": 1.0,
+      "company": "MET",
+      "cosine": 0.69905,
+      "final": 0.771313,
+      "fit_score": 0.6493,
+      "flags": [
+        "lexical=unavailable"
+      ],
+      "lex_raw": null,
+      "policy_id": "MET-06",
+      "relative_strength": 1.0,
+      "sem_sections": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        8,
+        10,
+        11
+      ],
+      "soft_passed": 3,
+      "status": "eligible",
+      "struct_components": {
+        "affordability": {
+          "result": "pass",
+          "rule": "budget",
+          "score": 1.0
+        },
+        "payment_mode": {
+          "result": "n/a",
+          "rule": "payment_mode",
+          "score": null
+        },
+        "purpose": {
+          "result": "pass",
+          "rule": "purpose",
+          "score": 1.0
+        },
+        "sum_assured": {
+          "result": "unknown",
+          "rule": "cover_capacity",
+          "score": null
+        },
+        "term": {
+          "result": "pass",
+          "rule": "term",
+          "score": 1.0
+        }
+      },
+      "v1": 0.75905,
+      "variant_id": "MET-06-V1"
+    },
+    {
+      "S_lex": null,
+      "S_sem": 0.56215,
+      "S_struct": 1.0,
+      "company": "MET",
+      "cosine": 0.7027,
+      "final": 0.75675,
+      "fit_score": 0.5,
+      "flags": [
+        "lexical=unavailable"
+      ],
+      "lex_raw": null,
+      "policy_id": "MET-01",
+      "relative_strength": 0.7553,
+      "sem_sections": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        10,
+        11
+      ],
+      "soft_passed": 2,
+      "status": "eligible",
+      "struct_components": {
+        "affordability": {
+          "result": "unknown",
+          "rule": "budget",
+          "score": null
+        },
+        "payment_mode": {
+          "result": "n/a",
+          "rule": "payment_mode",
+          "score": null
+        },
+        "purpose": {
+          "result": "pass",
+          "rule": "purpose",
+          "score": 1.0
+        },
+        "sum_assured": {
+          "result": "unknown",
+          "rule": "cover_capacity",
+          "score": null
+        },
+        "term": {
+          "result": "pass",
+          "rule": "term",
+          "score": 1.0
+        }
+      },
+      "v1": 0.7427,
+      "variant_id": "MET-01-V1"
+    },
+    {
+      "S_lex": null,
+      "S_sem": 0.573887,
+      "S_struct": 1.0,
+      "company": "MET",
+      "cosine": 0.825664,
+      "final": 0.713271,
+      "fit_score": 0.7985,
+      "flags": [
+        "lexical=unavailable"
+      ],
+      "lex_raw": null,
+      "policy_id": "MET-02",
+      "relative_strength": 0.0249,
+      "sem_sections": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        10,
+        11
+      ],
+      "soft_passed": 2,
+      "status": "unverified",
+      "struct_components": {
+        "affordability": {
+          "result": "unknown",
+          "rule": "budget",
+          "score": null
+        },
+        "payment_mode": {
+          "result": "n/a",
+          "rule": "payment_mode",
+          "score": null
+        },
+        "purpose": {
+          "result": "pass",
+          "rule": "purpose",
+          "score": 1.0
+        },
+        "sum_assured": {
+          "result": "unknown",
+          "rule": "cover_capacity",
+          "score": null
+        },
+        "term": {
+          "result": "pass",
+          "rule": "term",
+          "score": 1.0
+        }
+      },
+      "v1": 0.815664,
+      "variant_id": "MET-02-V1"
+    },
+    {
+      "S_lex": null,
+      "S_sem": 0.597508,
+      "S_struct": 1.0,
+      "company": "NLI",
+      "cosine": 0.822289,
+      "final": 0.726393,
+      "fit_score": 0.7985,
+      "flags": [
+        "lexical=unavailable"
+      ],
+      "lex_raw": null,
+      "policy_id": "NLI-01",
+      "relative_strength": 0.2453,
+      "sem_sections": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        10,
+        11
+      ],
+      "soft_passed": 2,
+      "status": "unverified",
+      "struct_components": {
+        "affordability": {
+          "result": "unknown",
+          "rule": "budget",
+          "score": null
+        },
+        "payment_mode": {
+          "result": "n/a",
+          "rule": "payment_mode",
+          "score": null
+        },
+        "purpose": {
+          "result": "pass",
+          "rule": "purpose",
+          "score": 1.0
+        },
+        "sum_assured": {
+          "result": "unknown",
+          "rule": "cover_capacity",
+          "score": null
+        },
+        "term": {
+          "result": "pass",
+          "rule": "term",
+          "score": 1.0
+        }
+      },
+      "v1": 0.812289,
+      "variant_id": "NLI-01-V1"
+    },
+    {
+      "S_lex": null,
+      "S_sem": 0.597532,
+      "S_struct": 1.0,
+      "company": "FAR",
+      "cosine": 0.788999,
+      "final": 0.726407,
+      "fit_score": 0.6493,
+      "flags": [
+        "lexical=unavailable"
+      ],
+      "lex_raw": null,
+      "policy_id": "FAR-01",
+      "relative_strength": 0.2456,
+      "sem_sections": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        11
+      ],
+      "soft_passed": 3,
+      "status": "unverified",
+      "struct_components": {
+        "affordability": {
+          "result": "pass",
+          "rule": "budget",
+          "score": 1.0
+        },
+        "payment_mode": {
+          "result": "n/a",
+          "rule": "payment_mode",
+          "score": null
+        },
+        "purpose": {
+          "result": "pass",
+          "rule": "purpose",
+          "score": 1.0
+        },
+        "sum_assured": {
+          "result": "unknown",
+          "rule": "cover_capacity",
+          "score": null
+        },
+        "term": {
+          "result": "pass",
+          "rule": "term",
+          "score": 1.0
+        }
+      },
+      "v1": 0.798999,
+      "variant_id": "FAR-01-V1"
+    },
+    {
+      "S_lex": null,
+      "S_sem": 0.588623,
+      "S_struct": 1.0,
+      "company": "FAR",
+      "cosine": 0.787072,
+      "final": 0.721457,
+      "fit_score": 0.6493,
+      "flags": [
+        "lexical=unavailable"
+      ],
+      "lex_raw": null,
+      "policy_id": "FAR-03",
+      "relative_strength": 0.1624,
+      "sem_sections": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        8,
+        10,
+        11
+      ],
+      "soft_passed": 3,
+      "status": "unverified",
+      "struct_components": {
+        "affordability": {
+          "result": "pass",
+          "rule": "budget",
+          "score": 1.0
+        },
+        "payment_mode": {
+          "result": "n/a",
+          "rule": "payment_mode",
+          "score": null
+        },
+        "purpose": {
+          "result": "pass",
+          "rule": "purpose",
+          "score": 1.0
+        },
+        "sum_assured": {
+          "result": "unknown",
+          "rule": "cover_capacity",
+          "score": null
+        },
+        "term": {
+          "result": "pass",
+          "rule": "term",
+          "score": 1.0
+        }
+      },
+      "v1": 0.797072,
+      "variant_id": "FAR-03-V1"
+    },
+    {
+      "S_lex": null,
+      "S_sem": 0.59629,
+      "S_struct": 1.0,
+      "company": "MET",
+      "cosine": 0.699046,
+      "final": 0.725717,
+      "fit_score": 0.6493,
+      "flags": [
+        "lexical=unavailable"
+      ],
+      "lex_raw": null,
+      "policy_id": "MET-07",
+      "relative_strength": 0.234,
+      "sem_sections": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        8,
+        10,
+        11
+      ],
+      "soft_passed": 3,
+      "status": "unverified",
+      "struct_components": {
+        "affordability": {
+          "result": "pass",
+          "rule": "budget",
+          "score": 1.0
+        },
+        "payment_mode": {
+          "result": "n/a",
+          "rule": "payment_mode",
+          "score": null
+        },
+        "purpose": {
+          "result": "pass",
+          "rule": "purpose",
+          "score": 1.0
+        },
+        "sum_assured": {
+          "result": "unknown",
+          "rule": "cover_capacity",
+          "score": null
+        },
+        "term": {
+          "result": "pass",
+          "rule": "term",
+          "score": 1.0
+        }
+      },
+      "v1": 0.709046,
+      "variant_id": "MET-07-V1"
+    },
+    {
+      "S_lex": null,
+      "S_sem": 0.571222,
+      "S_struct": 1.0,
+      "company": "MET",
+      "cosine": 0.70825,
+      "final": 0.71179,
+      "fit_score": 0.5,
+      "flags": [
+        "lexical=unavailable"
+      ],
+      "lex_raw": null,
+      "policy_id": "MET-04",
+      "relative_strength": 0.0,
+      "sem_sections": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        8,
+        10,
+        11
+      ],
+      "soft_passed": 2,
+      "status": "unverified",
+      "struct_components": {
+        "affordability": {
+          "result": "unknown",
+          "rule": "budget",
+          "score": null
+        },
+        "payment_mode": {
+          "result": "n/a",
+          "rule": "payment_mode",
+          "score": null
+        },
+        "purpose": {
+          "result": "pass",
+          "rule": "purpose",
+          "score": 1.0
+        },
+        "sum_assured": {
+          "result": "unknown",
+          "rule": "cover_capacity",
+          "score": null
+        },
+        "term": {
+          "result": "pass",
+          "rule": "term",
+          "score": 1.0
+        }
+      },
+      "v1": 0.69825,
+      "variant_id": "MET-04-V2"
+    }
+  ],
+  "catalogue_version": "e541a7ab2c1fba69a1ec7d06deebf44c9ce459ba4274b7527ce41d926040682e",
+  "created_at": "2026-12-05T17:13:50+00:00",
+  "data_as_of": "2026-12-02",
+  "device": "cuda",
+  "diversity_check": [],
+  "eligible_count": 3,
+  "embed_model": "BAAI/bge-m3",
+  "embed_revision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "fallbacks": [
+    "no insurer product-page URL for ['MET-02', 'MET-03', 'MET-04', 'MET-05', 'MET-06', 'MET-07', 'NLI-01', 'NLI-02', 'NLI-03', 'NLI-04', 'NLI-06']: 'Official page' shows 'not available'",
+    "bundle/weights.json not found: weights alpha=0.5, beta=0.1 (defaults)",
+    "doc 7.5 section-weights table missing: S_sem uses equal weights over the known sections",
+    "S_struct table missing from the doc: pass=1, relaxed fail=0, unknown and n/a left out",
+    "F1 decision pending: HYDE_MODE='llm' is the default, not a documented decision",
+    "no PHASE5_P95_TARGET_MS: latency is reported only (no PASS/FAIL gate)",
+    "lexical signal unavailable (ModuleNotFoundError: No module named 'transformers.modeling_attn_mask_utils'): beta=0, alpha rescaled to alpha/(1-beta)"
+  ],
+  "hyde_body_sha256": "7667d17f9af5a676385532c91fc8e04388ce6f9ffcb1d4955aca06063c3aef75",
+  "hyde_key": "0e44c3746d6a5bc78e68e61694a5ab844250d5af144eebb8676c000c75aa1a24",
+  "hyde_mode": "template",
+  "hyde_path": "template",
+  "hyde_problems": [],
+  "hyde_reason": "forced template",
+  "hyde_text": "Policy name: Ideal policy for visitor\nCompany: Any\nPolicy type: Child education plan\n\n## 1. Purpose and best suited for\nThe visitor needs a child education plan that serves these goals: education and protection. The main need is financial protection of about 12,400,000 BDT for the family.\n\n## 2. Eligibility\nThe policy must accept a 36-year-old applicant. The visitor would be 49 years old at the end of the term.\n\n## 3. Premium and payment\nThe visitor can pay about 6,000 BDT per month (72,000 BDT per year).\n\n## 4. Coverage and death benefit\nThe visitor needs a death benefit of about 12,400,000 BDT to support 3 dependents. The visitor already has life cover of 500,000 BDT. The cover should also repay loans of 300,000 BDT.\n\n## 5. Savings, maturity and returns\nThe visitor wants the policy to build savings and pay a maturity benefit after about 13 years.\n\n## 6. Health and critical illness coverage\nNot specified by the visitor.\n\n## 7. Child education and retirement features\nThe visitor wants to fund children's education for children aged 5 and 9, needing about 1,500,000 BDT in 13 years.\n\n## 8. Riders and extra benefits\nA premium waiver on the payor's death would protect the children's plan.\n\n## 9. Exclusions\nNot specified by the visitor.\n\n## 10. Conditions and limitations\nThe visitor needs a policy term of about 13 years.\n\n## 11. Ideal customer profile\nThe visitor is a 36-year-old person with 3 dependents. The visitor's goals are education and protection on a budget of about 6,000 BDT per month.\n",
+  "lexical": {
+    "available": false,
+    "reason": "ModuleNotFoundError: No module named 'transformers.modeling_attn_mask_utils'"
+  },
+  "picks": [
+    {
+      "S_lex": null,
+      "S_sem": 0.588363,
+      "S_struct": 1.0,
+      "badges": [],
+      "brochure_url": "/gradio_api/file=/content/drive/MyDrive/DualSurance/policies/metlife/metlife_mdps.pdf",
+      "claim_badge": {
+        "available": false,
+        "text": "Claim ratio: not available"
+      },
+      "company": "MetLife Bangladesh",
+      "company_code": "MET",
+      "compare": {
+        "death_benefit": {
+          "text": "প্লাটিনাম, গোল্ড এবং সিলভার প্ল্যানের ক্ষেত্রে কোন কারনে বীমাকৃত ব্যক্তির স্বাভাবিক মৃত্যু হলে, ফেস অ্যামাউন্টের সম্পূর্ণ অংশ প্রদান করা হবে। ফেস অ্যামাউন্ট হচ্ছে আপনার বেসিক প্ল্যানের বার্ষিক প্রিমিয়াম এবং বীমার মেয়াদের গুণফল। (If nothing is due, the higher of account value or face amount is paid at death.)",
+          "website": false
+        },
+        "education_benefit": {
+          "text": null,
+          "website": false
+        },
+        "entry_age": {
+          "text": "18–54",
+          "website": false
+        },
+        "health_cover": {
+          "text": "Yes: health, critical illness, hospital",
+          "website": false
+        },
+        "key_exclusion": {
+          "text": null,
+          "website": false
+        },
+        "maturity_benefit": {
+          "text": "পলিসির মেয়াদ শেষে মেয়াদপূর্তি মূল্য হবে অ্যাকাউন্ট ভ্যালুর ১০০% এর সমান তবে কোম্পানির কাছে কোন দায় থাকলে তা অ্যাকাউন্ট ভ্যালু থেকে বাদ দেওয়া হবে।",
+          "website": false
+        },
+        "payment_modes": {
+          "text": "yearly, half-yearly, quarterly, monthly",
+          "website": false
+        },
+        "term": {
+          "text": "7–20 years",
+          "website": false
+        }
+      },
+      "cosine": 0.69905,
+      "exclusions": {
+        "items": [
+          {
+            "field": "waiting_period_months",
+            "pages": [
+              5
+            ],
+            "text": "Waiting period of 6 months before some benefits apply",
+            "website": false
+          }
+        ],
+        "text": null
+      },
+      "final": 0.771313,
+      "fit_score": 0.6493,
+      "flags": [
+        "lexical=unavailable"
+      ],
+      "match_reasons": [
+        {
+          "field": [
+            "min_entry_age",
+            "max_entry_age"
+          ],
+          "pages": [
+            4
+          ],
+          "text": "Accepts applicants aged 18–54, so age 36 qualifies (brochure p. 4)",
+          "value": [
+            18,
+            54
+          ]
+        },
+        {
+          "field": "death_benefit",
+          "pages": [
+            2
+          ],
+          "text": "Pays a death benefit to your nominee (brochure p. 2)",
+          "value": true
+        },
+        {
+          "field": [
+            "min_term_yrs",
+            "max_term_yrs"
+          ],
+          "pages": [
+            5
+          ],
+          "text": "Offers terms of 7–20 years, which covers the 13-year term we suggest (brochure p. 5)",
+          "value": [
+            7,
+            20
+          ]
+        }
+      ],
+      "name": "MetLife Depositors Protection Scheme - Platinum Plan",
+      "notes": [],
+      "policy_id": "MET-06",
+      "premium_basis": {
+        "annual_bdt": 60000.0,
+        "basis": "stated_minimum",
+        "detail": "stated minimum annual premium",
+        "text": "Brochure minimum premium: BDT 60,000 a year. Not a quote."
+      },
+      "product_page_url": null,
+      "rank": 1,
+      "relative_strength": 1.0,
+      "status": "eligible",
+      "type": "endowment",
+      "unknowns": [
+        "The maximum sum assured is not stated: verify with insurer"
+      ],
+      "v1": 0.75905,
+      "variant_id": "MET-06-V1",
+      "variants_kept": [
+        "MET-06-V1",
+        "MET-06-V2",
+        "MET-06-V3",
+        "MET-06-V4"
+      ]
+    },
+    {
+      "S_lex": null,
+      "S_sem": 0.577042,
+      "S_struct": 1.0,
+      "badges": [],
+      "brochure_url": "/gradio_api/file=/content/drive/MyDrive/DualSurance/policies/fareast/fareast_child_protection_plan.pdf",
+      "claim_badge": {
+        "available": false,
+        "text": "Claim ratio: not available"
+      },
+      "company": "Fareast Islami Life Insurance Company Limited",
+      "company_code": "FAR",
+      "compare": {
+        "death_benefit": {
+          "text": "In case of death of Payor: 10% of Sum Assured will be paid per year in advance to beneficiary child as stipend. End of the term Sum Assured with accrued bonuses will be paid to the child. In case of death of Beneficiary child: Incremental benefit at the rate of 10% per annum will be paid on annual basis to the payor for 10 years. In case of death both: Stipend payment will be ceased immediately. Sum Assured with accrued bonuses will be paid after maturity date to nominee(s).",
+          "website": false
+        },
+        "education_benefit": {
+          "text": "Yes",
+          "website": false
+        },
+        "entry_age": {
+          "text": "20–50",
+          "website": false
+        },
+        "health_cover": {
+          "text": null,
+          "website": false
+        },
+        "key_exclusion": {
+          "text": null,
+          "website": false
+        },
+        "maturity_benefit": {
+          "text": "On the survival of the payor & child till the end of the term full Sum Assured with accrued bonuses will be paid to the child.",
+          "website": false
+        },
+        "payment_modes": {
+          "text": "yearly",
+          "website": false
+        },
+        "term": {
+          "text": "10–24 years",
+          "website": false
+        }
+      },
+      "cosine": 0.826309,
+      "exclusions": {
+        "items": [],
+        "text": "Exclusions not stated in the brochure: ask the insurer."
+      },
+      "final": 0.765023,
+      "fit_score": 0.9478,
+      "flags": [
+        "lexical=unavailable"
+      ],
+      "match_reasons": [
+        {
+          "field": [
+            "min_entry_age",
+            "max_entry_age"
+          ],
+          "pages": [
+            1
+          ],
+          "text": "Accepts applicants aged 20–50, so age 36 qualifies (brochure p. 1)",
+          "value": [
+            20,
+            50
+          ]
+        },
+        {
+          "field": "has_child_education",
+          "pages": [
+            2
+          ],
+          "text": "Includes a child education benefit (brochure p. 2)",
+          "value": 1
+        },
+        {
+          "field": "death_benefit",
+          "pages": [
+            2
+          ],
+          "text": "Pays a death benefit to your nominee (brochure p. 2)",
+          "value": true
+        }
+      ],
+      "name": "Child Protection Plan",
+      "notes": [],
+      "policy_id": "FAR-02",
+      "premium_basis": {
+        "annual_bdt": 1542.0,
+        "basis": "stated_minimum",
+        "detail": "stated minimum annual premium",
+        "text": "Brochure minimum premium: BDT 1,542 a year. Not a quote."
+      },
+      "product_page_url": "https://www.fareastislamilife.com/products/product-single/43",
+      "rank": 2,
+      "relative_strength": 0.8943,
+      "status": "eligible",
+      "type": "child education",
+      "unknowns": [
+        "The maximum sum assured is not stated: verify with insurer"
+      ],
+      "v1": 0.886309,
+      "variant_id": "FAR-02-V1",
+      "variants_kept": [
+        "FAR-02-V1"
+      ]
+    },
+    {
+      "S_lex": null,
+      "S_sem": 0.56215,
+      "S_struct": 1.0,
+      "badges": [],
+      "brochure_url": "/gradio_api/file=/content/drive/MyDrive/DualSurance/policies/metlife/lifeline-optimized.pdf",
+      "claim_badge": {
+        "available": false,
+        "text": "Claim ratio: not available"
+      },
+      "company": "MetLife Bangladesh",
+      "company_code": "MET",
+      "compare": {
+        "death_benefit": {
+          "text": "During Premium Payment Phase: Beneficiary receives Basic Face Amount plus accrued Reversionary and Terminal Bonuses (if applicable) less indebtedness. During Investment Accumulation Phase: Beneficiary receives Principal Amount (plus accumulated value of pension with interest if left with MetLife).",
+          "website": false
+        },
+        "education_benefit": {
+          "text": null,
+          "website": false
+        },
+        "entry_age": {
+          "text": "18–55",
+          "website": false
+        },
+        "health_cover": {
+          "text": "Yes: health, critical illness, hospital",
+          "website": true
+        },
+        "key_exclusion": {
+          "text": "Suicide (within two years from date of issue or from the date of reinstatement)",
+          "website": false
+        },
+        "maturity_benefit": {
+          "text": "Shall be the Principal Amount. If pension (income coupon) is left with MetLife to accumulate with interest, maturity benefit will be Principal Amount plus accumulated value of pension.",
+          "website": false
+        },
+        "payment_modes": {
+          "text": "monthly, quarterly, half-yearly, yearly",
+          "website": false
+        },
+        "term": {
+          "text": "10–20 years",
+          "website": false
+        }
+      },
+      "cosine": 0.7027,
+      "exclusions": {
+        "items": [
+          {
+            "field": "key_exclusions",
+            "pages": [
+              14
+            ],
+            "text": "Suicide (within two years from date of issue or from the date of reinstatement)",
+            "website": false
+          },
+          {
+            "field": "key_exclusions",
+            "pages": [
+              14
+            ],
+            "text": "War",
+            "website": false
+          },
+          {
+            "field": "key_exclusions",
+            "pages": [
+              14
+            ],
+            "text": "Acquired Immune Deficiency Syndrome (AIDS)",
+            "website": false
+          },
+          {
+            "field": "key_exclusions",
+            "pages": [
+              14
+            ],
+            "text": "pre-existing condition",
+            "website": false
+          }
+        ],
+        "text": null
+      },
+      "final": 0.75675,
+      "fit_score": 0.5,
+      "flags": [
+        "lexical=unavailable"
+      ],
+      "match_reasons": [
+        {
+          "field": [
+            "min_entry_age",
+            "max_entry_age"
+          ],
+          "pages": [
+            13
+          ],
+          "text": "Accepts applicants aged 18–55, so age 36 qualifies (brochure p. 13)",
+          "value": [
+            18,
+            55
+          ]
+        },
+        {
+          "field": "death_benefit",
+          "pages": [
+            14
+          ],
+          "text": "Pays a death benefit to your nominee (brochure p. 14)",
+          "value": true
+        },
+        {
+          "field": [
+            "min_term_yrs",
+            "max_term_yrs"
+          ],
+          "pages": [
+            13
+          ],
+          "text": "Offers terms of 10–20 years, which covers the 13-year term we suggest (brochure p. 13)",
+          "value": [
+            10,
+            20
+          ]
+        }
+      ],
+      "name": "LifeLine",
+      "notes": [],
+      "policy_id": "MET-01",
+      "premium_basis": {
+        "annual_bdt": null,
+        "basis": "unknown",
+        "detail": "no rate row or stated minimum (premium_source=example_only)",
+        "text": "Premium on request"
+      },
+      "product_page_url": "https://metlife.com.bd/solutions/retirement/lifeline",
+      "rank": 3,
+      "relative_strength": 0.7553,
+      "status": "eligible",
+      "type": "pension",
+      "unknowns": [
+        "The maximum sum assured is not stated: verify with insurer",
+        "The premium for your age is not stated: verify with insurer"
+      ],
+      "v1": 0.7427,
+      "variant_id": "MET-01-V1",
+      "variants_kept": [
+        "MET-01-V1"
+      ]
+    }
+  ],
+  "profile_flags": [],
+  "query_sections_known": [
+    "## 1. Purpose and best suited for",
+    "## 2. Eligibility",
+    "## 3. Premium and payment",
+    "## 4. Coverage and death benefit",
+    "## 5. Savings, maturity and returns",
+    "## 7. Child education and retirement features",
+    "## 8. Riders and extra benefits",
+    "## 10. Conditions and limitations",
+    "## 11. Ideal customer profile"
+  ],
+  "relaxed_rules": [],
+  "schema": "phase5-result-v1",
+  "session_id": "51d712f4-5ba5-4bdb-940e-bd19aaba101b",
+  "speculative": "none",
+  "speculative_detail": {},
+  "status": "ok",
+  "suggested_term": 13,
+  "swaps": [],
+  "unverified_count": 6,
+  "weights": {
+    "alpha": 0.5555555555555556,
+    "beta": 0.0,
+    "lexical_available": false,
+    "requested": {
+      "alpha": 0.5,
+      "beta": 0.1
+    },
+    "rescaled": true,
+    "source": "defaults",
+    "struct": 0.4444444444
+  }
+}

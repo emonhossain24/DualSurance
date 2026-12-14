@@ -1,0 +1,13 @@
+{
+  "created_at": "2026-12-03T10:18:16+00:00",
+  "facts_sha256": "90f65c4dac066aaf994f5108e70baf6b690d464bd1e24b97799b2b374fcdfb8f",
+  "final_unsupported": [],
+  "first_unsupported": [],
+  "model_grounding": "models/gemini-3.5-flash-lite",
+  "model_summary": "models/gemini-3.5-flash-lite",
+  "n_regens": 0,
+  "pdf": "lifeline-optimized.pdf",
+  "policy_id": "MET-01",
+  "status": "pass",
+  "summary_sha256": "cefcd587c09391b0ad667c3ab92b1d4349ea8ca281ccce129f4ecd6bda85b1a5"
+}

@@ -1,0 +1,453 @@
+{
+  "ai_drafts": {
+    "blind_items": [],
+    "file_present": false,
+    "n": 0,
+    "sha256": null,
+    "used": false
+  },
+  "claims_source": "master/claim_metrics.csv",
+  "created_at": "2026-12-09T11:45:05+00:00",
+  "experts": [
+    "E1"
+  ],
+  "fallbacks": [
+    "doc expert section empty: 3 experts ['E1', 'E2', 'E3']",
+    "doc 0-3 scale wording empty: {0: 'unsuitable', 1: 'marginal', 2: 'suitable', 3: 'ideal'}",
+    "doc instructions to experts empty: Phase 6 default instructions used",
+    "doc dev label format empty: ['profile_id', 'policy_id', 'rel']",
+    "doc claim-penalty answer empty: S5c runs as an extra ablation only (never the main S5)"
+  ],
+  "include_claims": true,
+  "packets": [
+    {
+      "copied": 20,
+      "expert": "E1",
+      "missing": []
+    }
+  ],
+  "phase3": {
+    "001": {
+      "eligible": [
+        "NLI-02",
+        "NLI-03"
+      ],
+      "n": 5,
+      "relaxed": [
+        "payment_mode"
+      ],
+      "unverified": [
+        "FAR-01",
+        "FAR-03",
+        "MET-04"
+      ]
+    },
+    "002": {
+      "eligible": [
+        "NLI-02",
+        "NLI-03"
+      ],
+      "n": 5,
+      "relaxed": [
+        "payment_mode"
+      ],
+      "unverified": [
+        "FAR-01",
+        "FAR-03",
+        "MET-04"
+      ]
+    },
+    "003": {
+      "eligible": [
+        "MET-01",
+        "NLI-02",
+        "NLI-03"
+      ],
+      "n": 7,
+      "relaxed": [],
+      "unverified": [
+        "FAR-01",
+        "FAR-03",
+        "MET-03",
+        "MET-04"
+      ]
+    },
+    "004": {
+      "eligible": [
+        "MET-06",
+        "MET-01",
+        "NLI-02",
+        "NLI-03",
+        "NLI-06"
+      ],
+      "n": 8,
+      "relaxed": [],
+      "unverified": [
+        "FAR-01",
+        "FAR-03",
+        "MET-04"
+      ]
+    },
+    "005": {
+      "eligible": [
+        "NLI-02",
+        "NLI-03"
+      ],
+      "n": 5,
+      "relaxed": [
+        "payment_mode"
+      ],
+      "unverified": [
+        "FAR-01",
+        "FAR-03",
+        "MET-04"
+      ]
+    },
+    "006": {
+      "eligible": [
+        "MET-06",
+        "MET-01",
+        "NLI-02"
+      ],
+      "n": 5,
+      "relaxed": [],
+      "unverified": [
+        "MET-02",
+        "MET-04"
+      ]
+    },
+    "007": {
+      "eligible": [
+        "MET-06",
+        "MET-01",
+        "NLI-02"
+      ],
+      "n": 6,
+      "relaxed": [],
+      "unverified": [
+        "MET-02",
+        "MET-07",
+        "MET-04"
+      ]
+    },
+    "008": {
+      "eligible": [
+        "MET-06",
+        "MET-01",
+        "NLI-02"
+      ],
+      "n": 6,
+      "relaxed": [],
+      "unverified": [
+        "MET-02",
+        "MET-07",
+        "MET-04"
+      ]
+    },
+    "009": {
+      "eligible": [
+        "MET-06",
+        "FAR-04",
+        "MET-01",
+        "NLI-02",
+        "NLI-03"
+      ],
+      "n": 12,
+      "relaxed": [],
+      "unverified": [
+        "NLI-01",
+        "FAR-01",
+        "FAR-03",
+        "MET-03",
+        "MET-07",
+        "MET-08",
+        "MET-04"
+      ]
+    },
+    "010": {
+      "eligible": [
+        "MET-01",
+        "NLI-02"
+      ],
+      "n": 4,
+      "relaxed": [],
+      "unverified": [
+        "MET-04",
+        "NLI-04"
+      ]
+    },
+    "011": {
+      "eligible": [
+        "MET-01",
+        "NLI-02"
+      ],
+      "n": 3,
+      "relaxed": [],
+      "unverified": [
+        "MET-04"
+      ]
+    },
+    "012": {
+      "eligible": [
+        "MET-06",
+        "MET-01",
+        "NLI-02"
+      ],
+      "n": 4,
+      "relaxed": [],
+      "unverified": [
+        "MET-04"
+      ]
+    },
+    "013": {
+      "eligible": [
+        "MET-06",
+        "FAR-04",
+        "MET-01",
+        "NLI-02"
+      ],
+      "n": 7,
+      "relaxed": [],
+      "unverified": [
+        "MET-07",
+        "MET-08",
+        "MET-04"
+      ]
+    },
+    "014": {
+      "eligible": [
+        "MET-06",
+        "MET-01",
+        "NLI-02",
+        "NLI-03"
+      ],
+      "n": 11,
+      "relaxed": [],
+      "unverified": [
+        "MET-07",
+        "FAR-01",
+        "FAR-03",
+        "FAR-06",
+        "MET-02",
+        "MET-04",
+        "NLI-01"
+      ]
+    },
+    "015": {
+      "eligible": [
+        "MET-01",
+        "MET-06",
+        "FAR-04",
+        "NLI-02"
+      ],
+      "n": 8,
+      "relaxed": [],
+      "unverified": [
+        "MET-03",
+        "MET-07",
+        "MET-08",
+        "MET-04"
+      ]
+    },
+    "016": {
+      "eligible": [
+        "MET-06",
+        "FAR-04"
+      ],
+      "n": 3,
+      "relaxed": [],
+      "unverified": [
+        "MET-07"
+      ]
+    },
+    "017": {
+      "eligible": [
+        "MET-06"
+      ],
+      "n": 2,
+      "relaxed": [
+        "term",
+        "budget",
+        "purpose"
+      ],
+      "unverified": [
+        "MET-07"
+      ]
+    },
+    "018": {
+      "eligible": [],
+      "n": 0,
+      "relaxed": [],
+      "unverified": []
+    },
+    "019": {
+      "eligible": [
+        "FAR-05",
+        "MET-01",
+        "NLI-02"
+      ],
+      "n": 5,
+      "relaxed": [],
+      "unverified": [
+        "MET-03",
+        "MET-04"
+      ]
+    },
+    "020": {
+      "eligible": [
+        "MET-06",
+        "NLI-02"
+      ],
+      "n": 3,
+      "relaxed": [],
+      "unverified": [
+        "MET-07"
+      ]
+    },
+    "021": {
+      "eligible": [
+        "MET-06",
+        "MET-01",
+        "NLI-02"
+      ],
+      "n": 6,
+      "relaxed": [],
+      "unverified": [
+        "MET-07",
+        "MET-02",
+        "MET-04"
+      ]
+    },
+    "022": {
+      "eligible": [
+        "MET-06",
+        "MET-01",
+        "NLI-02"
+      ],
+      "n": 6,
+      "relaxed": [],
+      "unverified": [
+        "MET-07",
+        "MET-02",
+        "MET-04"
+      ]
+    },
+    "023": {
+      "eligible": [
+        "MET-06",
+        "MET-01",
+        "NLI-02",
+        "NLI-03"
+      ],
+      "n": 11,
+      "relaxed": [],
+      "unverified": [
+        "MET-02",
+        "MET-04",
+        "NLI-04",
+        "FAR-01",
+        "FAR-03",
+        "FAR-06",
+        "NLI-01"
+      ]
+    },
+    "024": {
+      "eligible": [
+        "MET-06",
+        "MET-01",
+        "NLI-02"
+      ],
+      "n": 5,
+      "relaxed": [],
+      "unverified": [
+        "MET-02",
+        "MET-04"
+      ]
+    },
+    "025": {
+      "eligible": [
+        "MET-06",
+        "MET-01",
+        "NLI-02"
+      ],
+      "n": 4,
+      "relaxed": [],
+      "unverified": [
+        "MET-04"
+      ]
+    },
+    "026": {
+      "eligible": [
+        "MET-01",
+        "NLI-02"
+      ],
+      "n": 4,
+      "relaxed": [],
+      "unverified": [
+        "MET-02",
+        "MET-04"
+      ]
+    },
+    "027": {
+      "eligible": [
+        "FAR-04",
+        "MET-01",
+        "NLI-02"
+      ],
+      "n": 4,
+      "relaxed": [],
+      "unverified": [
+        "MET-04"
+      ]
+    },
+    "028": {
+      "eligible": [
+        "MET-06",
+        "FAR-05",
+        "MET-01",
+        "NLI-02"
+      ],
+      "n": 5,
+      "relaxed": [],
+      "unverified": [
+        "MET-04"
+      ]
+    },
+    "029": {
+      "eligible": [
+        "NLI-02",
+        "NLI-03"
+      ],
+      "n": 6,
+      "relaxed": [],
+      "unverified": [
+        "FAR-01",
+        "FAR-03",
+        "MET-07",
+        "MET-04"
+      ]
+    },
+    "030": {
+      "eligible": [
+        "MET-06",
+        "MET-01",
+        "NLI-02"
+      ],
+      "n": 5,
+      "relaxed": [],
+      "unverified": [
+        "MET-02",
+        "MET-04"
+      ]
+    }
+  },
+  "retest_scenarios": [
+    "002",
+    "005",
+    "010",
+    "025",
+    "027"
+  ],
+  "scenario_version": "v3",
+  "scenarios_sha256": "6d7bc78f873747d4c2f3be8c8d951129e6ea956bdf2d10fb1041f6bd4b1e64bd"
+}
